@@ -1,0 +1,4 @@
+log_id,timestamp,actor,actor_role,source,entity,entity_id,action,changes
+L000001,2026-12-14T10:34:13Z,admin,admin,chatbot,attendance,C01A:2026-12-14,mark,"{""created"": 1, ""updated"": 0, ""summary"": {""absent"": 1}}"
+L000002,2026-12-14T10:36:22Z,admin,admin,api,attendance,C07B:2026-12-14,mark,"{""created"": 28, ""updated"": 0, ""summary"": {""present"": 28}}"
+L000003,2026-12-14T10:36:33Z,admin,admin,api,attendance,C07B:2026-12-14,mark,"{""created"": 0, ""updated"": 1, ""summary"": {""absent"": 1, ""present"": 27}}"

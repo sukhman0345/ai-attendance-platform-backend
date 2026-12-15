@@ -1,0 +1,7 @@
+exam_id,name,exam_type,academic_year,start_date,end_date,max_marks,applicable_grades,status
+EXM01,Unit Test 1,unit_test,2026-27,2026-07-13,2026-07-17,25,1-12,completed
+EXM02,Half-Yearly Examination,term,2026-27,2026-09-21,2026-10-01,100,1-12,completed
+EXM03,Unit Test 2,unit_test,2026-27,2026-11-16,2026-11-20,25,1-12,completed
+EXM04,Pre-Board Examination,pre_board,2026-27,2027-01-11,2027-01-22,100,"10,12",scheduled
+EXM05,Annual Examination,term,2026-27,2027-02-22,2027-03-10,100,"1-9,11",scheduled
+EXM06,CBSE Board Examination,board,2026-27,2027-02-15,2027-04-04,100,"10,12",scheduled

@@ -1,0 +1,17 @@
+subject_id,code,name,category
+SUB01,ENG,English,Language
+SUB02,HIN,Hindi,Language
+SUB03,SAN,Sanskrit,Language
+SUB04,MATH,Mathematics,Core
+SUB05,EVS,Environmental Studies,Core
+SUB06,SCI,Science,Core
+SUB07,SST,Social Science,Core
+SUB08,PHY,Physics,Science Stream
+SUB09,CHEM,Chemistry,Science Stream
+SUB10,BIO,Biology,Science Stream
+SUB11,ACC,Accountancy,Commerce Stream
+SUB12,BST,Business Studies,Commerce Stream
+SUB13,ECO,Economics,Commerce Stream
+SUB14,COMP,Computer Science,Skill
+SUB15,ART,Art & Craft,Co-curricular
+SUB16,PE,Physical Education,Co-curricular
