@@ -146,6 +146,15 @@ or by asking the chatbot ("Warn Forum Acharya's parents about attendance").
 - Real sending (e.g. Gmail): `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=587`,
   `SMTP_SECURITY=starttls`, your address as `SMTP_USERNAME` and `EMAIL_FROM`, and
   a Google **app password** (not your account password) as `SMTP_PASSWORD`.
+- **Fallback (Brevo):** when the `SMTP_*` server fails (cannot connect, login refused,
+  timeout, email rejected), the same email is sent through the `BREVO_SMTP_*` server.
+  The order is the same everywhere: `SMTP_*` first, Brevo second, never both. It is off
+  until `BREVO_SMTP_HOST`, `BREVO_SMTP_USERNAME` and `BREVO_SMTP_PASSWORD` (the Brevo
+  *SMTP key*) are set, and `EMAIL_FROM` must be a verified sender in Brevo.
+  Hosts that block the usual mail ports (Render's free plan blocks 25, 465 and 587)
+  need this: Brevo also listens on port 2525.
+- If the connection drops while the email itself is being handed over, it may already
+  have been delivered, so the fallback is **not** used and the error says so.
 
 ### Custom emails from admins
 

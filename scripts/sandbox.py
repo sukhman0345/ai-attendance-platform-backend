@@ -19,5 +19,6 @@ def use_sandbox(settings: Settings, prefix: str) -> Path:
     # Emails can only go to the local test inbox (Mailpit), and only to made-up addresses.
     settings.smtp_host, settings.smtp_port, settings.smtp_security = "localhost", 1025, "none"
     settings.smtp_username, settings.smtp_password = "", type(settings.smtp_password)("")
+    settings.brevo_smtp_host = ""  # no fallback to real sending
     settings.email_allowed_domains = "example.com,example.org"
     return tmp
