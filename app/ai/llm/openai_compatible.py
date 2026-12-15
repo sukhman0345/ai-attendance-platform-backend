@@ -32,7 +32,8 @@ class OpenAICompatibleClient(LLMClient):
             logger.warning("AI provider %s returned %s: %s", self.provider, exc.status_code, exc.response.text[:500])
             hint = {401: "the API key is invalid", 403: "the API key is not authorised for this model "
                     "(check the key, its expiry and account credits)", 404: f"model '{self.model}' was not found",
-                    410: f"model '{self.model}' has been retired", 429: "rate limit reached; try again shortly"}
+                    410: f"model '{self.model}' has been retired", 413: "the request is larger than this AI plan allows; start a new conversation",
+                    429: "the AI plan's usage limit was reached; wait a minute and try again"}
             raise AIProviderError(f"AI provider error ({exc.status_code}): "
                                   f"{hint.get(exc.status_code, 'request rejected')}") from exc
         except APITimeoutError as exc:

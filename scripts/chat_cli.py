@@ -11,9 +11,7 @@ Type /tools to see the tool calls of the last answer, /quit to exit.
 
 import argparse
 import asyncio
-import shutil
 import sys
-import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -27,6 +25,7 @@ from app.core.config import settings  # noqa: E402
 from app.core.exceptions import AppError  # noqa: E402
 from app.core.security import Actor, Role  # noqa: E402
 from app.services.container import build_services  # noqa: E402
+from scripts.sandbox import use_sandbox  # noqa: E402
 
 
 async def main() -> None:
@@ -37,12 +36,11 @@ async def main() -> None:
     opts = ap.parse_args()
 
     if opts.sandbox:
-        tmp = Path(tempfile.mkdtemp(prefix="school_csv_"))
-        shutil.copytree(settings.csv_data_path, tmp, dirs_exist_ok=True)
-        settings.csv_data_dir = str(tmp)
+        tmp = use_sandbox(settings, "school_csv_")
         print(f"Sandbox data: {tmp}")
     else:
-        print(f"Data: {settings.csv_data_path} (confirmed changes are saved; regenerate to undo)")
+        where = "the PostgreSQL database" if settings.data_backend == "database" else settings.csv_data_path
+        print(f"Data: {where} (LIVE: confirmed changes are saved; use --sandbox to try things out)")
 
     services = build_services(settings)
     await services.repos.load_all()

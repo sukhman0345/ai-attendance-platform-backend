@@ -15,7 +15,7 @@ from dataclasses import replace
 from typing import Any
 
 from app.ai.actions import awaiting_confirmation, propose, resolve
-from app.ai.llm import LLMClient, ToolCall
+from app.ai.llm import AIProviderError, LLMClient, ToolCall
 from app.ai.memory import Conversation, ConversationStore, PendingAction
 from app.ai.memory import _now as utcnow
 from app.ai.prompts import chat_system_prompt, tool_limit_reached, write_pending_note
@@ -27,6 +27,9 @@ from app.core.security import Actor, Source
 from app.services.container import Services
 
 logger = logging.getLogger(__name__)
+# Shown to the user (not sent as an instruction) when the AI service fails after preparing a change.
+PREPARED_REPLY = ("The preview below is ready. Please check it, then confirm or cancel. The AI service became "
+                  "unavailable before I could finish, so if you asked for anything else, please ask again in a minute.")
 
 
 def _view(a: PendingAction) -> PendingActionView:
@@ -54,8 +57,17 @@ class ChatAgent:
             tools = self.registry.schemas_for(actor)
             reply: str | None = None
 
+            proposed = 0
             for _ in range(self.max_iterations):
-                resp = await llm.chat(self._messages(actor, conv, turn), tools)
+                try:
+                    resp = await llm.chat(self._messages(actor, conv, turn), tools)
+                except AIProviderError as exc:
+                    if not proposed:
+                        raise
+                    # A change is already prepared: show its preview instead of losing it.
+                    logger.warning("Provider failed after %d proposal(s): %s", proposed, exc.message)
+                    reply = PREPARED_REPLY
+                    break
                 if not resp.tool_calls:
                     reply = resp.content
                     break
@@ -63,7 +75,9 @@ class ChatAgent:
                     {"id": c.id, "type": "function", "function": {"name": c.name, "arguments": c.arguments}}
                     for c in resp.tool_calls]})
                 for call in resp.tool_calls:
+                    known = len(conv.actions)
                     content, trace = await self._run_call(call, conv, actor)
+                    proposed += len(conv.actions) - known
                     traces.append(trace)
                     turn.append({"role": "tool", "tool_call_id": call.id, "content": content})
             else:

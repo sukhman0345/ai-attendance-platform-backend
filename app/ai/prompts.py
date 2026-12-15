@@ -20,6 +20,7 @@ def chat_system_prompt(actor: Actor) -> str:
         role_desc="school administrators" if actor.is_admin else "teachers",
         today=f"{rules.today():%A, %d %B %Y}", year=rules.ACADEMIC_YEAR, user_id=actor.user_id,
         role=actor.role.value, threshold=threshold, school_name=settings.school_name, role_rules=role_rules,
+        platform_scope=load_prompt("chat_platform_scope", platform_overview=load_prompt("platform_overview")),
     )
 
 

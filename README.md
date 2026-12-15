@@ -211,6 +211,8 @@ it. The main ones:
 | File | Purpose |
 |---|---|
 | `chat_assistant.md` | The chatbot's main system prompt (rules, today's date, the user) |
+| `chat_platform_scope.md` | Limits the chatbot to this platform. The model judges each request by meaning; there is no keyword matching |
+| `platform_overview.md` | What the app's pages do, for "how do I ..." questions. Update it when pages change |
 | `chat_role_admin.md` / `chat_role_teacher.md` | What each role may do, added to the main prompt |
 | `parent_email_writing.md` | How to write a custom parent email (admins) |
 | `chat_tool_limit_reached.md`, `chat_write_pending_note.md` | Short notes the chat loop adds |

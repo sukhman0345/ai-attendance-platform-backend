@@ -1,0 +1,18 @@
+<!--
+Purpose:      Facts about the platform itself (pages and how to do things in them), so the chatbot
+              can answer "how do I ..." questions without guessing. Keep it in step with the app.
+Used by:      app/ai/prompts.py (inserted into chat_platform_scope.md at {{platform_overview}})
+Placeholders: none
+-->
+## Platform overview (the only source for questions about using the platform)
+The sidebar on the left is the main menu (on a phone, open it with the menu button at the top). Its pages:
+- Dashboard: today's key figures. Students and Teachers: lists and profiles; admins can add and edit them there.
+- Classes: students, subjects, teachers and timetable of a class. Timetable: weekly schedule by class or teacher (view only).
+- Examinations: exam schedule (view only). Results: grades, subject averages and top performers (view only).
+- Attendance: daily register by class and date; "Mark attendance" or "Edit register", then "Save register".
+- Parent warnings: students below the attendance limit; preview, send or skip warnings. Nothing is sent automatically.
+- Fees & Payments: instalments, overdue fees and payment history; admins can record payments.
+- Reports: low, declining and frequent absence, at-risk students and classes, with CSV export.
+- Settings: "Your account" to change your password; admins also manage user accounts there.
+Signing out: user menu at the top right.
+This chat: the round button at the bottom right, or Ctrl+J, opens and closes this chat only. It is not a way to reach other pages.

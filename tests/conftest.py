@@ -168,6 +168,8 @@ def _client(tmp: Path, monkeypatch) -> TestClient:
         monkeypatch.setattr(settings, "database_pool_size", 0)
         asyncio.run(import_csv(TEST_DATABASE_URL, tmp, reset=True))
     monkeypatch.setattr(settings, "reference_date", date(2026, 12, 14))
+    # Tests must not depend on the email settings in .env (which may be set up for real sending).
+    monkeypatch.setattr(settings, "email_allowed_domains", "example.com,example.org")
     emails = FakeEmailSender()
     services = build_services(settings, email_sender=emails)
     app.dependency_overrides[get_services] = lambda: services

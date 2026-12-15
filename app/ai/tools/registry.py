@@ -23,7 +23,8 @@ from app.core.security import Actor, Role
 from app.services.container import Services
 
 Handler = Callable[[Services, Actor, Any], Awaitable[Any]]
-MAX_RESULT_CHARS = 12_000
+MAX_RESULT_CHARS = 8_000
+SCHEMA_NOISE = {"title", "minLength", "maxLength", "pattern", "additionalProperties"}
 logger = logging.getLogger(__name__)
 INTERNAL_ERROR = {"code": "internal_error", "message": "The tool failed unexpectedly; tell the user to try again later"}
 
@@ -58,7 +59,9 @@ class ToolOutcome:
 
 
 def clean_schema(model: type[BaseModel]) -> dict[str, Any]:
-    """JSON schema with $refs inlined and titles removed: friendlier to every provider."""
+    """Compact JSON schema for the model: $refs inlined, nullable fields as ["string", "null"], and
+    validation details (lengths, patterns, null defaults) left out. Every request carries all tool
+    schemas, so size matters; parse() still validates arguments with the full Pydantic model."""
     schema = model.model_json_schema()
     defs = schema.pop("$defs", {})
 
@@ -66,12 +69,31 @@ def clean_schema(model: type[BaseModel]) -> dict[str, Any]:
         if isinstance(node, dict):
             if "$ref" in node:
                 return walk(deepcopy(defs[node["$ref"].split("/")[-1]]))
-            return {k: walk(v) for k, v in node.items() if k != "title"}
+            if isinstance(node.get("properties"), dict):  # property names are data, not schema keywords
+                props = {name: walk(v) for name, v in node["properties"].items()}
+                return {**walk({k: v for k, v in node.items() if k != "properties"}), "properties": props}
+            out = {k: walk(v) for k, v in node.items()
+                   if k not in SCHEMA_NOISE and not (k == "default" and v is None)}
+            return _merge_nullable(out)
         if isinstance(node, list):
             return [walk(v) for v in node]
         return node
 
     return walk(schema)
+
+
+def _merge_nullable(node: dict[str, Any]) -> dict[str, Any]:
+    """{"anyOf": [X, {"type": "null"}]} -> X that also accepts null."""
+    options = node.get("anyOf")
+    if not options or len(options) != 2 or {"type": "null"} not in options:
+        return node
+    inner = next((o for o in options if o != {"type": "null"}), None)
+    if inner is None or not isinstance(inner.get("type"), str):
+        return node
+    merged = {**inner, "type": [inner["type"], "null"]}
+    if "enum" in merged:
+        merged["enum"] = [*merged["enum"], None]
+    return {**merged, **{k: v for k, v in node.items() if k != "anyOf"}}
 
 
 def to_model_json(payload: Any) -> str:

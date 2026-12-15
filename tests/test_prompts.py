@@ -29,6 +29,7 @@ def test_prompts_render_per_role():
     for text in (admin, teacher):
         assert "{{" not in text and "<!--" not in text and "Purpose:" not in text
         assert "Golden rules" in text and "below 75%" in text
+        assert "Scope: this platform only" in text and "Platform overview" in text
     assert "send_custom_parent_email" in admin and "Writing a custom email" in admin
     assert "send_custom_parent_email" not in teacher and "cannot send other kinds of emails" in teacher
 
@@ -54,7 +55,8 @@ def test_prompt_text_is_not_in_the_code():
     """Sentences that now live in prompts/ must not also be hard-coded in Python."""
     moved = ["Golden rules", "tool limit reached", "Never confirm on the user's behalf",
              "Only send messages a person has approved", "Nothing has changed yet",
-             "does not change anything by itself", "Writing a custom email"]
+             "does not change anything by itself", "Writing a custom email",
+             "not a general-purpose assistant", "I'm designed specifically to assist"]
     for path in [*(BACKEND / "app").rglob("*.py"), *(BACKEND / "email_mcp").rglob("*.py")]:
         text = path.read_text(encoding="utf-8")
         for phrase in moved:

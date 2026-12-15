@@ -3,8 +3,10 @@
 import json
 from typing import Any
 
-from app.ai.llm import AINotConfiguredError
+from app.ai.llm import AINotConfiguredError, AIProviderError
+from app.ai.memory import Conversation
 from app.ai.runtime import registry
+from app.ai.tools.registry import clean_schema
 from app.api.v1.endpoints.chat import get_llm_factory
 from app.core.security import Role
 from app.main import app
@@ -172,3 +174,34 @@ def test_ai_not_configured(client):
     app.dependency_overrides[get_llm_factory] = lambda: not_configured
     r = client.post("/api/v1/chat", json={"message": "hi"}, headers=ADMIN)
     assert r.status_code == 503 and r.json()["error"]["code"] == "ai_not_configured"
+
+
+def test_prepared_change_survives_a_provider_failure(client, fake):
+    """Rate limit right after the proposal: the user still gets the preview to confirm."""
+    def rate_limited(messages):
+        raise AIProviderError("AI provider error (429)")
+
+    fake([[("update_student", {"student_id": "S0100", "phone": "9876501234"})], rate_limited])
+    body = chat(client, "Change the phone of S0100 to 9876501234")
+    assert [a["tool"] for a in body["pending_actions"]] == ["update_student"]
+    assert "preview" in body["reply"]
+
+
+def test_tool_schemas_are_compact_but_still_accept_null():
+    schema = clean_schema(registry.get("update_student").params)
+    assert schema["properties"]["first_name"] == {"type": ["string", "null"]}
+    assert None in schema["properties"]["gender"]["enum"]
+    assert schema["required"] == ["student_id"]
+
+
+def test_history_sent_to_the_model_is_limited():
+    conv = Conversation("c", "admin", "admin")
+    for i in range(10):
+        conv.messages += [{"role": "user", "content": f"question {i}"},
+                          {"role": "assistant", "content": "", "tool_calls": []},
+                          {"role": "tool", "tool_call_id": "x", "content": "r" * 5000},
+                          {"role": "assistant", "content": f"answer {i}"}]
+    sent = conv.history()
+    assert sent[0]["role"] == "user" and sent[-1]["content"] == "answer 9"
+    assert sum(len(m["content"]) for m in sent) <= 8_000
+    assert len(conv.messages[2]["content"]) == 5000  # the stored conversation is untouched

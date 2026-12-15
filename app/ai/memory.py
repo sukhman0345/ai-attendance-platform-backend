@@ -5,6 +5,7 @@ Phase 6 can move both to the database without changing the agent.
 """
 
 import asyncio
+import json
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -14,6 +15,8 @@ from app.core.exceptions import NotFoundError
 from app.core.security import Actor
 
 MAX_MESSAGES = 40  # history sent to the model (system prompt excluded)
+MAX_HISTORY_CHARS = 8_000  # older turns beyond this are left out (the latest turn is always sent)
+MAX_OLD_RESULT_CHARS = 1_500  # tool results of earlier turns are shortened to this
 ACTION_TTL = timedelta(minutes=15)
 CONVERSATION_TTL = timedelta(hours=12)
 
@@ -42,6 +45,13 @@ class PendingAction:
         return _now() > self.expires_at
 
 
+def _shorten(message: dict[str, Any]) -> dict[str, Any]:
+    content = message.get("content") or ""
+    if message["role"] != "tool" or len(content) <= MAX_OLD_RESULT_CHARS:
+        return message
+    return {**message, "content": content[:MAX_OLD_RESULT_CHARS] + " ...[shortened: call the tool again for the rest]"}
+
+
 @dataclass
 class Conversation:
     conversation_id: str
@@ -54,11 +64,17 @@ class Conversation:
     lock: asyncio.Lock = field(default_factory=asyncio.Lock, repr=False)
 
     def history(self) -> list[dict[str, Any]]:
-        """Recent messages, never starting in the middle of a tool exchange."""
-        msgs = self.messages[-MAX_MESSAGES:]
-        while msgs and msgs[0]["role"] != "user":
-            msgs = msgs[1:]
-        return msgs
+        """Recent whole turns within the size limits, never starting in the middle of a tool exchange."""
+        msgs = [_shorten(m) for m in self.messages[-MAX_MESSAGES:]]
+        starts = [i for i, m in enumerate(msgs) if m["role"] == "user"]
+        if not starts:
+            return []
+        start = starts[-1]
+        for i in reversed(starts[:-1]):
+            if len(json.dumps(msgs[i:], ensure_ascii=False)) > MAX_HISTORY_CHARS:
+                break
+            start = i
+        return msgs[start:]
 
     def open_actions(self) -> list[PendingAction]:
         return [a for a in self.actions.values() if a.status == "pending" and not a.expired]
