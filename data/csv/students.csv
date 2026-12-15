@@ -1,0 +1,1001 @@
+student_id,admission_no,first_name,last_name,gender,date_of_birth,class_id,roll_no,parent_id,email,phone,address,admission_date,uses_transport,status
+S0001,ADM20200001,Maanav,Swamy,Male,2012-07-26,C08B,14,P0001,maanav.0001@students.example.org,,"92, Thaman, Pimpri-Chinchwad 411005",2020-03-28,False,active
+S0002,ADM20230002,Falan,Chad,Male,2016-07-16,C04C,5,P0002,,,"948, Ramakrishnan Marg, Pune 411047",2023-04-06,False,active
+S0003,ADM20260003,Patrick,Venkatesh,Male,2019-07-04,C01B,21,P0003,,,"H.No. 161, Palan Nagar, Pune 411027",2026-04-04,True,active
+S0004,ADM20230004,Yadavi,Bal,Female,2016-04-08,C04B,23,P0004,,,"H.No. 47, Dara Path, Pune 411061",2023-03-23,True,active
+S0005,ADM20180005,Jackson,Shukla,Male,2011-05-28,C09C,8,P0005,jackson.0005@students.example.org,7761260005,"83/69, Shanker Path, Pune 411040",2018-03-29,False,active
+S0006,ADM20240006,Bhavya,Shukla,Female,2015-09-24,C06B,3,P0005,bhavya.0006@students.example.org,,"83/69, Shanker Path, Pune 411040",2024-04-02,True,active
+S0007,ADM20150007,Aishani,Rastogi,Female,2009-02-13,C12C,2,P0006,aishani.0007@students.example.org,7950992097,"20/807, Sule Ganj, Pune 411027",2015-03-31,False,active
+S0008,ADM20150008,Sarthak,Dayal,Male,2008-09-29,C12C,22,P0007,sarthak.0008@students.example.org,,"264, Walia Marg, Pimpri-Chinchwad 411035",2015-04-02,False,active
+S0009,ADM20260009,Triya,Brar,Female,2020-05-19,C01C,23,P0008,,,"524, Tank Chowk, Pune 411054",2026-03-23,False,active
+S0010,ADM20250010,Zansi,Mani,Female,2018-08-02,C02B,27,P0009,,,"H.No. 87, Dar Chowk, Pune 411011",2025-03-26,False,active
+S0011,ADM20260011,Tanvi,Vohra,Female,2018-11-11,C02C,24,P0010,,,"301, Narayanan Chowk, Pune 411046",2026-03-31,False,active
+S0012,ADM20210012,Christopher,Gopal,Male,2015-03-16,C06A,4,P0011,christopher.0012@students.example.org,,"589, Kalita Circle, Pune 411044",2021-03-21,False,active
+S0013,ADM20230013,Urmi,Mand,Female,2016-07-31,C04B,19,P0012,,,"48/21, Char Road, Pune 411030",2023-03-27,True,active
+S0014,ADM20240014,Manya,Garg,Female,2017-06-25,C03A,17,P0013,,,"H.No. 21, Murthy Circle, Pune 411010",2024-04-06,False,active
+S0015,ADM20260015,Kabir,Bhatt,Male,2019-09-22,C02B,9,P0014,,,"441, Sabharwal Nagar, Pune 411040",2026-04-09,True,active
+S0016,ADM20260016,Triya,Bhatt,Female,2015-07-21,C05A,19,P0014,,,"441, Sabharwal Nagar, Pune 411040",2026-03-28,False,active
+S0017,ADM20160017,Abhimanyu,Bhatt,Male,2009-05-13,C11B,2,P0014,abhimanyu.0017@students.example.org,7759321263,"441, Sabharwal Nagar, Pune 411040",2016-04-04,False,active
+S0018,ADM20190018,Nisha,Bhandari,Female,2013-02-01,C08B,15,P0015,nisha.0018@students.example.org,,"H.No. 411, Palla Circle, Pune 411044",2019-04-10,True,active
+S0019,ADM20220019,Vedant,Bhandari,Male,2013-07-13,C07B,26,P0015,vedant.0019@students.example.org,,"H.No. 411, Palla Circle, Pune 411044",2022-04-05,False,active
+S0020,ADM20220020,Zashil,Barad,Male,2016-03-04,C05A,28,P0016,,,"39/76, Prasad Zila, Pune 411016",2022-03-20,True,active
+S0021,ADM20220021,Oni,Krishnamurthy,Female,2015-05-01,C05B,18,P0017,,,"H.No. 06, Manda Nagar, Pimpri-Chinchwad 411038",2022-04-05,False,active
+S0022,ADM20200022,Maanav,Krishnamurthy,Male,2013-03-11,C08A,12,P0017,maanav.0022@students.example.org,,"H.No. 06, Manda Nagar, Pimpri-Chinchwad 411038",2020-04-01,False,active
+S0023,ADM20250023,Hardik,Das,Male,2019-02-02,C02C,14,P0018,,,"H.No. 90, Oommen Circle, Pune 411013",2025-03-27,False,active
+S0024,ADM20150024,Baghyawati,Das,Female,2008-08-10,C12A,5,P0018,baghyawati.0024@students.example.org,8285301141,"H.No. 90, Oommen Circle, Pune 411013",2015-04-05,False,active
+S0025,ADM20230025,Akshay,Chowdhury,Male,2017-01-28,C04C,1,P0019,,,"H.No. 028, Mittal Path, Pune 411028",2023-04-02,True,active
+S0026,ADM20160026,Imaran,Samra,Male,2009-05-06,C11C,13,P0020,imaran.0026@students.example.org,8209368198,"66, Sama Ganj, Pune 411006",2016-03-23,False,active
+S0027,ADM20220027,Abhiram,Dass,Male,2013-08-05,C07B,2,P0021,abhiram.0027@students.example.org,,"88/642, Bajaj Ganj, Pune 411028",2022-03-21,False,active
+S0028,ADM20260028,Manya,Dass,Female,2020-10-07,C01A,12,P0021,,,"88/642, Bajaj Ganj, Pune 411028",2026-03-22,False,active
+S0029,ADM20230029,Anjali,Srinivas,Female,2016-08-05,C04B,2,P0022,,,"H.No. 29, Gola Zila, Pune 411027",2023-03-23,False,active
+S0030,ADM20150030,Janya,Varkey,Female,2009-09-11,C12B,14,P0023,janya.0030@students.example.org,9215658963,"85/003, Bhardwaj Chowk, Pune 411041",2015-04-04,True,active
+S0031,ADM20190031,Rachita,Trivedi,Female,2012-06-14,C08B,20,P0024,rachita.0031@students.example.org,,"53/845, Prasad Ganj, Pimpri-Chinchwad 411018",2019-03-20,False,active
+S0032,ADM20200032,Aahana,Sharaf,Female,2013-11-04,C07B,1,P0025,aahana.0032@students.example.org,,"94/326, Sundaram Street, Pune 411029",2020-04-03,False,active
+S0033,ADM20210033,Ekapad,Pandya,Male,2014-10-21,C06C,10,P0026,ekapad.0033@students.example.org,,"H.No. 214, Lanka Path, Pimpri-Chinchwad 411007",2021-04-05,False,active
+S0034,ADM20230034,Yauvani,Chaudhuri,Female,2016-08-10,C04B,27,P0027,,,"94/906, Yohannan Marg, Pimpri-Chinchwad 411004",2023-04-03,False,active
+S0035,ADM20220035,Nilima,Dugar,Female,2015-11-16,C05B,16,P0028,,,"H.No. 265, Lal Circle, Pimpri-Chinchwad 411026",2022-03-25,False,active
+S0036,ADM20180036,Ekalinga,Barman,Male,2008-12-23,C12B,10,P0029,ekalinga.0036@students.example.org,,"H.No. 48, Parikh Road, Pune 411040",2018-03-30,True,active
+S0037,ADM20250037,Alexander,Rama,Male,2018-12-16,C02C,3,P0030,,,"76/58, Varty Street, Pune 411015",2025-03-22,False,active
+S0038,ADM20240038,Azad,Gola,Male,2013-06-29,C08A,2,P0031,azad.0038@students.example.org,,"018, Prasad Nagar, Pune 411011",2024-04-05,False,active
+S0039,ADM20180039,Nihal,Pillai,Male,2009-11-23,C11C,19,P0032,nihal.0039@students.example.org,,"29/93, Cherian Street, Pimpri-Chinchwad 411048",2018-04-06,False,active
+S0040,ADM20220040,Owen,Sundaram,Male,2016-01-07,C05B,20,P0033,,,"49, Dalal Road, Pune 411031",2022-03-24,False,active
+S0041,ADM20150041,Benjamin,Som,Male,2008-12-03,C12A,6,P0034,benjamin.0041@students.example.org,7355244569,"83/57, Pai, Pune 411040",2015-03-29,False,active
+S0042,ADM20180042,Tarak,Biswas,Male,2011-10-13,C09A,23,P0035,tarak.0042@students.example.org,8127530789,"H.No. 43, Nair Street, Pune 411027",2018-03-27,True,active
+S0043,ADM20260043,Owen,Toor,Male,2014-08-18,C06C,19,P0036,owen.0043@students.example.org,,"76/523, Kannan Chowk, Pune 411025",2026-03-23,True,active
+S0044,ADM20220044,Pushti,Toor,Female,2016-01-01,C05B,21,P0036,,,"76/523, Kannan Chowk, Pune 411025",2022-04-07,False,active
+S0045,ADM20230045,Omya,Rout,Female,2009-04-21,C11B,19,P0037,omya.0045@students.example.org,6617905843,"792, Loyal Marg, Pune 411041",2023-03-28,False,active
+S0046,ADM20170046,Daniel,Rout,Male,2010-10-28,C10A,6,P0037,daniel.0046@students.example.org,7016657900,"792, Loyal Marg, Pune 411041",2017-03-25,True,active
+S0047,ADM20220047,Oni,Nagarajan,Female,2009-07-24,C11C,21,P0038,oni.0047@students.example.org,6091255808,"H.No. 28, Kaur Road, Pune 411022",2022-04-08,False,active
+S0048,ADM20150048,Advay,Dhar,Male,2009-01-15,C12B,2,P0039,advay.0048@students.example.org,,"H.No. 97, Ratta Marg, Pune 411014",2015-04-03,False,active
+S0049,ADM20210049,Qushi,Narayan,Female,2014-11-20,C06A,16,P0040,qushi.0049@students.example.org,,"H.No. 788, Samra Ganj, Pune 411039",2021-04-06,False,active
+S0050,ADM20250050,Triya,Narayanan,Female,2012-11-25,C08C,27,P0041,triya.0050@students.example.org,,"20/484, Natt Street, Pune 411006",2025-04-03,False,active
+S0051,ADM20230051,Wazir,Narayanan,Male,2017-01-19,C04A,24,P0041,,,"20/484, Natt Street, Pune 411006",2023-03-26,False,active
+S0052,ADM20180052,Henry,Subramanian,Male,2011-07-07,C09C,6,P0042,henry.0052@students.example.org,6722978075,"H.No. 314, Badami Path, Pune 411037",2018-04-01,False,active
+S0053,ADM20160053,Veer,Subramanian,Male,2009-06-15,C11A,24,P0042,veer.0053@students.example.org,,"H.No. 314, Badami Path, Pune 411037",2016-03-22,False,active
+S0054,ADM20170054,Garima,Varma,Female,2012-01-22,C10C,12,P0043,garima.0054@students.example.org,9055897118,"H.No. 838, Chandran Nagar, Pune 411043",2017-03-25,False,active
+S0055,ADM20220055,Yutika,Narayan,Female,2015-07-06,C05C,27,P0044,,,"924, Sahni Zila, Pune 411005",2022-03-23,True,active
+S0056,ADM20240056,Jack,Deol,Male,2018-02-10,C03B,18,P0045,,,"H.No. 60, Varghese Street, Pune 411018",2024-04-04,True,active
+S0057,ADM20230057,Yash,Sinha,Male,2018-01-22,C04C,27,P0046,,,"H.No. 59, Kumer Chowk, Pimpri-Chinchwad 411051",2023-03-20,True,active
+S0058,ADM20240058,Hardik,Narain,Male,2018-09-14,C03C,9,P0047,,,"72/075, Shukla Road, Pimpri-Chinchwad 411034",2024-04-01,True,active
+S0059,ADM20260059,Bachittar,Pillai,Male,2017-05-19,C03B,8,P0048,,,"H.No. 39, Roy Nagar, Pimpri-Chinchwad 411044",2026-03-21,False,active
+S0060,ADM20260060,Yashoda,Pillai,Female,2019-05-26,C01A,26,P0048,,,"H.No. 39, Roy Nagar, Pimpri-Chinchwad 411044",2026-04-04,False,active
+S0061,ADM20250061,Nitara,Walia,Female,2019-11-17,C02B,14,P0049,,,"18/89, Suresh Path, Pune 411051",2025-04-09,False,active
+S0062,ADM20190062,Sanaya,Nori,Female,2012-09-03,C08A,20,P0050,sanaya.0062@students.example.org,,"H.No. 824, Verma Circle, Pimpri-Chinchwad 411022",2019-04-04,True,active
+S0063,ADM20250063,Zansi,Cherian,Female,2019-02-28,C02B,26,P0051,,,"33, Trivedi Marg, Pune 411006",2025-03-31,False,active
+S0064,ADM20170064,Ijaya,Date,Female,2011-11-05,C10C,14,P0052,ijaya.0064@students.example.org,6342275174,"72/855, Walia Marg, Pune 411011",2017-04-06,False,active
+S0065,ADM20260065,Gaurav,Doshi,Male,2008-10-31,C12C,11,P0053,gaurav.0065@students.example.org,7348858426,"900, Mistry Road, Pune 411041",2026-03-30,True,active
+S0066,ADM20170066,Faraj,Dewan,Male,2010-11-18,C10A,11,P0054,faraj.0066@students.example.org,,"722, Grewal Nagar, Pune 411036",2017-04-10,False,active
+S0067,ADM20160067,Viraj,Sachdev,Male,2011-02-28,C11A,25,P0055,viraj.0067@students.example.org,7785869321,"H.No. 38, Chanda Path, Pune 411021",2016-04-07,True,active
+S0068,ADM20180068,Champak,Ray,Male,2011-04-14,C09B,6,P0056,champak.0068@students.example.org,6539772075,"807, Bhardwaj Nagar, Pune 411005",2018-04-01,True,active
+S0069,ADM20240069,Upma,Pandit,Female,2011-12-13,C10A,26,P0057,upma.0069@students.example.org,7137233995,"H.No. 283, Sami Zila, Pune 411045",2024-03-21,True,active
+S0070,ADM20250070,Udyati,Iyengar,Female,2013-12-14,C07A,21,P0058,udyati.0070@students.example.org,,"735, Wason Street, Pune 411005",2025-04-10,True,active
+S0071,ADM20210071,Jagvi,Sampath,Female,2014-12-27,C06A,8,P0059,jagvi.0071@students.example.org,,"34/789, Chand Chowk, Pune 411059",2021-03-29,True,active
+S0072,ADM20160072,Ishani,Hayre,Female,2009-05-01,C11B,13,P0060,ishani.0072@students.example.org,8864967040,"H.No. 92, Gera Zila, Pimpri-Chinchwad 411055",2016-04-04,False,active
+S0073,ADM20250073,Rushil,Sant,Male,2015-10-28,C05B,24,P0061,,,"H.No. 824, Patla Road, Pune 411039",2025-03-30,True,active
+S0074,ADM20220074,Eshana,Andra,Female,2015-07-30,C05A,9,P0062,,,"H.No. 57, Chokshi Street, Pune 411022",2022-03-23,False,active
+S0075,ADM20240075,Lakshmi,Kapadia,Female,2018-02-28,C03B,19,P0063,,,"99, Narain Nagar, Pune 411044",2024-04-06,False,active
+S0076,ADM20190076,Manya,Brar,Female,2013-07-25,C08C,16,P0064,manya.0076@students.example.org,,"H.No. 88, Chaudhari Circle, Pune 411030",2019-03-31,False,active
+S0077,ADM20240077,Neelima,Brar,Female,2017-09-06,C03A,18,P0064,,,"H.No. 88, Chaudhari Circle, Pune 411030",2024-03-21,True,active
+S0078,ADM20230078,Vasatika,Barad,Female,2014-04-16,C06C,27,P0065,vasatika.0078@students.example.org,,"H.No. 879, Raju Zila, Pimpri-Chinchwad 411054",2023-04-03,False,active
+S0079,ADM20260079,Chakradhar,Srinivas,Male,2019-10-14,C01B,5,P0066,,,"H.No. 20, Ramanathan Zila, Pune 411045",2026-03-20,False,active
+S0080,ADM20210080,Faraj,Ganguly,Male,2010-12-21,C10C,10,P0067,faraj.0080@students.example.org,6506365762,"H.No. 198, Natt Zila, Pune 411003",2021-03-27,False,active
+S0081,ADM20220081,Mitesh,Ganguly,Male,2009-12-14,C12B,16,P0067,mitesh.0081@students.example.org,,"H.No. 198, Natt Zila, Pune 411003",2022-03-31,True,active
+S0082,ADM20250082,Ansh,Sinha,Male,2018-05-24,C02C,4,P0068,,,"73/638, Sahota Path, Pune 411051",2025-04-06,True,active
+S0083,ADM20250083,Yash,Sinha,Male,2008-08-14,C12B,27,P0068,yash.0083@students.example.org,8742207545,"73/638, Sahota Path, Pune 411051",2025-03-22,False,active
+S0084,ADM20250084,Wyatt,Krish,Male,2015-06-26,C05A,25,P0069,,,"197, Raj, Pune 411027",2025-04-03,True,active
+S0085,ADM20260085,Manan,Wagle,Male,2016-03-13,C06C,17,P0070,manan.0085@students.example.org,,"608, Dey Chowk, Pune 411053",2026-03-23,False,active
+S0086,ADM20250086,Fiyaz,Khosla,Male,2015-01-30,C06B,6,P0071,fiyaz.0086@students.example.org,,"H.No. 69, Pandit Nagar, Pune 411008",2025-03-21,False,active
+S0087,ADM20250087,Tanmayi,Wali,Female,2018-11-08,C02A,24,P0072,,,"918, Shankar Street, Pimpri-Chinchwad 411051",2025-03-26,True,active
+S0088,ADM20160088,Karan,Choudhry,Male,2009-11-19,C11C,15,P0073,karan.0088@students.example.org,9390800286,"03, Behl Ganj, Pune 411004",2016-03-22,False,active
+S0089,ADM20260089,Udarsh,Gara,Male,2017-05-02,C03C,21,P0074,,,"H.No. 420, D’Alia Ganj, Pimpri-Chinchwad 411041",2026-03-24,False,active
+S0090,ADM20260090,Hamsini,Banik,Female,2020-03-26,C01C,7,P0075,,,"03/70, Chand Road, Pune 411013",2026-03-28,True,active
+S0091,ADM20160091,Bimala,Bhatti,Female,2009-08-02,C11C,3,P0076,bimala.0091@students.example.org,,"H.No. 490, Lad Chowk, Pune 411062",2016-03-26,True,active
+S0092,ADM20240092,Ronith,Ganesh,Male,2017-03-09,C04C,21,P0077,,,"08, Kari Path, Pune 411057",2024-03-22,True,active
+S0093,ADM20240093,Vincent,Ganesh,Male,2010-10-13,C10B,26,P0077,vincent.0093@students.example.org,,"08, Kari Path, Pune 411057",2024-03-25,False,active
+S0094,ADM20200094,Gaurav,Chahal,Male,2010-02-01,C12C,10,P0078,gaurav.0094@students.example.org,6884824244,"H.No. 668, Sastry Zila, Pune 411029",2020-03-27,True,active
+S0095,ADM20220095,Vivaan,Garg,Male,2016-02-15,C05B,27,P0079,,,"38/56, Ganguly Road, Pune 411001",2022-04-09,False,active
+S0096,ADM20200096,Chakradhar,Garg,Male,2013-12-13,C07A,4,P0079,chakradhar.0096@students.example.org,,"38/56, Ganguly Road, Pune 411001",2020-03-21,False,active
+S0097,ADM20260097,Harita,Bahl,Female,2020-09-04,C01B,10,P0080,,,"29/837, Naidu Street, Pune 411052",2026-03-27,False,active
+S0098,ADM20260098,Yashvi,Talwar,Female,2013-09-22,C07C,28,P0081,yashvi.0098@students.example.org,,"H.No. 617, Nigam Marg, Pimpri-Chinchwad 411055",2026-03-21,False,active
+S0099,ADM20170099,Mitesh,Parekh,Male,2010-09-16,C10B,16,P0082,mitesh.0099@students.example.org,,"43/163, Gola Road, Pune 411013",2017-03-23,False,active
+S0100,ADM20260100,Jairaj,Wali,Male,2009-06-02,C11A,11,P0083,jairaj.0100@students.example.org,,"H.No. 27, Chatterjee, Pune 411020",2026-03-25,False,active
+S0101,ADM20240101,Nimrat,Sinha,Female,2018-01-12,C03C,14,P0084,,,"H.No. 120, Wable, Pune 411049",2024-03-28,True,active
+S0102,ADM20240102,Aarnav,Divan,Male,2015-04-19,C05C,1,P0085,,,"H.No. 794, Raj Street, Pune 411012",2024-03-22,False,active
+S0103,ADM20170103,Theodore,Sawhney,Male,2011-02-06,C10C,23,P0086,theodore.0103@students.example.org,8800307239,"571, Mahal Marg, Pimpri-Chinchwad 411054",2017-03-31,False,active
+S0104,ADM20170104,Naksh,Sawhney,Male,2011-05-04,C10B,17,P0087,naksh.0104@students.example.org,9878045118,"96, Minhas Chowk, Pune 411047",2017-03-31,False,active
+S0105,ADM20190105,Fitan,Ganguly,Male,2010-10-21,C10A,12,P0088,fitan.0105@students.example.org,8255757988,"346, Nanda Ganj, Pune 411022",2019-03-29,False,active
+S0106,ADM20260106,Max,Chaudhuri,Male,2018-12-29,C02B,12,P0089,,,"958, Johal Marg, Pune 411018",2026-03-26,False,active
+S0107,ADM20260107,Matthew,Yohannan,Male,2014-11-29,C06A,12,P0090,matthew.0107@students.example.org,,"H.No. 73, Trivedi Street, Pune 411056",2026-04-06,True,active
+S0108,ADM20230108,Yadavi,Barad,Female,2016-09-28,C04B,24,P0091,,,"692, Prashad Chowk, Pimpri-Chinchwad 411061",2023-03-30,False,active
+S0109,ADM20260109,Yashodhara,Bhargava,Female,2016-09-24,C04B,26,P0092,,,"85/84, Kara Marg, Pune 411040",2026-03-21,False,active
+S0110,ADM20180110,Ucchal,Mangal,Female,2010-07-08,C10A,24,P0093,ucchal.0110@students.example.org,6706832790,"H.No. 68, Arya Ganj, Pune 411048",2018-04-02,False,active
+S0111,ADM20240111,Zansi,Mangal,Female,2012-09-12,C08A,28,P0093,zansi.0111@students.example.org,,"H.No. 68, Arya Ganj, Pune 411048",2024-03-29,True,active
+S0112,ADM20230112,Chatresh,Sanghvi,Male,2016-04-03,C04A,8,P0094,,,"896, Balakrishnan Path, Pune 411020",2023-03-31,True,active
+S0113,ADM20180113,Jacob,Sanghvi,Male,2011-04-28,C09A,11,P0094,jacob.0113@students.example.org,,"896, Balakrishnan Path, Pune 411020",2018-04-06,False,active
+S0114,ADM20150114,Rachit,Kale,Male,2009-07-14,C12B,21,P0095,rachit.0114@students.example.org,8541035219,"67/26, Gupta Circle, Pimpri-Chinchwad 411003",2015-04-03,True,active
+S0115,ADM20220115,Amruta,Kale,Female,2015-10-31,C05C,3,P0095,,,"67/26, Gupta Circle, Pimpri-Chinchwad 411003",2022-03-28,False,active
+S0116,ADM20240116,Chandran,Chad,Male,2017-08-08,C03B,13,P0096,,,"617, Palan, Pimpri-Chinchwad 411050",2024-04-09,True,active
+S0117,ADM20220117,Faqid,Saha,Male,2008-05-16,C12B,11,P0097,faqid.0117@students.example.org,8465465884,"H.No. 01, Om Zila, Pune 411034",2022-03-28,False,active
+S0118,ADM20150118,Diya,Sharma,Female,2009-04-14,C12B,9,P0098,diya.0118@students.example.org,8454852260,"13/875, Golla, Pune 411006",2015-04-09,True,active
+S0119,ADM20220119,Caleb,Sharma,Male,2014-03-31,C08A,4,P0098,caleb.0119@students.example.org,,"13/875, Golla, Pune 411006",2022-03-21,False,active
+S0120,ADM20260120,Dominic,Pal,Male,2019-12-26,C01A,9,P0099,,,"71, Sampath Circle, Pune 411048",2026-04-08,False,active
+S0121,ADM20220121,Udarsh,Chand,Male,2015-09-05,C05A,21,P0100,,,"17, Bhat Chowk, Pune 411035",2022-03-21,False,active
+S0122,ADM20180122,Jeet,Soman,Male,2011-05-20,C09C,10,P0101,jeet.0122@students.example.org,,"H.No. 626, Kumer Zila, Pimpri-Chinchwad 411016",2018-03-23,True,active
+S0123,ADM20240123,Kai,Samra,Male,2018-11-02,C03A,14,P0102,,,"029, Mohanty, Pune 411008",2024-04-08,False,active
+S0124,ADM20170124,Urishilla,Samra,Female,2011-10-09,C10C,25,P0102,urishilla.0124@students.example.org,9829413045,"029, Mohanty, Pune 411008",2017-03-23,True,active
+S0125,ADM20240125,Odika,Chaudry,Female,2017-04-09,C03A,19,P0103,,,"H.No. 619, Lalla, Pimpri-Chinchwad 411026",2024-04-05,False,active
+S0126,ADM20210126,Ladli,Sane,Female,2014-11-16,C06A,11,P0104,ladli.0126@students.example.org,,"98/286, Bandi Road, Pune 411027",2021-04-07,False,active
+S0127,ADM20170127,Finn,Vyas,Male,2010-11-10,C11A,7,P0105,finn.0127@students.example.org,8809639576,"43, Sathe, Pimpri-Chinchwad 411061",2017-03-26,False,active
+S0128,ADM20250128,Aadi,Parmar,Male,2019-02-09,C02C,1,P0106,,,"H.No. 41, Koshy, Pune 411021",2025-04-05,False,active
+S0129,ADM20170129,Chatresh,Hora,Male,2012-02-10,C10A,4,P0107,chatresh.0129@students.example.org,9007898873,"15/669, Puri Chowk, Pune 411017",2017-03-31,False,active
+S0130,ADM20150130,Reyansh,Pradhan,Male,2009-12-30,C12B,22,P0108,reyansh.0130@students.example.org,,"59/65, Parekh Nagar, Pune 411022",2015-04-05,False,active
+S0131,ADM20230131,Parth,Pradhan,Male,2017-03-13,C04B,15,P0108,,,"59/65, Parekh Nagar, Pune 411022",2023-04-03,False,active
+S0132,ADM20170132,Ladli,Pradhan,Female,2010-05-18,C10C,17,P0108,ladli.0132@students.example.org,9854587108,"59/65, Parekh Nagar, Pune 411022",2017-03-21,True,active
+S0133,ADM20190133,Manan,Srinivasan,Male,2013-02-17,C08A,13,P0109,manan.0133@students.example.org,,"70, Bajaj, Pune 411054",2019-04-07,False,active
+S0134,ADM20220134,Kabir,Zachariah,Male,2015-05-13,C05B,13,P0110,,,"H.No. 64, Mital Marg, Pune 411050",2022-03-29,True,active
+S0135,ADM20260135,Vedant,Agate,Male,2021-01-24,C01A,23,P0111,,,"H.No. 132, Peri Nagar, Pimpri-Chinchwad 411024",2026-03-30,False,active
+S0136,ADM20200136,Dalbir,Chauhan,Male,2013-08-24,C07B,9,P0112,dalbir.0136@students.example.org,,"H.No. 21, Karnik Marg, Pune 411061",2020-04-05,False,active
+S0137,ADM20230137,Luke,Bhavsar,Male,2013-10-17,C07C,16,P0113,luke.0137@students.example.org,,"60/27, Bajwa Circle, Pimpri-Chinchwad 411004",2023-04-04,False,active
+S0138,ADM20250138,Fitan,Rege,Male,2018-05-23,C02B,4,P0114,,,"064, Loke Street, Pimpri-Chinchwad 411049",2025-03-23,False,active
+S0139,ADM20210139,Ethan,Ranganathan,Male,2016-02-08,C06C,11,P0115,ethan.0139@students.example.org,,"96, Sastry Chowk, Pune 411006",2021-03-23,True,active
+S0140,ADM20220140,Forum,Acharya,Female,2015-03-26,C07A,9,P0116,forum.0140@students.example.org,,"634, Viswanathan Chowk, Pune 411043",2022-03-29,True,active
+S0141,ADM20150141,Pranit,Jha,Male,2009-06-28,C12C,20,P0117,pranit.0141@students.example.org,,"40/137, Bose Marg, Pune 411047",2015-04-09,False,active
+S0142,ADM20250142,Indali,Raman,Female,2019-07-16,C02B,7,P0118,,,"H.No. 91, Kanda Road, Pimpri-Chinchwad 411057",2025-03-22,False,active
+S0143,ADM20160143,Isaiah,Oak,Male,2009-10-29,C11A,9,P0119,isaiah.0143@students.example.org,,"H.No. 88, Bora Zila, Pune 411015",2016-03-28,False,active
+S0144,ADM20220144,Vincent,Oak,Male,2012-08-01,C08A,24,P0119,vincent.0144@students.example.org,,"H.No. 88, Bora Zila, Pune 411015",2022-03-26,False,active
+S0145,ADM20260145,Ladli,Pall,Female,2014-02-13,C07C,14,P0120,ladli.0145@students.example.org,,"384, Ramakrishnan Zila, Pimpri-Chinchwad 411050",2026-03-23,False,active
+S0146,ADM20220146,Luke,Sinha,Male,2013-04-19,C07C,17,P0121,luke.0146@students.example.org,,"257, Deshmukh Zila, Pune 411001",2022-03-25,False,active
+S0147,ADM20220147,Aryan,Sinha,Male,2016-02-26,C05A,4,P0121,,,"257, Deshmukh Zila, Pune 411001",2022-03-22,True,active
+S0148,ADM20260148,Utkarsh,Pai,Male,2019-06-20,C01B,28,P0122,,,"04, Loyal Street, Pimpri-Chinchwad 411047",2026-03-20,False,active
+S0149,ADM20170149,Wriddhish,Ramaswamy,Male,2010-04-05,C10C,28,P0123,wriddhish.0149@students.example.org,,"H.No. 14, Bora Marg, Pimpri-Chinchwad 411050",2017-03-31,True,active
+S0150,ADM20260150,Isha,Mutti,Female,2020-02-29,C01C,10,P0124,,,"014, Chana Marg, Pimpri-Chinchwad 411022",2026-04-02,False,active
+S0151,ADM20220151,Jonathan,Jain,Male,2016-08-30,C05C,10,P0125,,,"H.No. 30, Chandra Path, Pune 411017",2022-03-26,True,active
+S0152,ADM20170152,Wishi,Tara,Female,2011-01-30,C10C,27,P0126,wishi.0152@students.example.org,6090776448,"93/05, Tailor, Pune 411002",2017-03-30,True,active
+S0153,ADM20210153,Orinder,Sanghvi,Male,2014-06-11,C06A,14,P0127,orinder.0153@students.example.org,,"H.No. 38, Vohra Road, Pune 411058",2021-03-22,False,active
+S0154,ADM20190154,Warinder,Rau,Male,2012-11-07,C09C,23,P0128,warinder.0154@students.example.org,8069837632,"70, Baral, Pune 411039",2019-04-04,False,active
+S0155,ADM20260155,Siddharth,Dhingra,Male,2019-04-22,C02A,23,P0129,,,"H.No. 514, Kibe Zila, Pune 411062",2026-03-31,True,active
+S0156,ADM20250156,Vyanjana,Kar,Female,2017-07-08,C03A,27,P0130,,,"701, Wable Nagar, Pimpri-Chinchwad 411025",2025-03-20,False,active
+S0157,ADM20260157,Parth,Kar,Male,2021-03-31,C01A,18,P0130,,,"701, Wable Nagar, Pimpri-Chinchwad 411025",2026-03-23,False,active
+S0158,ADM20260158,Mekhala,Gera,Female,2019-05-23,C01C,16,P0131,,,"942, Sankar Road, Pune 411012",2026-03-23,False,active
+S0159,ADM20210159,Wishi,Sami,Female,2014-08-22,C06B,27,P0132,wishi.0159@students.example.org,,"166, Kale Path, Pune 411015",2021-04-01,False,active
+S0160,ADM20240160,Victor,Lala,Male,2011-09-17,C09A,27,P0133,victor.0160@students.example.org,6181001049,"58/134, Buch Street, Pune 411027",2024-04-04,False,active
+S0161,ADM20160161,Anvi,Goda,Female,2011-02-05,C11C,2,P0134,anvi.0161@students.example.org,6424055340,"H.No. 96, Sha Chowk, Pimpri-Chinchwad 411029",2016-03-30,False,active
+S0162,ADM20220162,Tanveer,Mahal,Male,2015-09-17,C05C,21,P0135,,,"04/751, Vohra Marg, Pune 411044",2022-03-26,False,active
+S0163,ADM20260163,Jatin,Murthy,Male,2020-12-26,C01B,15,P0136,,,"H.No. 410, Dayal Circle, Pimpri-Chinchwad 411026",2026-04-05,True,active
+S0164,ADM20240164,Frederick,Nanda,Male,2011-01-31,C11C,8,P0137,frederick.0164@students.example.org,7542906841,"H.No. 94, Mander Nagar, Pune 411013",2024-03-24,False,active
+S0165,ADM20220165,Kiaan,Mahal,Male,2012-02-07,C09A,15,P0138,kiaan.0165@students.example.org,,"81, Dave Circle, Pune 411031",2022-03-26,True,active
+S0166,ADM20210166,Aarush,Lata,Male,2010-01-27,C12C,1,P0139,aarush.0166@students.example.org,9830345212,"619, Raval Path, Pune 411042",2021-04-03,False,active
+S0167,ADM20250167,Yash,Acharya,Male,2016-06-07,C04B,25,P0140,,,"H.No. 052, Bail Nagar, Pune 411051",2025-03-24,False,active
+S0168,ADM20230168,Yatin,Behl,Male,2017-01-26,C04A,26,P0141,,,"03, Dugal, Pune 411003",2023-04-05,False,active
+S0169,ADM20150169,Nachiket,Iyer,Male,2009-09-07,C12A,15,P0142,nachiket.0169@students.example.org,7408452647,"H.No. 70, Bansal Ganj, Pune 411011",2015-04-02,False,active
+S0170,ADM20220170,Brinda,Vohra,Female,2015-12-20,C05A,6,P0143,,,"81, Ratta Marg, Pune 411055",2022-03-30,False,active
+S0171,ADM20260171,Amrita,Cheema,Female,2019-06-06,C01C,1,P0144,,,"511, Grewal Nagar, Pimpri-Chinchwad 411047",2026-03-25,False,active
+S0172,ADM20260172,Aarush,Korpal,Male,2015-03-16,C06B,1,P0145,aarush.0172@students.example.org,,"H.No. 040, Aggarwal Ganj, Pimpri-Chinchwad 411023",2026-03-27,False,active
+S0173,ADM20210173,Om,More,Male,2013-10-09,C07A,17,P0146,om.0173@students.example.org,,"716, Chaudhari Chowk, Pune 411010",2021-04-05,True,active
+S0174,ADM20200174,Yashodhara,Panchal,Female,2015-01-13,C07A,26,P0147,yashodhara.0174@students.example.org,,"H.No. 126, Basak Chowk, Pune 411040",2020-03-25,False,active
+S0175,ADM20260175,Hamsini,Chander,Female,2020-12-17,C01C,8,P0148,,,"05, Ghose Chowk, Pune 411044",2026-04-06,False,active
+S0176,ADM20200176,Shaurya,Jani,Male,2008-04-04,C12A,19,P0149,shaurya.0176@students.example.org,6230012301,"33/702, Chaudhuri Chowk, Pune 411032",2020-04-06,True,active
+S0177,ADM20200177,Wishi,Das,Female,2013-11-07,C07A,24,P0150,wishi.0177@students.example.org,,"999, Master Zila, Pune 411003",2020-03-22,False,active
+S0178,ADM20170178,Baghyawati,Bajaj,Female,2011-11-12,C10C,4,P0151,baghyawati.0178@students.example.org,,"H.No. 54, Murthy Circle, Pune 411054",2017-04-01,False,active
+S0179,ADM20190179,Siddharth,Bajaj,Male,2012-04-13,C08A,22,P0151,siddharth.0179@students.example.org,,"H.No. 54, Murthy Circle, Pune 411054",2019-03-20,False,active
+S0180,ADM20170180,Nitara,Rana,Female,2012-02-10,C10B,21,P0152,nitara.0180@students.example.org,,"H.No. 676, Din Circle, Pune 411042",2017-03-20,False,active
+S0181,ADM20200181,Riya,Sheth,Female,2013-09-20,C07C,24,P0153,riya.0181@students.example.org,,"12/41, Dyal Chowk, Pune 411029",2020-04-05,True,active
+S0182,ADM20260182,Kevin,Sheth,Male,2017-10-02,C04A,15,P0153,,,"12/41, Dyal Chowk, Pune 411029",2026-03-27,True,active
+S0183,ADM20260183,Abhimanyu,Kapur,Male,2016-05-08,C05B,3,P0154,,,"829, Ghosh Nagar, Pune 411027",2026-04-09,True,active
+S0184,ADM20160184,Gautami,Wable,Female,2010-02-22,C11B,11,P0155,gautami.0184@students.example.org,9819577479,"204, Raval Street, Pimpri-Chinchwad 411054",2016-04-06,True,active
+S0185,ADM20250185,Yoshita,Vig,Female,2017-09-23,C03B,27,P0156,,,"09/506, Dar Nagar, Pune 411028",2025-04-03,True,active
+S0186,ADM20250186,Charles,Sengupta,Male,2020-03-30,C02C,8,P0157,,,"H.No. 517, Bhagat Circle, Pune 411020",2025-03-28,False,active
+S0187,ADM20240187,Urmi,Kaul,Female,2017-04-22,C03A,24,P0158,,,"H.No. 26, Patla, Pimpri-Chinchwad 411032",2024-04-03,False,active
+S0188,ADM20230188,Charvi,Hayer,Female,2017-01-01,C04B,5,P0159,,,"60, Deol Circle, Pimpri-Chinchwad 411019",2023-03-30,False,active
+S0189,ADM20250189,Saksham,Hayer,Male,2017-02-27,C05B,25,P0159,,,"60, Deol Circle, Pimpri-Chinchwad 411019",2025-04-02,False,active
+S0190,ADM20200190,Anvi,Chopra,Female,2014-03-29,C07B,4,P0160,anvi.0190@students.example.org,,"856, Shah Nagar, Pune 411033",2020-04-05,False,active
+S0191,ADM20250191,Harsh,Bahri,Male,2018-09-23,C02B,6,P0161,,,"869, Natt Marg, Pimpri-Chinchwad 411060",2025-03-31,False,active
+S0192,ADM20240192,Anay,Lad,Male,2019-01-24,C03B,4,P0162,,,"46, Nagi Path, Pune 411059",2024-04-06,False,active
+S0193,ADM20230193,Bimala,Bhatti,Female,2017-06-15,C04B,4,P0163,,,"H.No. 006, Sundaram Ganj, Pune 411010",2023-04-06,True,active
+S0194,ADM20210194,Sathvik,Som,Male,2012-09-16,C08A,21,P0164,sathvik.0194@students.example.org,,"433, Bora Path, Pune 411042",2021-04-10,False,active
+S0195,ADM20190195,Jonathan,Nigam,Male,2012-08-28,C08A,11,P0165,jonathan.0195@students.example.org,,"86/80, Nair Zila, Pune 411015",2019-03-21,False,active
+S0196,ADM20200196,Parth,Kalla,Male,2013-05-18,C07C,22,P0166,parth.0196@students.example.org,,"H.No. 030, Goel Street, Pune 411036",2020-03-21,False,active
+S0197,ADM20220197,Aadi,Kalla,Male,2010-01-29,C12A,1,P0166,aadi.0197@students.example.org,7292414368,"H.No. 030, Goel Street, Pune 411036",2022-03-28,False,active
+S0198,ADM20220198,Ekapad,Dugar,Male,2015-06-15,C06B,5,P0167,ekapad.0198@students.example.org,,"051, Magar Zila, Pune 411048",2022-04-02,False,active
+S0199,ADM20240199,Jeremiah,Dugar,Male,2013-01-20,C09B,14,P0167,jeremiah.0199@students.example.org,8317096871,"051, Magar Zila, Pune 411048",2024-03-22,True,active
+S0200,ADM20210200,Saksham,Dada,Male,2015-01-28,C06A,17,P0168,saksham.0200@students.example.org,,"H.No. 908, Kala Street, Pimpri-Chinchwad 411055",2021-04-10,False,active
+S0201,ADM20260201,Ranbir,Bhatti,Male,2020-03-27,C01B,23,P0169,,,"122, Kalita Street, Pimpri-Chinchwad 411009",2026-04-07,False,active
+S0202,ADM20220202,Pranit,Jayaraman,Male,2016-02-19,C05A,16,P0170,,,"60, Arora Road, Pune 411059",2022-03-25,False,active
+S0203,ADM20180203,Kabir,Mody,Male,2012-02-04,C09C,11,P0171,kabir.0203@students.example.org,6221636797,"85, Doshi Road, Pune 411060",2018-04-10,True,active
+S0204,ADM20250204,Nilima,Dey,Female,2020-03-15,C02C,18,P0172,,,"H.No. 12, Suri, Pune 411052",2025-03-22,False,active
+S0205,ADM20190205,Isaac,Kumer,Male,2009-08-17,C12B,13,P0173,isaac.0205@students.example.org,,"04, Chakrabarti Chowk, Pune 411029",2019-04-01,True,active
+S0206,ADM20250206,Vasana,Kari,Female,2019-03-05,C02B,23,P0174,,,"55/049, Patla Marg, Pimpri-Chinchwad 411054",2025-04-10,False,active
+S0207,ADM20160207,Harsh,Apte,Male,2009-04-27,C11C,11,P0175,harsh.0207@students.example.org,9558868328,"H.No. 64, Kari Ganj, Pune 411017",2016-03-29,False,active
+S0208,ADM20230208,Aashi,Upadhyay,Female,2016-08-28,C04A,1,P0176,,,"87, Chopra Chowk, Pimpri-Chinchwad 411022",2023-04-05,False,active
+S0209,ADM20230209,Keya,Rattan,Female,2015-08-18,C05C,11,P0177,,,"H.No. 69, Basu Road, Pune 411008",2023-03-22,True,active
+S0210,ADM20250210,Veda,Rattan,Female,2013-12-03,C07B,25,P0177,veda.0210@students.example.org,,"H.No. 69, Basu Road, Pune 411008",2025-03-28,False,active
+S0211,ADM20220211,Robert,Gokhale,Male,2016-10-08,C05B,23,P0178,,,"83, Salvi Street, Pune 411022",2022-03-29,False,active
+S0212,ADM20190212,Aarnav,Gokhale,Male,2013-02-20,C08C,1,P0178,aarnav.0212@students.example.org,,"83, Salvi Street, Pune 411022",2019-03-22,False,active
+S0213,ADM20240213,Ayush,Sood,Male,2019-01-29,C03B,6,P0179,,,"96/51, Mittal Marg, Pune 411022",2024-03-26,False,active
+S0214,ADM20240214,Timothy,Tata,Male,2012-07-22,C08C,26,P0180,timothy.0214@students.example.org,,"39/622, Walia Nagar, Pimpri-Chinchwad 411031",2024-03-30,False,active
+S0215,ADM20240215,Yahvi,Rout,Female,2018-06-30,C03C,28,P0181,,,"97/110, Vasa Nagar, Pune 411057",2024-03-25,False,active
+S0216,ADM20230216,Abhiram,Reddy,Male,2016-05-03,C04A,2,P0182,,,"822, Tak Nagar, Pune 411014",2023-03-24,False,active
+S0217,ADM20250217,Ekbal,Chahal,Male,2018-09-15,C02A,10,P0183,,,"84/42, Varty Chowk, Pune 411029",2025-04-07,True,active
+S0218,ADM20180218,Ati,Chahal,Female,2011-07-05,C09B,3,P0183,ati.0218@students.example.org,,"84/42, Varty Chowk, Pune 411029",2018-03-29,True,active
+S0219,ADM20230219,Madhavi,Raghavan,Female,2018-02-24,C04B,8,P0184,,,"H.No. 31, Sarna Chowk, Pimpri-Chinchwad 411012",2023-04-09,False,active
+S0220,ADM20190220,Thomas,Sandal,Male,2013-06-03,C08C,25,P0185,thomas.0220@students.example.org,,"231, Som Marg, Pune 411026",2019-04-08,True,active
+S0221,ADM20260221,Udarsh,Sandal,Male,2020-04-29,C01C,24,P0185,,,"231, Som Marg, Pune 411026",2026-04-02,False,active
+S0222,ADM20200222,Shravya,Dutt,Female,2013-12-30,C07B,24,P0186,shravya.0222@students.example.org,,"H.No. 534, Sathe Road, Pune 411044",2020-04-09,False,active
+S0223,ADM20230223,Henry,Sarna,Male,2017-09-29,C04C,9,P0187,,,"189, Banik, Pimpri-Chinchwad 411039",2023-04-05,True,active
+S0224,ADM20150224,Geetika,Kalita,Female,2008-04-01,C12C,12,P0188,geetika.0224@students.example.org,,"668, Dugar Marg, Pune 411017",2015-04-05,True,active
+S0225,ADM20250225,Chakradev,Shroff,Male,2018-10-25,C02C,7,P0189,,,"31/29, Suresh Road, Pune 411048",2025-03-29,False,active
+S0226,ADM20150226,Manan,Prabhu,Male,2010-03-26,C12C,16,P0190,manan.0226@students.example.org,6998013948,"95/292, Swaminathan Nagar, Pune 411044",2015-03-28,False,active
+S0227,ADM20260227,Vrinda,Garg,Female,2019-03-13,C02C,26,P0191,,,"H.No. 79, Gulati Circle, Pimpri-Chinchwad 411055",2026-03-27,False,active
+S0228,ADM20260228,Tanay,Chatterjee,Male,2021-01-23,C01C,20,P0192,,,"452, Banerjee Marg, Pune 411009",2026-03-28,True,active
+S0229,ADM20220229,Samesh,Kuruvilla,Male,2017-01-09,C05B,26,P0193,,,"H.No. 145, Mangat, Pune 411030",2022-04-09,False,active
+S0230,ADM20190230,Amol,Kuruvilla,Male,2012-11-05,C08B,1,P0193,amol.0230@students.example.org,,"H.No. 145, Mangat, Pune 411030",2019-03-21,False,active
+S0231,ADM20190231,Neel,Sani,Male,2013-03-29,C08A,15,P0194,neel.0231@students.example.org,,"H.No. 00, Loyal Chowk, Pune 411023",2019-04-02,False,active
+S0232,ADM20200232,Devika,Sani,Female,2014-06-29,C07B,10,P0194,devika.0232@students.example.org,,"H.No. 00, Loyal Chowk, Pune 411023",2020-03-29,False,active
+S0233,ADM20260233,Ansh,Mane,Male,2012-07-30,C09B,1,P0195,ansh.0233@students.example.org,7207988447,"H.No. 331, Sangha Path, Pune 411052",2026-04-07,False,active
+S0234,ADM20210234,Shivansh,Kuruvilla,Male,2013-11-02,C08B,23,P0196,shivansh.0234@students.example.org,,"81, Narula, Pune 411022",2021-04-10,False,active
+S0235,ADM20240235,Bhavini,Kuruvilla,Female,2017-12-11,C03B,11,P0196,,,"81, Narula, Pune 411022",2024-03-21,False,active
+S0236,ADM20190236,Ranbir,Aurora,Male,2013-07-02,C08B,21,P0197,ranbir.0236@students.example.org,,"H.No. 954, More Road, Pimpri-Chinchwad 411027",2019-04-09,False,active
+S0237,ADM20200237,Bhavini,Aurora,Female,2011-11-10,C09B,5,P0197,bhavini.0237@students.example.org,,"H.No. 954, More Road, Pimpri-Chinchwad 411027",2020-04-03,True,active
+S0238,ADM20230238,Bhavya,Peri,Female,2016-10-15,C04A,5,P0198,,,"53, Desai, Pune 411026",2023-03-20,False,active
+S0239,ADM20240239,Bachittar,Bawa,Male,2017-08-23,C03A,3,P0199,,,"H.No. 90, Gala, Pimpri-Chinchwad 411008",2024-04-03,False,active
+S0240,ADM20180240,Indrajit,Thaman,Male,2012-03-27,C09C,7,P0200,indrajit.0240@students.example.org,6807519115,"95/31, Gola Road, Pimpri-Chinchwad 411053",2018-04-09,True,active
+S0241,ADM20230241,Nihal,Sunder,Male,2017-01-21,C04A,19,P0201,,,"69/795, Sahni Zila, Pimpri-Chinchwad 411024",2023-04-07,False,active
+S0242,ADM20230242,Ojas,Mani,Male,2017-02-02,C04B,14,P0202,,,"44, Apte Circle, Pune 411044",2023-04-05,False,active
+S0243,ADM20260243,Nihal,Loke,Male,2018-12-09,C02A,19,P0203,,,"65/585, Devi Marg, Pune 411007",2026-03-26,False,active
+S0244,ADM20220244,Gautam,Loke,Male,2013-04-10,C07B,15,P0203,gautam.0244@students.example.org,,"65/585, Devi Marg, Pune 411007",2022-03-23,True,active
+S0245,ADM20200245,Leena,Walla,Female,2010-02-26,C11C,16,P0204,leena.0245@students.example.org,7458568474,"18, Kala Marg, Pune 411015",2020-03-20,False,active
+S0246,ADM20170246,Samesh,Balakrishnan,Male,2009-04-25,C12C,21,P0205,samesh.0246@students.example.org,9208224385,"H.No. 357, Bajaj Path, Pune 411003",2017-04-04,True,active
+S0247,ADM20170247,Bishakha,Mangat,Female,2010-05-19,C10A,3,P0206,bishakha.0247@students.example.org,7477067315,"69/814, Koshy Ganj, Pune 411035",2017-03-22,False,active
+S0248,ADM20200248,Vamakshi,Shukla,Female,2014-10-05,C07C,26,P0207,vamakshi.0248@students.example.org,,"074, Seshadri Chowk, Pune 411060",2020-03-22,False,active
+S0249,ADM20260249,Tanveer,Raju,Male,2016-01-27,C06A,20,P0208,tanveer.0249@students.example.org,,"91/804, Borde Road, Pimpri-Chinchwad 411020",2026-04-05,False,active
+S0250,ADM20150250,Damini,Bir,Female,2010-03-05,C12A,7,P0209,damini.0250@students.example.org,9216019245,"H.No. 695, Kari Marg, Pune 411042",2015-03-31,True,active
+S0251,ADM20250251,Vansha,Madan,Female,2018-06-15,C03B,25,P0210,,,"H.No. 61, Bhasin Circle, Pimpri-Chinchwad 411051",2025-03-21,False,active
+S0252,ADM20220252,Manbir,Palla,Male,2012-03-11,C09B,15,P0211,manbir.0252@students.example.org,6482066319,"17/24, Ratta Marg, Pune 411049",2022-03-21,False,active
+S0253,ADM20240253,Eesha,Brahmbhatt,Female,2016-04-15,C04A,10,P0212,,,"H.No. 284, Nazareth Circle, Pune 411013",2024-04-10,False,active
+S0254,ADM20240254,Saanvi,Natarajan,Female,2009-11-16,C11A,20,P0213,saanvi.0254@students.example.org,9324230349,"57/978, Sunder Zila, Pimpri-Chinchwad 411020",2024-03-20,True,active
+S0255,ADM20160255,Orinder,Varughese,Male,2010-06-23,C11C,22,P0214,orinder.0255@students.example.org,8792834479,"99/61, Shanker Chowk, Pune 411025",2016-04-05,True,active
+S0256,ADM20150256,Mugdha,Nadig,Female,2009-09-22,C12A,14,P0215,mugdha.0256@students.example.org,7720217523,"60, Parsa Path, Pune 411054",2015-04-04,False,active
+S0257,ADM20180257,Girish,Nadig,Male,2011-07-15,C09A,10,P0215,girish.0257@students.example.org,,"60, Parsa Path, Pune 411054",2018-04-05,False,active
+S0258,ADM20230258,Rohan,Roy,Male,2017-12-21,C04C,20,P0216,,,"87/85, Boase Ganj, Pune 411002",2023-04-02,False,active
+S0259,ADM20170259,Harish,Grover,Male,2010-11-10,C10C,13,P0217,harish.0259@students.example.org,,"71/77, Verma Road, Pune 411024",2017-03-24,True,active
+S0260,ADM20190260,Tanvi,Grover,Female,2011-07-04,C09B,23,P0217,tanvi.0260@students.example.org,7467065200,"71/77, Verma Road, Pune 411024",2019-04-05,True,active
+S0261,ADM20190261,Frederick,Mallick,Male,2013-12-16,C08B,8,P0218,frederick.0261@students.example.org,,"019, Savant Zila, Pune 411043",2019-03-24,False,active
+S0262,ADM20230262,Ekapad,Mallick,Male,2017-08-07,C04A,11,P0218,,,"019, Savant Zila, Pune 411043",2023-03-20,False,active
+S0263,ADM20240263,Anvi,Bhagat,Female,2018-06-30,C03A,1,P0219,,,"50, Wali Path, Pune 411007",2024-04-01,False,active
+S0264,ADM20240264,Alexander,Soman,Male,2017-12-18,C03B,2,P0220,,,"54/57, Chahal, Pune 411052",2024-04-08,False,active
+S0265,ADM20210265,Dayamai,Soman,Female,2013-05-11,C08A,6,P0220,dayamai.0265@students.example.org,,"54/57, Chahal, Pune 411052",2021-03-23,False,active
+S0266,ADM20230266,Naksh,Rajan,Male,2015-04-15,C05C,16,P0221,,,"83/271, Mand Chowk, Pimpri-Chinchwad 411009",2023-03-25,True,active
+S0267,ADM20160267,Zaid,Dasgupta,Male,2009-06-05,C11C,28,P0222,zaid.0267@students.example.org,7117446594,"H.No. 11, Joshi Path, Pune 411021",2016-04-10,False,active
+S0268,ADM20150268,Baljiwan,Varkey,Male,2008-09-02,C12B,5,P0223,baljiwan.0268@students.example.org,,"67, Subramanian Road, Pune 411005",2015-03-30,True,active
+S0269,ADM20200269,Ekanta,Mohanty,Female,2008-05-06,C12A,8,P0224,ekanta.0269@students.example.org,,"312, Prabhakar Road, Pune 411029",2020-04-04,False,active
+S0270,ADM20250270,Neelima,Sura,Female,2018-07-27,C02A,18,P0225,,,"274, Arya Road, Pune 411056",2025-04-04,False,active
+S0271,ADM20260271,Harshil,Kapoor,Male,2016-08-08,C04C,8,P0226,,,"H.No. 28, More Street, Pimpri-Chinchwad 411057",2026-03-20,True,active
+S0272,ADM20230272,Chandresh,Das,Male,2017-07-06,C04A,6,P0227,,,"591, Jhaveri Circle, Pune 411046",2023-03-29,True,active
+S0273,ADM20160273,Rayaan,Mann,Male,2010-10-20,C11B,23,P0228,rayaan.0273@students.example.org,8352050003,"H.No. 41, Yadav Path, Pune 411020",2016-03-25,True,active
+S0274,ADM20170274,Rudra,Mann,Male,2010-10-31,C10A,21,P0228,rudra.0274@students.example.org,,"H.No. 41, Yadav Path, Pune 411020",2017-04-04,False,active
+S0275,ADM20190275,Hamsini,Mann,Female,2012-08-31,C08B,10,P0228,hamsini.0275@students.example.org,,"H.No. 41, Yadav Path, Pune 411020",2019-03-21,False,active
+S0276,ADM20180276,Rudra,Sinha,Male,2011-11-19,C09A,21,P0229,rudra.0276@students.example.org,7225211260,"H.No. 20, Dhar Road, Pune 411003",2018-04-07,False,active
+S0277,ADM20170277,Praneel,Pillay,Male,2010-08-19,C10A,18,P0230,praneel.0277@students.example.org,7270090572,"62/695, Keer Circle, Pune 411053",2017-03-28,False,active
+S0278,ADM20190278,Peter,Bhargava,Male,2012-07-08,C08B,18,P0231,peter.0278@students.example.org,,"H.No. 052, Rao Circle, Pimpri-Chinchwad 411012",2019-04-06,False,active
+S0279,ADM20190279,Atharv,Mody,Male,2008-12-17,C12C,3,P0232,atharv.0279@students.example.org,7506379824,"H.No. 51, Kapadia Circle, Pune 411009",2019-03-27,False,active
+S0280,ADM20160280,Adya,Mody,Female,2010-03-18,C11C,1,P0232,adya.0280@students.example.org,,"H.No. 51, Kapadia Circle, Pune 411009",2016-03-22,True,active
+S0281,ADM20180281,Varenya,Bansal,Female,2013-03-01,C09B,25,P0233,varenya.0281@students.example.org,7749727325,"H.No. 65, Narasimhan Path, Pune 411035",2018-04-03,True,active
+S0282,ADM20160282,Arunima,Gokhale,Female,2010-03-16,C11A,3,P0234,arunima.0282@students.example.org,8971478200,"H.No. 88, Kashyap Circle, Pune 411005",2016-03-23,False,active
+S0283,ADM20260283,Frederick,Garde,Male,2018-12-29,C02C,12,P0235,,,"54/908, Vig, Pimpri-Chinchwad 411008",2026-03-29,False,active
+S0284,ADM20210284,Deepa,Kannan,Female,2009-10-18,C11B,9,P0236,deepa.0284@students.example.org,6383535475,"059, Samra Nagar, Pune 411013",2021-03-29,True,active
+S0285,ADM20250285,Kashvi,Datta,Female,2018-01-15,C03A,16,P0237,,,"H.No. 53, Mukhopadhyay Path, Pune 411004",2025-03-26,False,active
+S0286,ADM20240286,Pranit,Lall,Male,2018-02-06,C03C,17,P0238,,,"H.No. 45, Nagarajan Zila, Pune 411025",2024-04-10,False,active
+S0287,ADM20220287,Ikshita,Lall,Female,2015-09-15,C05B,7,P0238,,,"H.No. 45, Nagarajan Zila, Pune 411025",2022-03-29,False,active
+S0288,ADM20200288,Gayathri,Lall,Female,2013-06-02,C07C,11,P0238,gayathri.0288@students.example.org,,"H.No. 45, Nagarajan Zila, Pune 411025",2020-03-28,False,active
+S0289,ADM20210289,Hitesh,Zachariah,Male,2015-01-07,C06C,12,P0239,hitesh.0289@students.example.org,,"H.No. 361, Savant Ganj, Pune 411010",2021-04-01,False,active
+S0290,ADM20250290,Nisha,Apte,Female,2018-12-03,C02C,19,P0240,,,"H.No. 26, Amble Circle, Pune 411034",2025-03-30,False,active
+S0291,ADM20250291,Samaksh,Tak,Male,2018-08-03,C02B,18,P0241,,,"H.No. 18, Solanki Ganj, Pune 411017",2025-04-02,False,active
+S0292,ADM20260292,Deepa,Tak,Female,2011-09-28,C09A,6,P0241,deepa.0292@students.example.org,8799002767,"H.No. 18, Solanki Ganj, Pune 411017",2026-04-09,True,active
+S0293,ADM20230293,Vasana,Dhillon,Female,2016-12-16,C04B,20,P0242,,,"82/57, Khalsa Path, Pimpri-Chinchwad 411003",2023-04-02,False,active
+S0294,ADM20240294,Rehaan,Banik,Male,2018-04-09,C03A,21,P0243,,,"H.No. 809, Yogi Nagar, Pimpri-Chinchwad 411038",2024-03-21,False,active
+S0295,ADM20220295,Gauri,Dugar,Female,2015-09-27,C05A,11,P0244,,,"264, Narang Road, Pune 411001",2022-04-01,True,active
+S0296,ADM20170296,Dipta,Tak,Female,2010-10-10,C10A,9,P0245,dipta.0296@students.example.org,7389849335,"80, Jha Road, Pune 411027",2017-04-09,False,active
+S0297,ADM20200297,Ekanta,Bath,Female,2012-05-28,C09B,8,P0246,ekanta.0297@students.example.org,8693217043,"26, Majumdar Zila, Pune 411051",2020-04-09,False,active
+S0298,ADM20180298,Wyatt,Ganguly,Male,2011-08-06,C09C,25,P0247,wyatt.0298@students.example.org,9181614139,"H.No. 21, Nigam Marg, Pune 411049",2018-04-05,True,active
+S0299,ADM20200299,Oscar,Rastogi,Male,2013-06-01,C07A,18,P0248,oscar.0299@students.example.org,,"26/058, Vohra Zila, Pune 411004",2020-04-03,False,active
+S0300,ADM20230300,Anjali,Zacharia,Female,2016-10-13,C04C,2,P0249,,,"990, Soni Chowk, Pune 411039",2023-03-24,False,active
+S0301,ADM20220301,Arunima,Chandran,Female,2010-01-26,C11B,3,P0250,arunima.0301@students.example.org,8514371919,"57, Ramachandran Nagar, Pune 411016",2022-04-03,False,active
+S0302,ADM20150302,Varsha,Dar,Female,2008-09-04,C12A,22,P0251,varsha.0302@students.example.org,6506669493,"64, Sen Road, Pune 411023",2015-04-05,False,active
+S0303,ADM20230303,Vasana,Vaidya,Female,2014-06-12,C06A,25,P0252,vasana.0303@students.example.org,,"89, Shukla Zila, Pimpri-Chinchwad 411049",2023-04-07,False,active
+S0304,ADM20250304,Upma,Vaidya,Female,2017-04-01,C03C,22,P0252,,,"89, Shukla Zila, Pimpri-Chinchwad 411049",2025-03-21,True,active
+S0305,ADM20250305,Azaan,Vaidya,Male,2019-03-03,C02B,1,P0252,,,"89, Shukla Zila, Pimpri-Chinchwad 411049",2025-03-25,False,active
+S0306,ADM20240306,Anya,Gulati,Female,2017-09-26,C03C,3,P0253,,,"659, Radhakrishnan Marg, Pune 411051",2024-03-29,False,active
+S0307,ADM20250307,Chandresh,Gole,Male,2012-04-30,C09B,7,P0254,chandresh.0307@students.example.org,,"54, Mall Chowk, Pune 411024",2025-03-30,True,active
+S0308,ADM20250308,Megha,Narayan,Female,2008-11-17,C12A,13,P0255,megha.0308@students.example.org,7067726803,"33, Shanker Ganj, Pune 411059",2025-03-20,False,active
+S0309,ADM20170309,Dipta,Kaul,Female,2010-08-06,C10A,8,P0256,dipta.0309@students.example.org,,"30/446, Chanda Zila, Pune 411034",2017-04-08,True,active
+S0310,ADM20240310,Nimrat,Toor,Female,2018-05-05,C03C,15,P0257,,,"H.No. 782, Nagar Nagar, Pimpri-Chinchwad 411010",2024-03-27,False,active
+S0311,ADM20220311,Yashawini,Amble,Female,2016-12-09,C05B,28,P0258,,,"H.No. 32, Sagar Zila, Pune 411024",2022-03-20,False,active
+S0312,ADM20180312,Shaurya,Srivastava,Male,2011-09-01,C09C,20,P0259,shaurya.0312@students.example.org,7140086662,"44/31, Kashyap Chowk, Pune 411035",2018-04-04,False,active
+S0313,ADM20190313,Tanish,Srinivasan,Male,2013-01-24,C08C,24,P0260,tanish.0313@students.example.org,,"725, Naidu Path, Pune 411061",2019-03-25,False,active
+S0314,ADM20230314,Ati,Nanda,Female,2017-02-22,C04B,3,P0261,,,"H.No. 72, Baria Marg, Pune 411059",2023-04-01,False,active
+S0315,ADM20260315,Ishita,Chada,Female,2015-08-03,C05B,10,P0262,,,"26/627, Shere, Pune 411003",2026-03-22,False,active
+S0316,ADM20260316,Shaurya,Chada,Male,2019-08-19,C01A,21,P0262,,,"26/627, Shere, Pune 411003",2026-04-10,False,active
+S0317,ADM20220317,Wyatt,Sekhon,Male,2010-02-10,C12C,26,P0263,wyatt.0317@students.example.org,8949770606,"97, Purohit Zila, Pimpri-Chinchwad 411010",2022-04-09,False,active
+S0318,ADM20260318,Liam,Hegde,Male,2019-04-01,C01B,17,P0264,,,"H.No. 89, Vala Zila, Pimpri-Chinchwad 411004",2026-04-06,False,active
+S0319,ADM20190319,Nidra,Balasubramanian,Female,2013-01-20,C08A,17,P0265,nidra.0319@students.example.org,,"74/96, Deshpande Street, Pune 411012",2019-04-05,False,active
+S0320,ADM20230320,Alexander,Parmar,Male,2014-04-07,C07A,2,P0266,alexander.0320@students.example.org,,"H.No. 71, Mukhopadhyay Circle, Pune 411059",2023-04-04,False,active
+S0321,ADM20150321,Lajita,Taneja,Female,2009-01-07,C12B,15,P0267,lajita.0321@students.example.org,6830350916,"55/04, Tandon Ganj, Pimpri-Chinchwad 411029",2015-04-02,False,active
+S0322,ADM20230322,Arin,Mishra,Male,2016-02-01,C05C,4,P0268,,,"H.No. 21, Sampath, Pune 411040",2023-03-31,True,active
+S0323,ADM20260323,Mohini,Sridhar,Female,2020-11-30,C01B,20,P0269,,,"65/35, Batra Zila, Pune 411025",2026-04-01,False,active
+S0324,ADM20170324,Anthony,Sinha,Male,2011-03-21,C10B,3,P0270,anthony.0324@students.example.org,6658968982,"13, Nazareth Chowk, Pimpri-Chinchwad 411026",2017-03-29,False,active
+S0325,ADM20220325,Mitali,Krishnan,Female,2015-07-23,C05B,15,P0271,,,"22, Gole Marg, Pimpri-Chinchwad 411022",2022-03-24,False,active
+S0326,ADM20260326,Karan,Gopal,Male,2015-02-06,C06A,10,P0272,karan.0326@students.example.org,,"07/887, Nigam Road, Pimpri-Chinchwad 411023",2026-03-30,True,active
+S0327,ADM20170327,Dominic,Gopal,Male,2009-11-26,C11B,10,P0272,dominic.0327@students.example.org,7276954627,"07/887, Nigam Road, Pimpri-Chinchwad 411023",2017-04-02,False,active
+S0328,ADM20200328,Omisha,Lala,Female,2015-01-03,C07C,21,P0273,omisha.0328@students.example.org,,"250, Kata Road, Pune 411035",2020-03-27,False,active
+S0329,ADM20220329,Timothy,Chad,Male,2015-06-03,C05C,22,P0274,,,"H.No. 434, Chakraborty Ganj, Pune 411031",2022-03-30,False,active
+S0330,ADM20200330,Chandresh,Dugal,Male,2013-04-02,C07B,7,P0275,chandresh.0330@students.example.org,,"39/95, Varma Marg, Pune 411048",2020-03-22,False,active
+S0331,ADM20230331,Omaja,Saran,Female,2009-08-11,C11C,20,P0276,omaja.0331@students.example.org,,"H.No. 481, Keer Nagar, Pune 411050",2023-03-31,False,active
+S0332,ADM20230332,Anthony,Grewal,Male,2014-12-23,C07C,3,P0277,anthony.0332@students.example.org,,"75/30, Pandey Nagar, Pune 411027",2023-03-24,True,active
+S0333,ADM20210333,Warhi,Gopal,Female,2012-06-13,C08B,26,P0278,warhi.0333@students.example.org,,"H.No. 74, Walia Circle, Pune 411010",2021-04-06,True,active
+S0334,ADM20170334,Benjamin,Gopal,Male,2010-07-31,C10A,1,P0278,benjamin.0334@students.example.org,8444851571,"H.No. 74, Walia Circle, Pune 411010",2017-03-27,False,active
+S0335,ADM20230335,Harshil,Bansal,Male,2017-03-28,C04C,7,P0279,,,"10/23, Balay Street, Pune 411047",2023-04-01,True,active
+S0336,ADM20240336,Kamya,Bhasin,Female,2017-05-06,C03C,11,P0280,,,"H.No. 77, Date Zila, Pune 411004",2024-03-26,False,active
+S0337,ADM20220337,Yuvraj,Bhasin,Male,2016-06-13,C05C,28,P0280,,,"H.No. 77, Date Zila, Pune 411004",2022-03-24,False,active
+S0338,ADM20260338,Suhani,Sangha,Female,2017-07-06,C03B,23,P0281,,,"20/453, Bir Ganj, Pune 411060",2026-04-10,False,active
+S0339,ADM20190339,Rushil,Contractor,Male,2012-11-24,C08B,22,P0282,rushil.0339@students.example.org,,"H.No. 43, Sawhney Ganj, Pune 411008",2019-03-27,True,active
+S0340,ADM20180340,Tanish,Babu,Male,2008-11-28,C12B,24,P0283,tanish.0340@students.example.org,9216243006,"120, Rajagopal Marg, Pune 411050",2018-03-30,False,active
+S0341,ADM20170341,Deepa,Babu,Female,2011-03-04,C10A,7,P0283,deepa.0341@students.example.org,6616631627,"120, Rajagopal Marg, Pune 411050",2017-03-27,True,active
+S0342,ADM20160342,Noah,Din,Male,2009-05-31,C11B,18,P0284,noah.0342@students.example.org,8678830359,"H.No. 93, Deep Street, Pune 411014",2016-03-22,True,active
+S0343,ADM20220343,Bhavika,Bail,Female,2015-12-19,C05A,5,P0285,,,"H.No. 465, Sahni Chowk, Pimpri-Chinchwad 411050",2022-03-26,False,active
+S0344,ADM20150344,Darsh,Dave,Male,2010-01-21,C12C,6,P0286,darsh.0344@students.example.org,,"24/913, Chaudhry Circle, Pune 411038",2015-04-03,True,active
+S0345,ADM20200345,Jason,Madan,Male,2013-11-12,C07B,18,P0287,jason.0345@students.example.org,,"H.No. 325, Zacharia Circle, Pimpri-Chinchwad 411024",2020-04-09,True,active
+S0346,ADM20260346,Omya,Deshpande,Female,2018-06-18,C02C,20,P0288,,,"33, Dewan, Pune 411056",2026-04-02,True,active
+S0347,ADM20250347,Matthew,Chopra,Male,2019-12-02,C02C,17,P0289,,,"949, Mane Street, Pune 411004",2025-04-03,True,active
+S0348,ADM20260348,Ganga,Dutta,Female,2018-11-24,C03C,8,P0290,,,"135, Sodhi Chowk, Pune 411023",2026-04-04,True,active
+S0349,ADM20190349,Omaja,Chawla,Female,2013-04-15,C08B,16,P0291,omaja.0349@students.example.org,,"57/999, Dara Marg, Pimpri-Chinchwad 411045",2019-04-09,False,active
+S0350,ADM20190350,Dayita,Hari,Female,2010-04-18,C11B,8,P0292,dayita.0350@students.example.org,,"H.No. 21, Butala Zila, Pune 411005",2019-04-03,True,active
+S0351,ADM20210351,Tara,Roy,Female,2014-12-13,C06B,20,P0293,tara.0351@students.example.org,,"28/540, Nagi Zila, Pune 411041",2021-03-23,False,active
+S0352,ADM20170352,Dalbir,Shenoy,Male,2010-05-20,C10A,5,P0294,dalbir.0352@students.example.org,,"11, Chaudhuri Street, Pimpri-Chinchwad 411059",2017-04-01,False,active
+S0353,ADM20250353,Ronith,Shenoy,Male,2009-02-13,C12A,17,P0294,ronith.0353@students.example.org,8676947573,"11, Chaudhuri Street, Pimpri-Chinchwad 411059",2025-03-27,True,active
+S0354,ADM20160354,Yash,Lanka,Male,2008-11-13,C12C,27,P0295,yash.0354@students.example.org,6089901481,"H.No. 84, Narayanan Zila, Pune 411033",2016-04-09,False,active
+S0355,ADM20240355,Imaran,Bhagat,Male,2017-12-08,C03A,11,P0296,,,"H.No. 983, Mittal, Pimpri-Chinchwad 411017",2024-03-26,True,active
+S0356,ADM20260356,Lekha,Morar,Female,2021-03-12,C01C,15,P0297,,,"07/01, Srinivas Road, Pune 411045",2026-04-04,False,active
+S0357,ADM20250357,Orinder,Datta,Male,2015-04-02,C05C,18,P0298,,,"H.No. 491, Bajaj Circle, Pune 411041",2025-03-21,False,active
+S0358,ADM20190358,Ekbal,Kaul,Male,2012-07-29,C08C,7,P0299,ekbal.0358@students.example.org,,"H.No. 919, Mutti Marg, Pimpri-Chinchwad 411047",2019-04-01,False,active
+S0359,ADM20210359,Nachiket,Bhargava,Male,2011-12-13,C09C,15,P0300,nachiket.0359@students.example.org,9435042396,"46/842, Jaggi Nagar, Pimpri-Chinchwad 411029",2021-03-28,True,active
+S0360,ADM20210360,Warjas,Bali,Male,2011-07-07,C09C,24,P0301,warjas.0360@students.example.org,9562870455,"H.No. 15, Mistry Street, Pimpri-Chinchwad 411001",2021-03-21,False,active
+S0361,ADM20260361,Bhavani,Setty,Female,2018-02-25,C03B,10,P0302,,,"365, Dhingra Marg, Pune 411009",2026-03-23,False,active
+S0362,ADM20260362,Zaid,Bhasin,Male,2020-03-26,C01C,27,P0303,,,"H.No. 875, Bassi Ganj, Pimpri-Chinchwad 411022",2026-03-29,False,active
+S0363,ADM20250363,Abha,Arora,Female,2020-01-15,C02A,2,P0304,,,"H.No. 37, Chaudhari, Pune 411034",2025-04-02,True,active
+S0364,ADM20190364,Matthew,Char,Male,2013-03-01,C08C,17,P0305,matthew.0364@students.example.org,,"17, Deep Street, Pune 411032",2019-03-20,True,active
+S0365,ADM20250365,Chanchal,Nagar,Female,2013-11-02,C07A,5,P0306,chanchal.0365@students.example.org,,"H.No. 52, Korpal, Pune 411034",2025-04-08,True,active
+S0366,ADM20190366,Anirudh,Gulati,Male,2014-03-03,C08A,1,P0307,anirudh.0366@students.example.org,,"00/26, Loyal Road, Pimpri-Chinchwad 411059",2019-03-24,True,active
+S0367,ADM20220367,Gaurang,D’Alia,Male,2014-07-19,C07C,10,P0308,gaurang.0367@students.example.org,,"36/066, Kala Zila, Pune 411024",2022-03-23,False,active
+S0368,ADM20230368,Laksh,Lata,Male,2017-06-23,C04C,15,P0309,,,"67/995, Sharaf Zila, Pune 411041",2023-04-09,False,active
+S0369,ADM20200369,Nathaniel,Sampath,Male,2013-09-18,C07C,20,P0310,nathaniel.0369@students.example.org,,"107, Dave Chowk, Pune 411020",2020-03-20,False,active
+S0370,ADM20250370,Watika,Sampath,Female,2018-03-15,C03C,25,P0310,,,"107, Dave Chowk, Pune 411020",2025-04-08,False,active
+S0371,ADM20160371,Maanav,Naik,Male,2010-11-16,C11A,13,P0311,maanav.0371@students.example.org,8452989339,"00/83, Kala Nagar, Pune 411022",2016-04-07,False,active
+S0372,ADM20220372,Raksha,Naik,Female,2016-10-02,C05A,17,P0311,,,"00/83, Kala Nagar, Pune 411022",2022-03-24,False,active
+S0373,ADM20150373,Vivaan,Mahajan,Male,2009-03-09,C12A,23,P0312,vivaan.0373@students.example.org,7870722363,"975, Swaminathan Nagar, Pimpri-Chinchwad 411013",2015-03-25,False,active
+S0374,ADM20190374,Hritik,Saxena,Male,2013-04-08,C08A,9,P0313,hritik.0374@students.example.org,,"H.No. 05, Mishra Zila, Pimpri-Chinchwad 411062",2019-03-20,False,active
+S0375,ADM20180375,Yashvi,Saxena,Female,2012-10-17,C09B,27,P0313,yashvi.0375@students.example.org,7428061673,"H.No. 05, Mishra Zila, Pimpri-Chinchwad 411062",2018-03-22,False,active
+S0376,ADM20200376,Andrew,Chauhan,Male,2013-04-27,C07C,1,P0314,andrew.0376@students.example.org,,"H.No. 10, Magar Ganj, Pimpri-Chinchwad 411004",2020-04-10,True,active
+S0377,ADM20160377,Tanveer,Sinha,Male,2010-11-20,C11C,26,P0315,tanveer.0377@students.example.org,,"280, Oak Circle, Pimpri-Chinchwad 411032",2016-03-22,True,active
+S0378,ADM20210378,Tripti,Bhat,Female,2016-02-03,C06B,21,P0316,tripti.0378@students.example.org,,"454, Dora Marg, Pimpri-Chinchwad 411046",2021-04-05,True,active
+S0379,ADM20240379,Tanish,Thaker,Male,2015-09-25,C06A,19,P0317,tanish.0379@students.example.org,,"130, Cherian Path, Pimpri-Chinchwad 411003",2024-03-28,False,active
+S0380,ADM20260380,Tanvi,Chowdhury,Female,2018-11-02,C02B,21,P0318,,,"50, Dhillon Path, Pune 411006",2026-03-21,False,active
+S0381,ADM20230381,Pranav,Narayan,Male,2014-04-02,C06C,20,P0319,pranav.0381@students.example.org,,"H.No. 336, Ramanathan, Pune 411048",2023-03-25,True,active
+S0382,ADM20160382,Hritik,Hari,Male,2009-04-19,C11C,12,P0320,hritik.0382@students.example.org,,"23/76, Narayanan Circle, Pune 411059",2016-04-03,False,active
+S0383,ADM20230383,Lajita,Mangal,Female,2016-12-30,C04A,16,P0321,,,"H.No. 56, Johal Nagar, Pune 411001",2023-03-31,True,active
+S0384,ADM20210384,Kamya,Sagar,Female,2014-07-04,C06A,9,P0322,kamya.0384@students.example.org,,"729, Borra Marg, Pune 411051",2021-04-07,True,active
+S0385,ADM20210385,Krish,Chauhan,Male,2014-09-22,C06B,12,P0323,krish.0385@students.example.org,,"71/042, Dani Road, Pune 411051",2021-04-06,False,active
+S0386,ADM20160386,Girindra,Suresh,Male,2009-08-09,C11A,8,P0324,girindra.0386@students.example.org,7922786347,"H.No. 22, Natarajan Circle, Pimpri-Chinchwad 411016",2016-03-23,False,active
+S0387,ADM20170387,Panini,Natarajan,Female,2010-04-08,C10B,22,P0325,panini.0387@students.example.org,,"22/693, Ben Zila, Pune 411037",2017-03-25,False,active
+S0388,ADM20230388,Benjamin,Chaudhry,Male,2014-05-08,C06C,4,P0326,benjamin.0388@students.example.org,,"02/77, Dhaliwal Path, Pune 411034",2023-04-10,False,active
+S0389,ADM20160389,Samesh,Chaudhry,Male,2009-07-25,C11A,21,P0326,samesh.0389@students.example.org,9822170695,"02/77, Dhaliwal Path, Pune 411034",2016-04-09,True,active
+S0390,ADM20200390,Gaurika,Chaudhry,Female,2011-08-12,C09A,9,P0326,gaurika.0390@students.example.org,6743673958,"02/77, Dhaliwal Path, Pune 411034",2020-03-20,True,active
+S0391,ADM20230391,Rayaan,Chana,Male,2016-06-27,C04A,21,P0327,,,"61/343, Nadkarni, Pune 411001",2023-03-29,False,active
+S0392,ADM20190392,Pallavi,Chana,Female,2013-09-14,C08A,19,P0327,pallavi.0392@students.example.org,,"61/343, Nadkarni, Pune 411001",2019-04-08,False,active
+S0393,ADM20200393,Yashasvi,Kunda,Female,2013-09-21,C07B,28,P0328,yashasvi.0393@students.example.org,,"H.No. 554, Naik Circle, Pune 411040",2020-03-30,False,active
+S0394,ADM20210394,Gavin,Sahni,Male,2014-04-11,C06B,7,P0329,gavin.0394@students.example.org,,"386, Sachar Zila, Pune 411031",2021-03-26,False,active
+S0395,ADM20250395,Balvan,Narula,Male,2018-06-16,C02A,6,P0330,,,"H.No. 95, Shan Nagar, Pune 411048",2025-03-28,False,active
+S0396,ADM20170396,Sai,Jayaraman,Male,2011-01-03,C10A,22,P0331,sai.0396@students.example.org,6559754685,"49/368, Kaur Marg, Pimpri-Chinchwad 411061",2017-03-30,False,active
+S0397,ADM20220397,Patrick,Shah,Male,2011-08-25,C09C,17,P0332,patrick.0397@students.example.org,9852940472,"41, Khatri Chowk, Pune 411020",2022-03-31,True,active
+S0398,ADM20210398,Tanveer,Shah,Male,2014-09-08,C06B,19,P0332,tanveer.0398@students.example.org,,"41, Khatri Chowk, Pune 411020",2021-04-08,True,active
+S0399,ADM20200399,Ekantika,Mukhopadhyay,Female,2014-02-25,C07B,11,P0333,ekantika.0399@students.example.org,,"81, Chacko Circle, Pune 411002",2020-04-10,False,active
+S0400,ADM20220400,Abeer,Balasubramanian,Male,2015-08-30,C05B,2,P0334,,,"H.No. 971, Bal Zila, Pune 411004",2022-04-03,True,active
+S0401,ADM20230401,Nihal,Balasubramanian,Male,2010-09-19,C10C,18,P0334,nihal.0401@students.example.org,7990512806,"H.No. 971, Bal Zila, Pune 411004",2023-03-21,False,active
+S0402,ADM20170402,Jairaj,Divan,Male,2011-03-25,C10A,15,P0335,jairaj.0402@students.example.org,8363017604,"H.No. 751, Dugal Road, Pune 411022",2017-03-22,False,active
+S0403,ADM20240403,Omaja,Balakrishnan,Female,2018-07-10,C03A,20,P0336,,,"H.No. 080, Bava Road, Pune 411053",2024-03-28,False,active
+S0404,ADM20250404,Balveer,Suresh,Male,2018-05-21,C02C,6,P0337,,,"H.No. 86, Sunder Nagar, Pune 411003",2025-04-02,False,active
+S0405,ADM20260405,Lakshit,Raju,Male,2019-04-01,C01C,14,P0338,,,"83, Vig Zila, Pimpri-Chinchwad 411016",2026-03-21,True,active
+S0406,ADM20240406,Onkar,Parsa,Male,2015-12-03,C05B,19,P0339,,,"H.No. 53, Dua Nagar, Pune 411042",2024-04-06,False,active
+S0407,ADM20210407,Odika,Mitter,Female,2015-04-26,C06B,13,P0340,odika.0407@students.example.org,,"21/174, Pingle Nagar, Pune 411043",2021-04-03,False,active
+S0408,ADM20250408,Widisha,Mahal,Female,2015-01-12,C06A,26,P0341,widisha.0408@students.example.org,,"H.No. 420, Salvi Road, Pune 411035",2025-03-24,True,active
+S0409,ADM20220409,Vincent,Atwal,Male,2016-03-22,C05C,24,P0342,,,"515, Walla Chowk, Pune 411032",2022-03-28,False,active
+S0410,ADM20180410,Daksh,Kuruvilla,Male,2012-11-04,C09A,5,P0343,daksh.0410@students.example.org,,"H.No. 02, Som Marg, Pune 411001",2018-04-10,False,active
+S0411,ADM20250411,Jhalak,Saha,Female,2018-04-07,C02C,16,P0344,,,"68/596, Bala, Pune 411018",2025-04-01,True,active
+S0412,ADM20150412,Charita,Basu,Female,2008-09-04,C12C,5,P0345,charita.0412@students.example.org,7883510361,"99/19, Om Chowk, Pune 411036",2015-03-23,True,active
+S0413,ADM20220413,Oviya,Baria,Female,2015-12-09,C05C,19,P0346,,,"H.No. 65, Raval, Pune 411031",2022-03-31,False,active
+S0414,ADM20230414,Hardik,Mohan,Male,2016-11-26,C04A,13,P0347,,,"57/34, Cherian Circle, Pune 411014",2023-04-03,False,active
+S0415,ADM20200415,Jai,Dhaliwal,Male,2011-01-25,C10B,12,P0348,jai.0415@students.example.org,6939649964,"812, Ravi, Pune 411028",2020-03-24,False,active
+S0416,ADM20250416,Leela,Madan,Female,2018-11-04,C02B,10,P0349,,,"98/604, D’Alia Nagar, Pune 411013",2025-03-31,False,active
+S0417,ADM20230417,Yutika,Vala,Female,2017-09-24,C04A,27,P0350,,,"24/157, Kohli Road, Pune 411038",2023-03-23,False,active
+S0418,ADM20220418,Ishaan,Balay,Male,2017-02-11,C05B,9,P0351,,,"06, Tella, Pune 411041",2022-04-07,True,active
+S0419,ADM20240419,Vyanjana,Lata,Female,2018-09-21,C03C,23,P0352,,,"271, Dhingra, Pune 411036",2024-03-23,False,active
+S0420,ADM20220420,Finn,Lata,Male,2013-04-10,C07B,14,P0352,finn.0420@students.example.org,,"271, Dhingra, Pune 411036",2022-03-28,False,active
+S0421,ADM20170421,Andrew,Lal,Male,2011-12-05,C10C,3,P0353,andrew.0421@students.example.org,,"89/68, Singh Marg, Pune 411037",2017-03-23,False,active
+S0422,ADM20160422,Nicholas,Keer,Male,2010-08-19,C11A,16,P0354,nicholas.0422@students.example.org,6314254551,"705, Murty Chowk, Pimpri-Chinchwad 411060",2016-03-21,True,active
+S0423,ADM20260423,Eshana,Maharaj,Female,2013-02-02,C09A,7,P0355,eshana.0423@students.example.org,6785236197,"50/73, Ghosh, Pune 411003",2026-03-25,False,active
+S0424,ADM20220424,Rachana,Kashyap,Female,2015-11-03,C05B,22,P0356,,,"170, Bava, Pimpri-Chinchwad 411037",2022-03-29,True,active
+S0425,ADM20250425,Watika,Kashyap,Female,2018-11-30,C02A,28,P0356,,,"170, Bava, Pimpri-Chinchwad 411037",2025-04-09,False,active
+S0426,ADM20160426,Pooja,Lall,Female,2011-01-12,C11A,18,P0357,pooja.0426@students.example.org,7515988950,"66/83, Loke Zila, Pune 411023",2016-04-07,False,active
+S0427,ADM20250427,Bachittar,Aggarwal,Male,2018-06-14,C02A,4,P0358,,,"23/040, Mittal Path, Pimpri-Chinchwad 411047",2025-03-31,True,active
+S0428,ADM20230428,Ucchal,Wagle,Female,2016-09-18,C04B,18,P0359,,,"H.No. 92, Menon Circle, Pune 411031",2023-04-02,False,active
+S0429,ADM20260429,Unnati,Kadakia,Female,2019-08-30,C01B,27,P0360,,,"H.No. 277, Goda, Pune 411016",2026-04-01,False,active
+S0430,ADM20170430,Unnati,Gill,Female,2010-07-22,C10A,25,P0361,unnati.0430@students.example.org,7669614013,"H.No. 177, Krishnan Road, Pune 411011",2017-03-24,True,active
+S0431,ADM20150431,Zansi,Pingle,Female,2009-12-07,C12B,28,P0362,zansi.0431@students.example.org,6343965444,"29/257, Bhardwaj, Pimpri-Chinchwad 411050",2015-03-24,False,active
+S0432,ADM20190432,Chavvi,Chada,Female,2009-05-03,C11B,6,P0363,chavvi.0432@students.example.org,,"21, Kuruvilla Circle, Pune 411025",2019-04-08,False,active
+S0433,ADM20190433,Gaurika,Om,Female,2012-07-01,C08B,9,P0364,gaurika.0433@students.example.org,,"60/80, Ghosh Street, Pimpri-Chinchwad 411023",2019-03-29,False,active
+S0434,ADM20250434,Indira,Om,Female,2015-12-04,C05C,9,P0364,,,"60/80, Ghosh Street, Pimpri-Chinchwad 411023",2025-04-03,True,active
+S0435,ADM20220435,Januja,Grover,Female,2016-02-10,C05B,12,P0365,,,"50, Lad Path, Pune 411007",2022-03-26,True,active
+S0436,ADM20150436,Deepa,Lala,Female,2008-05-07,C12B,8,P0366,deepa.0436@students.example.org,6808766308,"H.No. 31, Amble Street, Pimpri-Chinchwad 411032",2015-03-28,False,active
+S0437,ADM20230437,Nitara,Mitra,Female,2017-09-28,C04B,12,P0367,,,"43/21, Mallick Road, Pimpri-Chinchwad 411048",2023-03-22,False,active
+S0438,ADM20180438,Yash,Randhawa,Male,2013-03-13,C09B,26,P0368,yash.0438@students.example.org,9250335994,"38/232, Kanda Circle, Pune 411010",2018-03-23,True,active
+S0439,ADM20190439,Wazir,Randhawa,Male,2014-01-07,C08A,25,P0368,wazir.0439@students.example.org,,"38/232, Kanda Circle, Pune 411010",2019-03-27,False,active
+S0440,ADM20210440,Ekaraj,Mital,Male,2015-01-10,C06A,5,P0369,ekaraj.0440@students.example.org,,"H.No. 122, Dhingra Circle, Pimpri-Chinchwad 411047",2021-04-03,False,active
+S0441,ADM20260441,Teerth,Ganesh,Male,2019-09-29,C01B,24,P0370,,,"80/73, Kumar Nagar, Pimpri-Chinchwad 411036",2026-03-31,False,active
+S0442,ADM20230442,Nihal,Naik,Male,2017-03-05,C04A,18,P0371,,,"03/59, Om Nagar, Pune 411028",2023-03-29,False,active
+S0443,ADM20240443,Kashish,Magar,Female,2017-10-17,C03A,15,P0372,,,"45/43, Yohannan Ganj, Pune 411029",2024-04-08,False,active
+S0444,ADM20220444,Hemal,Bala,Female,2011-07-31,C10B,11,P0373,hemal.0444@students.example.org,9771607469,"44, Kala Zila, Pune 411018",2022-04-08,True,active
+S0445,ADM20240445,Arya,Arora,Female,2017-07-18,C03B,5,P0374,,,"H.No. 36, Ramaswamy Road, Pune 411003",2024-04-09,True,active
+S0446,ADM20190446,Chaaya,Merchant,Female,2010-11-24,C10B,5,P0375,chaaya.0446@students.example.org,6357681788,"H.No. 784, Lata Nagar, Pune 411032",2019-04-02,True,active
+S0447,ADM20230447,Yamini,Mander,Female,2016-11-01,C04C,26,P0376,,,"54, Saha Street, Pune 411052",2023-04-01,False,active
+S0448,ADM20210448,Thomas,Chad,Male,2012-04-02,C08B,24,P0377,thomas.0448@students.example.org,,"H.No. 31, Chandran Marg, Pimpri-Chinchwad 411021",2021-03-25,True,active
+S0449,ADM20240449,Chaman,Naik,Female,2017-07-22,C03B,12,P0378,,,"H.No. 06, Ganguly Nagar, Pune 411012",2024-03-27,False,active
+S0450,ADM20210450,Imaran,Naik,Male,2014-09-13,C06A,6,P0378,imaran.0450@students.example.org,,"H.No. 06, Ganguly Nagar, Pune 411012",2021-04-10,True,active
+S0451,ADM20240451,Hitesh,Naik,Male,2016-05-16,C05B,6,P0378,,,"H.No. 06, Ganguly Nagar, Pune 411012",2024-03-20,False,active
+S0452,ADM20180452,Nicholas,Chaudhuri,Male,2012-04-08,C09C,16,P0379,nicholas.0452@students.example.org,6075513320,"H.No. 54, Modi, Pimpri-Chinchwad 411009",2018-04-10,True,active
+S0453,ADM20250453,Xavier,Chaudhuri,Male,2009-07-22,C12B,26,P0379,xavier.0453@students.example.org,6758069031,"H.No. 54, Modi, Pimpri-Chinchwad 411009",2025-03-25,False,active
+S0454,ADM20210454,Rushil,Chaudhary,Male,2015-05-27,C06C,24,P0380,rushil.0454@students.example.org,,"H.No. 73, Anne Ganj, Pune 411012",2021-04-03,False,active
+S0455,ADM20260455,Jagat,Kulkarni,Male,2019-09-29,C01C,11,P0381,,,"84/44, Natt Marg, Pune 411019",2026-04-05,True,active
+S0456,ADM20250456,Harshil,Sundaram,Male,2013-10-21,C07C,12,P0382,harshil.0456@students.example.org,,"H.No. 062, Chandra Nagar, Pune 411049",2025-03-27,False,active
+S0457,ADM20190457,Vrinda,Chokshi,Female,2009-06-20,C11A,26,P0383,vrinda.0457@students.example.org,9017330450,"325, Bobal Nagar, Pune 411061",2019-03-26,True,active
+S0458,ADM20210458,Jagat,Chokshi,Male,2014-09-03,C06A,7,P0383,jagat.0458@students.example.org,,"325, Bobal Nagar, Pune 411061",2021-04-10,False,active
+S0459,ADM20210459,Barkha,Dua,Female,2015-04-21,C06B,2,P0384,barkha.0459@students.example.org,,"687, Mukhopadhyay Marg, Pune 411027",2021-04-08,True,active
+S0460,ADM20170460,Warinder,Dua,Male,2011-02-23,C10C,26,P0384,warinder.0460@students.example.org,6590289129,"687, Mukhopadhyay Marg, Pune 411027",2017-03-29,False,active
+S0461,ADM20190461,Lekha,Ratta,Female,2013-04-26,C08B,13,P0385,lekha.0461@students.example.org,,"H.No. 20, Sarma Chowk, Pimpri-Chinchwad 411062",2019-04-01,False,active
+S0462,ADM20160462,Maya,Dasgupta,Female,2009-08-28,C11A,15,P0386,maya.0462@students.example.org,,"H.No. 72, Pall Circle, Pune 411011",2016-03-31,False,active
+S0463,ADM20260463,Divya,Sridhar,Female,2018-10-06,C02C,10,P0387,,,"77/634, Toor Road, Pune 411002",2026-03-27,False,active
+S0464,ADM20160464,Ridhi,Bala,Female,2009-12-11,C11A,19,P0388,ridhi.0464@students.example.org,8751886664,"35/18, Kata Marg, Pune 411021",2016-03-23,True,active
+S0465,ADM20250465,Neelima,Mitter,Female,2012-07-18,C09A,16,P0389,neelima.0465@students.example.org,8521332531,"H.No. 43, Ghosh Ganj, Pune 411010",2025-03-20,False,active
+S0466,ADM20220466,Jairaj,Kapadia,Male,2015-05-17,C05B,11,P0390,,,"H.No. 494, Tandon Zila, Pune 411023",2022-03-22,False,active
+S0467,ADM20180467,Peter,Kapadia,Male,2012-06-28,C09B,19,P0390,peter.0467@students.example.org,,"H.No. 494, Tandon Zila, Pune 411023",2018-04-08,False,active
+S0468,ADM20230468,Rishi,Sur,Male,2011-01-27,C10A,20,P0391,rishi.0468@students.example.org,6121268512,"10, Kalita Zila, Pune 411003",2023-04-02,False,active
+S0469,ADM20250469,Frederick,Sur,Male,2015-06-07,C05A,10,P0391,,,"10, Kalita Zila, Pune 411003",2025-03-25,False,active
+S0470,ADM20210470,Wishi,Sur,Female,2009-03-03,C12A,26,P0391,wishi.0470@students.example.org,6892917015,"10, Kalita Zila, Pune 411003",2021-04-10,True,active
+S0471,ADM20240471,Benjamin,Agarwal,Male,2018-12-04,C03A,4,P0392,,,"46/186, More Marg, Pimpri-Chinchwad 411002",2024-03-26,False,active
+S0472,ADM20250472,Naksh,Agarwal,Male,2013-05-17,C07B,20,P0392,naksh.0472@students.example.org,,"46/186, More Marg, Pimpri-Chinchwad 411002",2025-04-08,True,active
+S0473,ADM20170473,Anita,Palla,Female,2011-01-22,C10B,2,P0393,anita.0473@students.example.org,9826968988,"35/492, Misra Marg, Pimpri-Chinchwad 411048",2017-03-23,False,active
+S0474,ADM20210474,Ekaraj,Vig,Male,2012-08-29,C08B,7,P0394,ekaraj.0474@students.example.org,,"H.No. 547, Chaudhari Chowk, Pune 411005",2021-03-27,False,active
+S0475,ADM20210475,Yug,Vig,Male,2014-07-27,C06A,27,P0394,yug.0475@students.example.org,,"H.No. 547, Chaudhari Chowk, Pune 411005",2021-04-07,False,active
+S0476,ADM20180476,Panini,Mital,Female,2012-11-05,C09A,19,P0395,panini.0476@students.example.org,9624996631,"102, Vala Street, Pune 411041",2018-03-21,False,active
+S0477,ADM20170477,Falguni,Yogi,Female,2010-05-03,C10C,9,P0396,falguni.0477@students.example.org,6406331629,"H.No. 882, Konda Circle, Pune 411062",2017-03-27,True,active
+S0478,ADM20150478,Ethan,Nagarajan,Male,2008-05-15,C12A,11,P0397,ethan.0478@students.example.org,,"54/914, Prakash Marg, Pune 411016",2015-03-26,True,active
+S0479,ADM20260479,Niharika,Narula,Female,2011-02-11,C10B,20,P0398,niharika.0479@students.example.org,9547256720,"436, Boase Ganj, Pune 411036",2026-03-31,False,active
+S0480,ADM20230480,Vritti,Narula,Female,2017-06-27,C04B,21,P0398,,,"436, Boase Ganj, Pune 411036",2023-04-07,False,active
+S0481,ADM20180481,Banjeet,Raja,Male,2009-06-22,C11A,4,P0399,banjeet.0481@students.example.org,7054675125,"H.No. 91, Venkataraman Path, Pune 411050",2018-04-09,False,active
+S0482,ADM20250482,Ekalinga,Bhattacharyya,Male,2018-06-22,C02B,3,P0400,,,"771, Shetty Zila, Pune 411022",2025-03-23,False,active
+S0483,ADM20250483,Qadim,Modi,Male,2018-05-11,C02C,21,P0401,,,"49, Halder Ganj, Pimpri-Chinchwad 411034",2025-04-03,False,active
+S0484,ADM20200484,Leela,Modi,Female,2013-06-09,C07C,15,P0401,leela.0484@students.example.org,,"49, Halder Ganj, Pimpri-Chinchwad 411034",2020-04-09,True,active
+S0485,ADM20210485,Joshua,Pal,Male,2015-02-21,C06B,11,P0402,joshua.0485@students.example.org,,"073, Sathe Ganj, Pune 411035",2021-03-22,True,active
+S0486,ADM20240486,Odika,Pal,Female,2017-06-17,C04B,13,P0402,,,"073, Sathe Ganj, Pune 411035",2024-03-27,False,active
+S0487,ADM20260487,Ojas,Deshpande,Male,2019-06-15,C01A,15,P0403,,,"932, Issac Path, Pimpri-Chinchwad 411009",2026-03-31,False,active
+S0488,ADM20200488,Lila,D’Alia,Female,2013-11-25,C07A,13,P0404,lila.0488@students.example.org,,"H.No. 82, Sandal Circle, Pimpri-Chinchwad 411051",2020-03-20,False,active
+S0489,ADM20260489,Ishaan,Raghavan,Male,2018-06-14,C02B,8,P0405,,,"89/429, Srinivasan Circle, Pune 411010",2026-03-25,True,active
+S0490,ADM20220490,Frado,Kota,Male,2015-10-25,C05C,7,P0406,,,"20, Dhar Street, Pune 411032",2022-04-05,False,active
+S0491,ADM20160491,Wakeeta,Banerjee,Female,2009-07-28,C11B,26,P0407,wakeeta.0491@students.example.org,,"97/81, Mistry Path, Pimpri-Chinchwad 411002",2016-04-09,False,active
+S0492,ADM20260492,Yamini,Vohra,Female,2019-06-29,C01A,25,P0408,,,"42/103, Shetty Chowk, Pune 411061",2026-03-27,False,active
+S0493,ADM20170493,Umang,Patla,Male,2011-01-25,C10C,24,P0409,umang.0493@students.example.org,,"27/10, Choudhary Nagar, Pune 411037",2017-04-01,False,active
+S0494,ADM20180494,Tara,Dasgupta,Female,2011-07-08,C09C,21,P0410,tara.0494@students.example.org,7517914296,"68/350, Arora Road, Pimpri-Chinchwad 411021",2018-04-08,False,active
+S0495,ADM20180495,Shivansh,Bir,Male,2009-01-21,C12A,20,P0411,shivansh.0495@students.example.org,,"524, Sahota Nagar, Pimpri-Chinchwad 411018",2018-04-05,False,active
+S0496,ADM20150496,Hredhaan,Khalsa,Male,2008-04-13,C12C,14,P0412,hredhaan.0496@students.example.org,,"48, Nath Road, Pune 411040",2015-04-09,False,active
+S0497,ADM20220497,Arin,Chad,Male,2016-09-18,C05A,3,P0413,,,"81/34, Swamy Zila, Pune 411008",2022-04-03,False,active
+S0498,ADM20160498,Krishna,Chad,Female,2009-05-01,C11A,12,P0413,krishna.0498@students.example.org,6905895550,"81/34, Swamy Zila, Pune 411008",2016-04-07,False,active
+S0499,ADM20220499,Rishi,Bhattacharyya,Male,2015-06-08,C05C,20,P0414,,,"493, Sur Street, Pimpri-Chinchwad 411038",2022-04-09,False,active
+S0500,ADM20250500,Qarin,Bala,Male,2019-12-22,C02C,22,P0415,,,"57/63, Sidhu Ganj, Pune 411051",2025-04-07,False,active
+S0501,ADM20190501,Caleb,Parsa,Male,2008-09-03,C12B,6,P0416,caleb.0501@students.example.org,,"H.No. 285, Mahal Street, Pimpri-Chinchwad 411060",2019-03-28,False,active
+S0502,ADM20250502,Manbir,Jha,Male,2017-05-15,C03C,13,P0417,,,"34/07, Guha Circle, Pune 411056",2025-03-20,True,active
+S0503,ADM20260503,Timothy,Deep,Male,2019-10-25,C01C,21,P0418,,,"H.No. 46, Gour Circle, Pune 411008",2026-04-06,True,active
+S0504,ADM20230504,Vaishnavi,Thaman,Female,2011-11-17,C09C,22,P0419,vaishnavi.0504@students.example.org,6652129934,"H.No. 40, Kata Path, Pimpri-Chinchwad 411059",2023-03-30,False,active
+S0505,ADM20200505,Mitali,Jha,Female,2013-08-08,C07A,16,P0420,mitali.0505@students.example.org,,"H.No. 024, Master Nagar, Pune 411029",2020-04-03,False,active
+S0506,ADM20250506,Baghyawati,Jha,Female,2019-04-13,C02A,5,P0420,,,"H.No. 024, Master Nagar, Pune 411029",2025-03-31,True,active
+S0507,ADM20230507,Nathaniel,Taneja,Male,2016-04-11,C04B,11,P0421,,,"H.No. 397, Boase Road, Pimpri-Chinchwad 411018",2023-04-08,False,active
+S0508,ADM20250508,Tara,Bajwa,Female,2018-10-06,C02A,25,P0422,,,"H.No. 714, Sha Zila, Pune 411029",2025-04-10,False,active
+S0509,ADM20260509,Onveer,Natt,Male,2018-07-05,C02B,16,P0423,,,"H.No. 49, Gala Road, Pune 411029",2026-03-25,False,active
+S0510,ADM20180510,Barkha,Parikh,Female,2011-12-29,C09A,2,P0424,barkha.0510@students.example.org,9978580005,"41/68, Shere Ganj, Pune 411054",2018-03-21,True,active
+S0511,ADM20260511,Keya,Parikh,Female,2019-09-17,C01A,11,P0424,,,"41/68, Shere Ganj, Pune 411054",2026-03-27,True,active
+S0512,ADM20260512,Zilmil,Saraf,Female,2019-01-23,C02B,28,P0425,,,"57/29, Palan, Pune 411051",2026-03-31,False,active
+S0513,ADM20200513,Leena,Menon,Female,2014-02-20,C07B,19,P0426,leena.0513@students.example.org,,"654, Deo Ganj, Pune 411007",2020-04-04,True,active
+S0514,ADM20190514,Sachi,Natarajan,Female,2013-05-05,C08C,21,P0427,sachi.0514@students.example.org,,"H.No. 76, Mammen Nagar, Pune 411012",2019-04-03,True,active
+S0515,ADM20250515,Warjas,Kulkarni,Male,2019-01-05,C02A,27,P0428,,,"51, Bora Path, Pune 411044",2025-03-24,False,active
+S0516,ADM20260516,Ethan,Madan,Male,2018-10-12,C02C,11,P0429,,,"78, Kapur Path, Pune 411016",2026-03-20,False,active
+S0517,ADM20260517,Michael,Dora,Male,2017-03-17,C04B,9,P0430,,,"H.No. 835, Vohra Nagar, Pimpri-Chinchwad 411009",2026-03-26,False,active
+S0518,ADM20250518,Mohammed,Sinha,Male,2015-09-16,C05C,14,P0431,,,"73/35, Karan Path, Pune 411002",2025-04-07,True,active
+S0519,ADM20190519,Yuvraj,Kamdar,Male,2012-09-25,C08A,27,P0432,yuvraj.0519@students.example.org,,"55/902, Dayal Street, Pimpri-Chinchwad 411001",2019-04-06,True,active
+S0520,ADM20170520,Nandini,Tara,Female,2011-02-15,C10B,18,P0433,nandini.0520@students.example.org,6138768514,"56, Pillai Path, Pune 411057",2017-04-10,False,active
+S0521,ADM20180521,Veer,Tara,Male,2011-07-06,C09A,26,P0433,veer.0521@students.example.org,7854636933,"56, Pillai Path, Pune 411057",2018-04-09,False,active
+S0522,ADM20230522,Vamakshi,Garg,Female,2016-08-03,C04A,23,P0434,,,"72, Venkatesh Zila, Pune 411014",2023-04-07,True,active
+S0523,ADM20180523,Hardik,Varughese,Male,2012-06-01,C09C,4,P0435,hardik.0523@students.example.org,7386083378,"H.No. 250, Handa Street, Pimpri-Chinchwad 411058",2018-04-02,False,active
+S0524,ADM20210524,Nathaniel,Varughese,Male,2012-11-25,C08A,14,P0435,nathaniel.0524@students.example.org,,"H.No. 250, Handa Street, Pimpri-Chinchwad 411058",2021-04-02,False,active
+S0525,ADM20240525,Sanaya,Cheema,Female,2014-10-29,C06B,18,P0436,sanaya.0525@students.example.org,,"87, Patil Road, Pune 411034",2024-03-23,False,active
+S0526,ADM20180526,Nitesh,Cheema,Male,2012-03-07,C09B,17,P0436,nitesh.0526@students.example.org,9937841136,"87, Patil Road, Pune 411034",2018-03-28,False,active
+S0527,ADM20170527,Dayita,Bal,Female,2009-08-01,C11B,7,P0437,dayita.0527@students.example.org,9505508913,"53/97, Chakraborty Marg, Pimpri-Chinchwad 411003",2017-04-05,False,active
+S0528,ADM20260528,Onkar,Chad,Male,2020-02-02,C01A,17,P0438,,,"99, Chand Ganj, Pune 411029",2026-03-23,False,active
+S0529,ADM20190529,Kamya,Chad,Female,2012-09-01,C08C,11,P0438,kamya.0529@students.example.org,,"99, Chand Ganj, Pune 411029",2019-04-09,False,active
+S0530,ADM20200530,Chasmum,Chad,Female,2013-05-10,C07B,8,P0438,chasmum.0530@students.example.org,,"99, Chand Ganj, Pune 411029",2020-03-20,True,active
+S0531,ADM20250531,Sarthak,Dasgupta,Male,2018-09-13,C02A,22,P0439,,,"H.No. 71, Walla Chowk, Pune 411051",2025-03-31,False,active
+S0532,ADM20190532,Jeet,Pillai,Male,2009-10-30,C11C,14,P0440,jeet.0532@students.example.org,,"H.No. 066, Issac Street, Pune 411054",2019-04-09,False,active
+S0533,ADM20230533,Amara,Mandal,Female,2016-07-26,C04A,3,P0441,,,"H.No. 272, Handa Nagar, Pune 411015",2023-04-10,False,active
+S0534,ADM20220534,Luke,Deep,Male,2010-08-11,C10B,15,P0442,luke.0534@students.example.org,6406258092,"H.No. 70, Seshadri Circle, Pune 411059",2022-04-05,True,active
+S0535,ADM20210535,Dev,Babu,Male,2015-08-25,C06C,8,P0443,dev.0535@students.example.org,,"H.No. 787, Varma Street, Pune 411017",2021-03-25,False,active
+S0536,ADM20200536,Falan,Nagar,Male,2013-09-19,C07B,13,P0444,falan.0536@students.example.org,,"973, Butala Ganj, Pimpri-Chinchwad 411016",2020-03-21,True,active
+S0537,ADM20150537,Wishi,Bora,Female,2008-12-25,C12A,25,P0445,wishi.0537@students.example.org,9316533894,"H.No. 340, Parekh Road, Pune 411022",2015-03-20,False,active
+S0538,ADM20220538,Samaksh,Bora,Male,2015-06-11,C05A,18,P0445,,,"H.No. 340, Parekh Road, Pune 411022",2022-03-31,False,active
+S0539,ADM20260539,Urvashi,Peri,Female,2008-12-30,C12B,25,P0446,urvashi.0539@students.example.org,9105847191,"H.No. 70, Sule Marg, Pune 411059",2026-04-08,True,active
+S0540,ADM20200540,Arin,Varkey,Male,2014-06-24,C07C,4,P0447,arin.0540@students.example.org,,"64, Walia Zila, Pune 411018",2020-03-21,False,active
+S0541,ADM20240541,Dalbir,Batta,Male,2017-10-11,C03A,5,P0448,,,"97/62, Sama Path, Pune 411025",2024-03-28,False,active
+S0542,ADM20180542,Gabriel,Pai,Male,2012-11-25,C09C,2,P0449,gabriel.0542@students.example.org,6142602017,"H.No. 07, Savant Path, Pune 411045",2018-04-10,True,active
+S0543,ADM20200543,Darsh,Pai,Male,2013-09-09,C07C,6,P0449,darsh.0543@students.example.org,,"H.No. 07, Savant Path, Pune 411045",2020-03-30,False,active
+S0544,ADM20220544,Harsh,Ramachandran,Male,2008-04-16,C12C,13,P0450,harsh.0544@students.example.org,6268313285,"667, Narayan Road, Pune 411003",2022-04-04,True,active
+S0545,ADM20190545,Nimrat,Soman,Female,2013-03-03,C08A,18,P0451,nimrat.0545@students.example.org,,"28, Baral Street, Pune 411009",2019-03-21,False,active
+S0546,ADM20240546,Yatan,Sundaram,Male,2017-02-10,C04A,25,P0452,,,"76, Kala Nagar, Pune 411016",2024-03-21,True,active
+S0547,ADM20250547,Yoshita,Doshi,Female,2014-03-25,C08A,26,P0453,yoshita.0547@students.example.org,,"767, Sawhney Ganj, Pune 411040",2025-03-31,True,active
+S0548,ADM20190548,Anthony,Munshi,Male,2012-06-20,C08B,4,P0454,anthony.0548@students.example.org,,"H.No. 27, Dhar Chowk, Pune 411039",2019-04-06,False,active
+S0549,ADM20190549,Atharv,Gopal,Male,2013-01-06,C08C,4,P0455,atharv.0549@students.example.org,,"41/035, Tandon Zila, Pimpri-Chinchwad 411006",2019-04-03,False,active
+S0550,ADM20260550,Ekaja,Mohanty,Female,2017-11-28,C03A,8,P0456,,,"H.No. 68, Varkey Ganj, Pune 411058",2026-03-31,False,active
+S0551,ADM20250551,Jatin,Babu,Male,2017-11-14,C03A,13,P0457,,,"12/500, Parikh Marg, Pune 411057",2025-04-04,True,active
+S0552,ADM20190552,Qadim,Bala,Male,2012-07-23,C08B,19,P0458,qadim.0552@students.example.org,,"86/42, Chatterjee Zila, Pune 411033",2019-04-01,True,active
+S0553,ADM20150553,Ethan,Bala,Male,2009-06-02,C12C,7,P0458,ethan.0553@students.example.org,,"86/42, Chatterjee Zila, Pune 411033",2015-03-20,False,active
+S0554,ADM20210554,Madhavi,Rastogi,Female,2016-03-26,C06C,15,P0459,madhavi.0554@students.example.org,,"318, Ratta Nagar, Pune 411037",2021-04-09,False,active
+S0555,ADM20190555,Barkha,Rastogi,Female,2012-05-19,C08A,3,P0459,barkha.0555@students.example.org,,"318, Ratta Nagar, Pune 411037",2019-03-22,False,active
+S0556,ADM20230556,Theodore,Som,Male,2017-01-26,C04B,17,P0460,,,"H.No. 20, Chandran Marg, Pimpri-Chinchwad 411018",2023-04-08,True,active
+S0557,ADM20160557,Shivansh,Som,Male,2010-04-12,C11A,23,P0460,shivansh.0557@students.example.org,,"H.No. 20, Chandran Marg, Pimpri-Chinchwad 411018",2016-04-05,False,active
+S0558,ADM20250558,Yadavi,Sama,Female,2019-06-13,C02B,25,P0461,,,"590, Char Marg, Pune 411024",2025-04-07,False,active
+S0559,ADM20160559,Chasmum,Ratta,Female,2009-05-15,C11C,4,P0462,chasmum.0559@students.example.org,6197511377,"H.No. 577, Karnik Marg, Pune 411027",2016-03-21,False,active
+S0560,ADM20210560,Omya,Chowdhury,Female,2011-12-31,C09B,18,P0463,omya.0560@students.example.org,9786888056,"12/629, Reddy Road, Pune 411057",2021-04-04,False,active
+S0561,ADM20260561,Tristan,Kaur,Male,2019-02-15,C02B,22,P0464,,,"52/29, Sodhi Nagar, Pune 411053",2026-04-03,False,active
+S0562,ADM20180562,Anirudh,Sule,Male,2012-03-01,C10B,1,P0465,anirudh.0562@students.example.org,7324722637,"84/20, Gara Marg, Pimpri-Chinchwad 411048",2018-04-01,False,active
+S0563,ADM20220563,Darsh,Nayar,Male,2016-05-06,C05A,7,P0466,,,"H.No. 47, Borra Zila, Pune 411003",2022-04-08,False,active
+S0564,ADM20190564,Netra,Borah,Female,2012-09-03,C08A,16,P0467,netra.0564@students.example.org,,"73/607, Palla Ganj, Pune 411002",2019-03-23,False,active
+S0565,ADM20200565,Girik,Borah,Male,2014-05-25,C07A,11,P0467,girik.0565@students.example.org,,"73/607, Palla Ganj, Pune 411002",2020-04-02,False,active
+S0566,ADM20190566,Kamala,Chakraborty,Female,2012-05-31,C08C,10,P0468,kamala.0566@students.example.org,,"08/33, Deep Ganj, Pune 411047",2019-04-06,False,active
+S0567,ADM20250567,William,Bhatnagar,Male,2016-06-07,C05A,24,P0469,,,"H.No. 744, Chandra Nagar, Pune 411009",2025-04-01,False,active
+S0568,ADM20220568,Hemal,Nadkarni,Female,2012-12-21,C08A,8,P0470,hemal.0568@students.example.org,,"940, Mangal Nagar, Pune 411058",2022-03-30,False,active
+S0569,ADM20240569,Bhanumati,Karan,Female,2017-06-12,C03C,4,P0471,,,"76, Mani Ganj, Pimpri-Chinchwad 411037",2024-04-09,True,active
+S0570,ADM20220570,Yauvani,Sankaran,Female,2015-05-26,C05A,27,P0472,,,"48, Dass Chowk, Pimpri-Chinchwad 411020",2022-03-31,True,active
+S0571,ADM20210571,Pallavi,Singhal,Female,2014-05-15,C06A,15,P0473,pallavi.0571@students.example.org,,"H.No. 92, Sankaran Path, Pimpri-Chinchwad 411008",2021-03-28,False,active
+S0572,ADM20260572,Henry,Seshadri,Male,2019-05-16,C01C,9,P0474,,,"954, Natarajan Zila, Pune 411062",2026-03-25,False,active
+S0573,ADM20230573,Vasana,Seshadri,Female,2014-09-17,C06A,24,P0474,vasana.0573@students.example.org,,"954, Natarajan Zila, Pune 411062",2023-04-02,False,active
+S0574,ADM20190574,Jacob,Lala,Male,2012-01-21,C10C,16,P0475,jacob.0574@students.example.org,7581619360,"10, Kohli Street, Pune 411027",2019-04-04,False,active
+S0575,ADM20250575,Vihaan,Goswami,Male,2020-03-15,C02C,25,P0476,,,"H.No. 166, Lad Road, Pune 411029",2025-04-01,False,active
+S0576,ADM20220576,Abhiram,Gill,Male,2015-12-26,C05B,4,P0477,,,"H.No. 394, Rai Nagar, Pune 411061",2022-03-24,False,active
+S0577,ADM20260577,Yuvraj,Wason,Male,2013-02-15,C09C,27,P0478,yuvraj.0577@students.example.org,9866290284,"19/325, Devi Circle, Pune 411027",2026-04-02,True,active
+S0578,ADM20260578,Ekta,Naidu,Female,2020-09-05,C01B,6,P0479,,,"83, Merchant, Pune 411048",2026-04-04,False,active
+S0579,ADM20190579,Owen,Naidu,Male,2009-09-27,C12C,18,P0479,owen.0579@students.example.org,7162156092,"83, Merchant, Pune 411048",2019-04-08,True,active
+S0580,ADM20170580,Pavani,Rai,Female,2012-02-23,C10C,22,P0480,pavani.0580@students.example.org,8974364764,"95, Kala, Pune 411027",2017-04-03,True,active
+S0581,ADM20250581,Zehaan,Batra,Male,2020-02-28,C02C,28,P0481,,,"16/108, Nadkarni, Pune 411006",2025-03-22,False,active
+S0582,ADM20210582,Rachita,Tandon,Female,2016-03-01,C06C,21,P0482,rachita.0582@students.example.org,,"H.No. 85, Basak Marg, Pimpri-Chinchwad 411006",2021-03-24,False,active
+S0583,ADM20250583,Samar,Gill,Male,2018-09-18,C02B,19,P0483,,,"704, Dua Nagar, Pimpri-Chinchwad 411022",2025-04-10,True,active
+S0584,ADM20220584,Aarnav,Lad,Male,2016-12-29,C05A,2,P0484,,,"H.No. 14, Pandit, Pune 411046",2022-04-02,False,active
+S0585,ADM20250585,Hemang,Nayar,Male,2018-10-16,C02A,14,P0485,,,"H.No. 330, Dugar Ganj, Pimpri-Chinchwad 411011",2025-03-20,False,active
+S0586,ADM20240586,Utkarsh,Goda,Male,2018-04-28,C03A,25,P0486,,,"97/579, Khatri Chowk, Pune 411059",2024-03-28,False,active
+S0587,ADM20180587,Urmi,Choudhury,Female,2012-03-05,C09A,24,P0487,urmi.0587@students.example.org,8256660289,"521, Barad Chowk, Pune 411011",2018-03-31,False,active
+S0588,ADM20170588,Nitesh,Pandya,Male,2010-10-26,C10C,20,P0488,nitesh.0588@students.example.org,7824661508,"H.No. 94, Cheema, Pune 411044",2017-03-20,False,active
+S0589,ADM20250589,Yashodhara,Pandya,Female,2014-05-25,C06B,28,P0488,yashodhara.0589@students.example.org,,"H.No. 94, Cheema, Pune 411044",2025-04-08,False,active
+S0590,ADM20260590,Gagan,Ramanathan,Male,2019-05-14,C01B,7,P0489,,,"93/75, Setty Marg, Pune 411026",2026-03-23,True,active
+S0591,ADM20240591,Dev,Ramanathan,Male,2017-10-09,C03C,7,P0489,,,"93/75, Setty Marg, Pune 411026",2024-04-02,True,active
+S0592,ADM20240592,Deepa,Loyal,Female,2017-09-14,C03A,7,P0490,,,"H.No. 718, Chakrabarti Nagar, Pune 411001",2024-04-03,False,active
+S0593,ADM20250593,Girik,Loyal,Male,2018-05-31,C02A,13,P0490,,,"H.No. 718, Chakrabarti Nagar, Pune 411001",2025-03-31,True,active
+S0594,ADM20240594,Unnati,Bhardwaj,Female,2018-12-14,C03B,24,P0491,,,"H.No. 404, Korpal Street, Pune 411038",2024-03-21,False,active
+S0595,ADM20260595,Girik,Dash,Male,2016-08-29,C04C,6,P0492,,,"H.No. 71, Jhaveri Path, Pimpri-Chinchwad 411038",2026-03-22,True,active
+S0596,ADM20210596,Zayan,Keer,Male,2012-07-31,C09B,28,P0493,zayan.0596@students.example.org,7928776507,"47/44, Suresh Path, Pune 411039",2021-03-24,False,active
+S0597,ADM20180597,Champak,Sani,Male,2013-03-14,C09A,4,P0494,champak.0597@students.example.org,8440611283,"29, Dutta Chowk, Pune 411040",2018-04-07,True,active
+S0598,ADM20240598,Darika,Vasa,Female,2017-06-18,C03A,6,P0495,,,"86/150, Sagar Circle, Pune 411029",2024-03-27,True,active
+S0599,ADM20180599,Avi,Sathe,Male,2011-10-02,C09B,4,P0496,avi.0599@students.example.org,6748221365,"H.No. 96, Mangal Path, Pune 411045",2018-03-27,False,active
+S0600,ADM20230600,Anay,Shenoy,Male,2011-01-05,C10C,2,P0497,anay.0600@students.example.org,9303743434,"12/591, Behl Ganj, Pune 411019",2023-03-30,False,active
+S0601,ADM20250601,Aayush,Chakrabarti,Male,2015-11-18,C05B,1,P0498,,,"34/88, Bhattacharyya Path, Pune 411028",2025-04-09,False,active
+S0602,ADM20170602,Hiral,Upadhyay,Female,2011-08-18,C10A,14,P0499,hiral.0602@students.example.org,7155659142,"995, Balasubramanian Chowk, Pimpri-Chinchwad 411040",2017-04-02,False,active
+S0603,ADM20180603,Sanaya,Dada,Female,2010-08-13,C11A,22,P0500,sanaya.0603@students.example.org,8692676321,"49/635, Pingle Path, Pune 411026",2018-03-23,False,active
+S0604,ADM20190604,Liam,Nori,Male,2010-03-05,C11C,17,P0501,liam.0604@students.example.org,9277768355,"H.No. 02, Nagar Path, Pimpri-Chinchwad 411056",2019-04-01,False,active
+S0605,ADM20230605,Christopher,Upadhyay,Male,2016-12-15,C04C,3,P0502,,,"52/457, Gala Ganj, Pune 411021",2023-04-07,False,active
+S0606,ADM20250606,Upma,Kumer,Female,2015-08-28,C06A,21,P0503,upma.0606@students.example.org,,"53/130, Uppal Circle, Pune 411022",2025-04-02,False,active
+S0607,ADM20200607,Shivansh,Brar,Male,2009-08-06,C11C,24,P0504,shivansh.0607@students.example.org,7395005534,"H.No. 316, Patla Zila, Pune 411004",2020-03-30,False,active
+S0608,ADM20250608,Anjali,Vohra,Female,2010-03-25,C11A,1,P0505,anjali.0608@students.example.org,9424198299,"69/41, Mani Ganj, Pune 411060",2025-04-02,False,active
+S0609,ADM20260609,Chakradhar,Vohra,Male,2019-06-12,C01C,3,P0505,,,"69/41, Mani Ganj, Pune 411060",2026-04-05,True,active
+S0610,ADM20190610,Oscar,Sachdeva,Male,2010-03-05,C11B,20,P0506,oscar.0610@students.example.org,7805978016,"H.No. 01, Sama Zila, Pune 411042",2019-03-30,True,active
+S0611,ADM20260611,Kavya,Sachdeva,Female,2019-08-03,C01C,13,P0506,,,"H.No. 01, Sama Zila, Pune 411042",2026-03-25,True,active
+S0612,ADM20260612,Nitara,Narula,Female,2019-05-25,C01A,14,P0507,,,"50/25, Deo, Pune 411007",2026-03-24,False,active
+S0613,ADM20260613,Janaki,Ramanathan,Female,2011-04-25,C09B,13,P0508,janaki.0613@students.example.org,7629966424,"H.No. 554, Sama Chowk, Pimpri-Chinchwad 411055",2026-03-27,False,active
+S0614,ADM20150614,Odika,Khare,Female,2008-12-14,C12B,18,P0509,odika.0614@students.example.org,7825820321,"83/51, Palan Nagar, Pune 411047",2015-04-10,False,active
+S0615,ADM20160615,Nicholas,Khare,Male,2011-01-27,C11C,18,P0509,nicholas.0615@students.example.org,7571494567,"83/51, Palan Nagar, Pune 411047",2016-03-26,False,active
+S0616,ADM20170616,Ayush,Sinha,Male,2011-12-02,C10B,4,P0510,ayush.0616@students.example.org,8946499913,"33/256, Chandran Chowk, Pune 411008",2017-03-26,False,active
+S0617,ADM20230617,Kevin,Lad,Male,2009-09-28,C12A,12,P0511,kevin.0617@students.example.org,,"05/27, Shetty Zila, Pimpri-Chinchwad 411021",2023-04-09,True,active
+S0618,ADM20200618,Anmol,Jhaveri,Male,2013-05-11,C07C,2,P0512,anmol.0618@students.example.org,,"H.No. 457, Prashad Chowk, Pimpri-Chinchwad 411018",2020-03-31,False,active
+S0619,ADM20200619,Saumya,Srinivas,Female,2014-06-30,C07A,19,P0513,saumya.0619@students.example.org,,"21/652, Verma Marg, Pune 411051",2020-04-09,True,active
+S0620,ADM20260620,Darsh,Amble,Male,2020-03-30,C02C,9,P0514,,,"00/24, Srinivas Ganj, Pimpri-Chinchwad 411025",2026-03-21,True,active
+S0621,ADM20260621,Jagrati,Misra,Female,2018-01-21,C04C,12,P0515,,,"34/540, Kulkarni Chowk, Pune 411006",2026-03-31,False,active
+S0622,ADM20210622,Bakhshi,Dube,Male,2016-01-19,C06C,3,P0516,bakhshi.0622@students.example.org,,"99/27, Nadkarni Circle, Pune 411013",2021-03-27,True,active
+S0623,ADM20240623,Hamsini,Dube,Female,2015-04-06,C05C,8,P0516,,,"99/27, Nadkarni Circle, Pune 411013",2024-03-25,True,active
+S0624,ADM20260624,Amrita,Deo,Female,2019-08-25,C01A,2,P0517,,,"H.No. 497, Vora, Pune 411062",2026-03-31,False,active
+S0625,ADM20230625,Janaki,Parekh,Female,2016-09-01,C04C,13,P0518,,,"57, Acharya Nagar, Pune 411060",2023-04-04,True,active
+S0626,ADM20190626,Balvan,Loke,Male,2013-02-11,C08C,5,P0519,balvan.0626@students.example.org,,"07/250, Chander Zila, Pune 411059",2019-04-09,True,active
+S0627,ADM20210627,Adya,Loke,Female,2016-01-31,C06C,2,P0519,adya.0627@students.example.org,,"07/250, Chander Zila, Pune 411059",2021-04-05,True,active
+S0628,ADM20210628,Kevin,Saha,Male,2014-10-12,C06C,14,P0520,kevin.0628@students.example.org,,"73/21, Mittal Ganj, Pimpri-Chinchwad 411036",2021-03-28,False,active
+S0629,ADM20200629,Geetika,Saha,Female,2013-08-01,C07B,16,P0520,geetika.0629@students.example.org,,"73/21, Mittal Ganj, Pimpri-Chinchwad 411036",2020-03-20,False,active
+S0630,ADM20250630,Ishwar,Saha,Male,2017-11-30,C04C,10,P0520,,,"73/21, Mittal Ganj, Pimpri-Chinchwad 411036",2025-03-31,False,active
+S0631,ADM20210631,Chanakya,Sinha,Male,2016-01-14,C06C,6,P0521,chanakya.0631@students.example.org,,"H.No. 617, Sane Zila, Pimpri-Chinchwad 411028",2021-04-08,False,active
+S0632,ADM20250632,Odika,Sarma,Female,2011-11-10,C09A,17,P0522,odika.0632@students.example.org,,"H.No. 97, Pai Road, Pimpri-Chinchwad 411003",2025-03-25,True,active
+S0633,ADM20240633,Yash,Bhagat,Male,2015-02-08,C07A,25,P0523,yash.0633@students.example.org,,"H.No. 818, Walia Zila, Pune 411055",2024-04-10,False,active
+S0634,ADM20190634,Bhavika,Deshpande,Female,2010-07-31,C10C,6,P0524,bhavika.0634@students.example.org,6690932653,"54, Kuruvilla Ganj, Pune 411021",2019-03-26,False,active
+S0635,ADM20260635,Girish,Keer,Male,2020-06-14,C01B,9,P0525,,,"H.No. 56, Mital, Pune 411055",2026-03-25,True,active
+S0636,ADM20220636,Irya,Radhakrishnan,Female,2015-08-22,C05B,8,P0526,,,"H.No. 34, Cherian Marg, Pune 411009",2022-03-20,True,active
+S0637,ADM20210637,Aadhya,Radhakrishnan,Female,2016-03-23,C06C,1,P0526,aadhya.0637@students.example.org,,"H.No. 34, Cherian Marg, Pune 411009",2021-03-25,False,active
+S0638,ADM20230638,Udant,Rajagopalan,Male,2016-06-15,C04C,23,P0527,,,"770, Dasgupta Nagar, Pimpri-Chinchwad 411020",2023-03-28,False,active
+S0639,ADM20210639,Oscar,Gole,Male,2015-06-12,C06B,14,P0528,oscar.0639@students.example.org,,"81, Parsa Chowk, Pune 411003",2021-03-21,False,active
+S0640,ADM20180640,Zarna,Gole,Female,2011-09-17,C09A,28,P0528,zarna.0640@students.example.org,9870324735,"81, Parsa Chowk, Pune 411003",2018-03-29,False,active
+S0641,ADM20200641,Advika,Saha,Female,2013-10-01,C07B,3,P0529,advika.0641@students.example.org,,"H.No. 448, Morar Zila, Pune 411052",2020-03-29,False,active
+S0642,ADM20220642,Unnati,Koshy,Female,2016-01-27,C05A,22,P0530,,,"526, Kalita Path, Pune 411061",2022-04-02,True,active
+S0643,ADM20210643,Frado,Panchal,Male,2012-12-08,C08C,8,P0531,frado.0643@students.example.org,,"H.No. 710, Pandit, Pimpri-Chinchwad 411032",2021-03-30,False,active
+S0644,ADM20260644,Bhavani,Nanda,Female,2020-08-06,C01B,3,P0532,,,"25/105, Setty, Pune 411049",2026-04-07,True,active
+S0645,ADM20180645,Jagat,Madan,Male,2011-10-10,C09A,12,P0533,jagat.0645@students.example.org,,"77/43, Varghese Street, Pune 411035",2018-03-22,True,active
+S0646,ADM20160646,Kiaan,Modi,Male,2009-04-19,C11B,15,P0534,kiaan.0646@students.example.org,9510009465,"036, Tata Street, Pimpri-Chinchwad 411056",2016-03-29,True,active
+S0647,ADM20260647,Madhav,Bawa,Male,2019-10-23,C01B,19,P0535,,,"66/34, Garde Marg, Pimpri-Chinchwad 411035",2026-03-22,False,active
+S0648,ADM20230648,Darika,Bala,Female,2015-02-28,C06C,7,P0536,darika.0648@students.example.org,,"19, Babu Nagar, Pune 411024",2023-03-31,False,active
+S0649,ADM20220649,Samarth,Bala,Male,2012-08-17,C09C,19,P0536,samarth.0649@students.example.org,8099086698,"19, Babu Nagar, Pune 411024",2022-03-31,True,active
+S0650,ADM20150650,Yahvi,Shah,Female,2008-10-12,C12A,27,P0537,yahvi.0650@students.example.org,,"52/21, Rajan Ganj, Pune 411057",2015-03-31,True,active
+S0651,ADM20170651,Sarthak,Shah,Male,2011-03-31,C10B,25,P0537,sarthak.0651@students.example.org,9097759555,"52/21, Rajan Ganj, Pune 411057",2017-04-03,False,active
+S0652,ADM20260652,Aarush,Pathak,Male,2019-09-14,C01B,1,P0538,,,"58/08, Mahajan Path, Pune 411030",2026-04-07,True,active
+S0653,ADM20260653,Lavanya,Pathak,Female,2017-01-03,C05C,13,P0538,,,"58/08, Mahajan Path, Pune 411030",2026-04-04,False,active
+S0654,ADM20210654,Rajeshri,Pathak,Female,2014-08-15,C06C,23,P0538,rajeshri.0654@students.example.org,,"58/08, Mahajan Path, Pune 411030",2021-03-28,True,active
+S0655,ADM20250655,Gaurika,Babu,Female,2018-12-21,C02A,12,P0539,,,"H.No. 44, Bahri Circle, Pune 411045",2025-03-23,False,active
+S0656,ADM20220656,Lila,Badal,Female,2015-10-17,C05A,14,P0540,,,"023, Dubey Road, Pune 411021",2022-04-06,True,active
+S0657,ADM20260657,Onkar,Din,Male,2019-06-12,C01C,17,P0541,,,"H.No. 102, Sem Path, Pune 411055",2026-03-23,True,active
+S0658,ADM20190658,Chaman,Thakur,Female,2014-02-26,C08C,6,P0542,chaman.0658@students.example.org,,"77/17, Dass Chowk, Pune 411006",2019-04-03,False,active
+S0659,ADM20260659,Chandani,Bhatnagar,Female,2020-07-10,C01C,4,P0543,,,"909, Bajaj Ganj, Pune 411044",2026-03-26,False,active
+S0660,ADM20230660,Chakradev,Kapoor,Male,2011-04-12,C09C,1,P0544,chakradev.0660@students.example.org,,"H.No. 733, Batta Marg, Pune 411046",2023-03-23,True,active
+S0661,ADM20260661,Janani,Kale,Female,2017-09-27,C03C,10,P0545,,,"959, Setty Chowk, Pune 411061",2026-03-24,False,active
+S0662,ADM20230662,Qasim,Konda,Male,2016-09-11,C04B,16,P0546,,,"H.No. 787, Setty Marg, Pune 411024",2023-04-02,True,active
+S0663,ADM20200663,Nathan,Bains,Male,2013-05-26,C07C,19,P0547,nathan.0663@students.example.org,,"H.No. 21, Prashad Street, Pimpri-Chinchwad 411048",2020-04-02,False,active
+S0664,ADM20250664,Owen,Baral,Male,2017-08-02,C03B,21,P0548,,,"854, Tailor Ganj, Pune 411038",2025-03-25,False,active
+S0665,ADM20160665,Yashvi,Bora,Female,2010-02-17,C11B,28,P0549,yashvi.0665@students.example.org,8335828443,"21/29, Deol Marg, Pimpri-Chinchwad 411056",2016-04-01,True,active
+S0666,ADM20180666,Jason,Ram,Male,2011-10-29,C09A,14,P0550,jason.0666@students.example.org,,"H.No. 896, Din Nagar, Pimpri-Chinchwad 411016",2018-03-20,True,active
+S0667,ADM20250667,Amol,Kanda,Male,2016-05-09,C04B,1,P0551,,,"503, Tank Street, Pimpri-Chinchwad 411020",2025-04-06,True,active
+S0668,ADM20200668,Vincent,Kanda,Male,2013-06-24,C07B,27,P0551,vincent.0668@students.example.org,,"503, Tank Street, Pimpri-Chinchwad 411020",2020-04-08,True,active
+S0669,ADM20200669,Thomas,Iyengar,Male,2013-06-26,C07A,20,P0552,thomas.0669@students.example.org,,"592, Chaudry Circle, Pune 411042",2020-03-24,False,active
+S0670,ADM20250670,Warinder,Kala,Male,2020-01-09,C02A,26,P0553,,,"520, Joshi Nagar, Pune 411060",2025-03-23,False,active
+S0671,ADM20220671,Ekbal,Behl,Male,2013-01-09,C09B,9,P0554,ekbal.0671@students.example.org,,"03/10, Karpe Circle, Pune 411039",2022-04-10,False,active
+S0672,ADM20160672,Udarsh,Mangal,Male,2010-10-01,C11C,27,P0555,udarsh.0672@students.example.org,9553749808,"H.No. 56, Patla Marg, Pune 411016",2016-03-31,False,active
+S0673,ADM20200673,Wahab,Mall,Male,2013-09-14,C07A,23,P0556,wahab.0673@students.example.org,,"04, Bedi Nagar, Pimpri-Chinchwad 411052",2020-04-06,False,active
+S0674,ADM20240674,Ishaan,Mall,Male,2017-08-06,C03A,12,P0556,,,"04, Bedi Nagar, Pimpri-Chinchwad 411052",2024-04-06,False,active
+S0675,ADM20260675,Lajita,Kant,Female,2019-06-21,C01B,16,P0557,,,"106, Sheth Road, Pune 411036",2026-04-06,True,active
+S0676,ADM20220676,Omaja,Bhakta,Female,2016-03-02,C05C,17,P0558,,,"43/85, Din Street, Pimpri-Chinchwad 411029",2022-03-21,False,active
+S0677,ADM20220677,Wyatt,Cherian,Male,2015-06-17,C05C,25,P0559,,,"10, Merchant Ganj, Pune 411055",2022-04-08,False,active
+S0678,ADM20170678,Bhavya,Cherian,Female,2011-02-24,C10C,7,P0559,bhavya.0678@students.example.org,,"10, Merchant Ganj, Pune 411055",2017-04-08,False,active
+S0679,ADM20230679,Ekanta,Din,Female,2016-09-27,C04C,4,P0560,,,"07, Ramakrishnan Road, Pimpri-Chinchwad 411001",2023-03-22,True,active
+S0680,ADM20170680,Nihal,Basu,Male,2011-05-04,C10C,19,P0561,nihal.0680@students.example.org,,"64/04, Khare Marg, Pune 411044",2017-03-28,False,active
+S0681,ADM20240681,Leena,Hayre,Female,2017-04-20,C03B,20,P0562,,,"167, Bakshi Ganj, Pimpri-Chinchwad 411037",2024-03-29,True,active
+S0682,ADM20180682,Upadhriti,Virk,Female,2012-09-14,C09B,24,P0563,upadhriti.0682@students.example.org,8106426810,"H.No. 74, Bandi, Pune 411022",2018-04-03,False,active
+S0683,ADM20170683,Jasmit,Thaman,Female,2011-08-22,C10B,13,P0564,jasmit.0683@students.example.org,9312878469,"55/32, Nadig Nagar, Pimpri-Chinchwad 411011",2017-03-28,True,active
+S0684,ADM20210684,Rushil,Choudhry,Male,2015-03-15,C06C,25,P0565,rushil.0684@students.example.org,,"H.No. 57, Palan Path, Pimpri-Chinchwad 411051",2021-03-31,False,active
+S0685,ADM20170685,Adya,Choudhry,Female,2009-08-07,C12A,3,P0565,adya.0685@students.example.org,8602524342,"H.No. 57, Palan Path, Pimpri-Chinchwad 411051",2017-04-04,True,active
+S0686,ADM20260686,Timothy,Suresh,Male,2019-07-27,C01A,22,P0566,,,"H.No. 820, Dhillon Zila, Pune 411004",2026-03-26,False,active
+S0687,ADM20190687,Krisha,Memon,Female,2013-05-17,C08C,12,P0567,krisha.0687@students.example.org,,"H.No. 41, Rana Marg, Pune 411022",2019-03-27,True,active
+S0688,ADM20200688,Krishna,Thaker,Female,2013-08-11,C07C,13,P0568,krishna.0688@students.example.org,,"511, Dugar Chowk, Pimpri-Chinchwad 411024",2020-03-20,True,active
+S0689,ADM20160689,Kamala,Pingle,Female,2011-01-11,C11B,14,P0569,kamala.0689@students.example.org,,"79, Rege, Pune 411049",2016-03-27,False,active
+S0690,ADM20220690,Upma,Hayer,Female,2017-03-12,C05C,23,P0570,,,"06/132, Saxena Nagar, Pimpri-Chinchwad 411020",2022-03-22,False,active
+S0691,ADM20260691,Tripti,Mani,Female,2020-10-05,C01C,22,P0571,,,"831, Lala Path, Pune 411043",2026-04-03,True,active
+S0692,ADM20160692,Bina,Dave,Female,2009-06-10,C11B,5,P0572,bina.0692@students.example.org,8800454898,"H.No. 67, Prabhakar Marg, Pune 411058",2016-03-27,True,active
+S0693,ADM20230693,Gautam,Mohanty,Male,2015-05-03,C05A,12,P0573,,,"30, Vora Path, Pune 411045",2023-04-06,True,active
+S0694,ADM20260694,Amol,Radhakrishnan,Male,2020-07-29,C01B,2,P0574,,,"36, Rajan Road, Pune 411047",2026-04-09,False,active
+S0695,ADM20210695,Amaira,Subramanian,Female,2015-09-30,C06A,1,P0575,amaira.0695@students.example.org,,"74/18, Pillai Ganj, Pune 411005",2021-03-28,False,active
+S0696,ADM20260696,Matthew,Varty,Male,2014-03-17,C07A,15,P0576,matthew.0696@students.example.org,,"02/627, Saxena Street, Pune 411050",2026-03-22,False,active
+S0697,ADM20180697,Manya,Parsa,Female,2012-04-25,C09B,16,P0577,manya.0697@students.example.org,8422014897,"85/550, Sachdeva, Pimpri-Chinchwad 411025",2018-03-27,False,active
+S0698,ADM20200698,Peter,Parsa,Male,2013-07-28,C07C,23,P0577,peter.0698@students.example.org,,"85/550, Sachdeva, Pimpri-Chinchwad 411025",2020-04-07,False,active
+S0699,ADM20250699,Nidra,Aurora,Female,2009-06-01,C12B,17,P0578,nidra.0699@students.example.org,6563122923,"584, Narayanan, Pune 411049",2025-04-02,False,active
+S0700,ADM20170700,Frederick,Aurora,Male,2012-02-02,C10C,11,P0578,frederick.0700@students.example.org,8777418171,"584, Narayanan, Pune 411049",2017-03-26,True,active
+S0701,ADM20200701,Janani,Aurora,Female,2014-01-30,C07B,17,P0578,janani.0701@students.example.org,,"584, Narayanan, Pune 411049",2020-03-30,True,active
+S0702,ADM20160702,Om,Dani,Male,2009-07-22,C11A,17,P0579,om.0702@students.example.org,6546099705,"683, Balakrishnan Street, Pimpri-Chinchwad 411020",2016-04-01,False,active
+S0703,ADM20240703,Manbir,Das,Male,2014-01-18,C08C,15,P0580,manbir.0703@students.example.org,,"H.No. 22, Bail Street, Pune 411034",2024-03-30,False,active
+S0704,ADM20250704,Dayita,Parmer,Female,2018-04-27,C02A,8,P0581,,,"083, Menon Nagar, Pune 411024",2025-04-05,True,active
+S0705,ADM20240705,Eta,Parmer,Female,2018-04-22,C03B,15,P0581,,,"083, Menon Nagar, Pune 411024",2024-04-10,False,active
+S0706,ADM20260706,Darpan,Sundaram,Male,2019-07-13,C01A,7,P0582,,,"H.No. 735, Sodhi Chowk, Pune 411053",2026-03-22,True,active
+S0707,ADM20150707,Abha,Oak,Female,2009-07-31,C12B,1,P0583,abha.0707@students.example.org,,"486, Kashyap Ganj, Pune 411053",2015-04-07,True,active
+S0708,ADM20240708,Girindra,Gaba,Male,2018-11-15,C03B,16,P0584,,,"74/70, Shankar Zila, Pune 411047",2024-03-28,False,active
+S0709,ADM20160709,Chandran,Gaba,Male,2009-06-03,C11A,5,P0584,chandran.0709@students.example.org,8557057116,"74/70, Shankar Zila, Pune 411047",2016-04-09,False,active
+S0710,ADM20190710,Pavani,Prashad,Female,2009-02-08,C12C,19,P0585,pavani.0710@students.example.org,6038637093,"41/75, Dua Marg, Pune 411029",2019-03-28,False,active
+S0711,ADM20200711,Aayush,Prashad,Male,2012-08-03,C08C,2,P0585,aayush.0711@students.example.org,,"41/75, Dua Marg, Pune 411029",2020-03-24,False,active
+S0712,ADM20180712,Sara,Ratti,Female,2012-02-05,C09B,22,P0586,sara.0712@students.example.org,,"13/528, Gola Circle, Pune 411054",2018-04-04,False,active
+S0713,ADM20260713,Ucchal,Chokshi,Female,2019-04-10,C01B,26,P0587,,,"H.No. 37, Parmar Ganj, Pune 411015",2026-04-09,False,active
+S0714,ADM20210714,Urmi,Date,Female,2014-07-25,C06A,22,P0588,urmi.0714@students.example.org,,"250, Swamy Zila, Pune 411014",2021-03-24,False,active
+S0715,ADM20190715,Ekalinga,Pillai,Male,2013-07-09,C08B,6,P0589,ekalinga.0715@students.example.org,,"31/572, Pant Path, Pune 411009",2019-03-22,False,active
+S0716,ADM20250716,Harini,Lala,Female,2018-06-13,C02C,15,P0590,,,"95/58, Master Chowk, Pune 411035",2025-03-23,True,active
+S0717,ADM20250717,Raagini,Kashyap,Female,2018-07-11,C02A,20,P0591,,,"74/24, Narain Street, Pune 411025",2025-04-04,True,active
+S0718,ADM20240718,Bhavani,Parmar,Female,2015-02-12,C06C,5,P0592,bhavani.0718@students.example.org,,"40/71, Balakrishnan Circle, Pune 411049",2024-03-30,False,active
+S0719,ADM20160719,Patrick,Sankaran,Male,2009-05-11,C11B,22,P0593,patrick.0719@students.example.org,,"H.No. 53, Yohannan Road, Pune 411053",2016-04-08,False,active
+S0720,ADM20260720,Fitan,Kibe,Male,2019-10-28,C02A,11,P0594,,,"493, Sengupta Circle, Pune 411012",2026-03-24,False,active
+S0721,ADM20240721,Reva,Raja,Female,2018-06-24,C03A,22,P0595,,,"35/108, Madan Marg, Pimpri-Chinchwad 411038",2024-03-22,False,active
+S0722,ADM20260722,Jairaj,Ravel,Male,2019-10-07,C01B,14,P0596,,,"64/90, Sama Nagar, Pune 411026",2026-03-30,False,active
+S0723,ADM20210723,Devansh,Das,Male,2012-08-27,C08B,5,P0597,devansh.0723@students.example.org,,"H.No. 074, Raju Chowk, Pune 411002",2021-03-30,False,active
+S0724,ADM20260724,Timothy,Das,Male,2021-02-28,C01B,25,P0597,,,"H.No. 074, Raju Chowk, Pune 411002",2026-03-21,True,active
+S0725,ADM20230725,Ojas,Agarwal,Male,2017-03-07,C04C,18,P0598,,,"55/864, Ben Marg, Pune 411025",2023-03-22,True,active
+S0726,ADM20240726,Darpan,Kant,Male,2017-12-25,C03B,14,P0599,,,"41, Zachariah Zila, Pune 411054",2024-04-07,True,active
+S0727,ADM20250727,Ishani,Biswas,Female,2018-07-30,C02A,15,P0600,,,"28, Minhas, Pune 411010",2025-04-02,False,active
+S0728,ADM20230728,Girik,Thakur,Male,2017-11-27,C04B,6,P0601,,,"11/871, Thakkar Road, Pune 411060",2023-04-08,True,active
+S0729,ADM20250729,Qasim,Setty,Male,2019-01-04,C02C,23,P0602,,,"851, Jani Ganj, Pune 411060",2025-03-28,False,active
+S0730,ADM20250730,Yutika,Patil,Female,2018-08-20,C02C,27,P0603,,,"74, Solanki Nagar, Pune 411057",2025-04-04,False,active
+S0731,ADM20200731,Frederick,Gour,Male,2013-08-09,C07A,10,P0604,frederick.0731@students.example.org,,"H.No. 393, Dugar Ganj, Pune 411019",2020-04-08,False,active
+S0732,ADM20250732,Gabriel,Gade,Male,2019-03-02,C02B,5,P0605,,,"06/17, Dugal Ganj, Pune 411045",2025-04-08,True,active
+S0733,ADM20150733,Tanay,Gade,Male,2008-07-23,C12A,21,P0605,tanay.0733@students.example.org,7224422001,"06/17, Dugal Ganj, Pune 411045",2015-03-24,True,active
+S0734,ADM20230734,Jasmit,Khanna,Female,2016-09-07,C04C,14,P0606,,,"251, Kala, Pune 411047",2023-04-02,True,active
+S0735,ADM20150735,Brijesh,Doctor,Male,2009-07-28,C12C,4,P0607,brijesh.0735@students.example.org,6967468076,"823, Parmer Zila, Pune 411027",2015-04-03,False,active
+S0736,ADM20180736,Vedant,Sule,Male,2012-03-31,C09A,25,P0608,vedant.0736@students.example.org,,"H.No. 493, Kalla Ganj, Pimpri-Chinchwad 411062",2018-04-04,True,active
+S0737,ADM20250737,Rushil,Bal,Male,2019-11-17,C02A,21,P0609,,,"04, Narayanan Nagar, Pune 411028",2025-03-29,True,active
+S0738,ADM20260738,Banjeet,Samra,Male,2011-02-01,C10C,5,P0610,banjeet.0738@students.example.org,8616389503,"062, Brahmbhatt Circle, Pune 411038",2026-04-04,False,active
+S0739,ADM20220739,Yashodhara,Samra,Female,2015-06-17,C05C,26,P0610,,,"062, Brahmbhatt Circle, Pune 411038",2022-03-28,True,active
+S0740,ADM20260740,Meghana,Sundaram,Female,2018-05-04,C02B,13,P0611,,,"H.No. 099, Ramanathan Circle, Pune 411034",2026-03-29,False,active
+S0741,ADM20260741,Jyoti,Sood,Female,2014-12-17,C07A,12,P0612,jyoti.0741@students.example.org,,"H.No. 184, Sen Nagar, Pune 411034",2026-04-09,True,active
+S0742,ADM20230742,Alka,Sharaf,Female,2012-04-25,C08C,3,P0613,alka.0742@students.example.org,,"95/50, Dara Marg, Pune 411052",2023-04-04,True,active
+S0743,ADM20260743,Ria,Lanka,Female,2020-08-10,C01A,20,P0614,,,"H.No. 43, Sampath Street, Pune 411012",2026-03-23,False,active
+S0744,ADM20240744,Vivaan,Patla,Male,2017-11-25,C03B,26,P0615,,,"H.No. 45, Doshi Chowk, Pimpri-Chinchwad 411042",2024-03-29,True,active
+S0745,ADM20170745,Darika,Konda,Female,2011-08-03,C10B,6,P0616,darika.0745@students.example.org,7688337949,"93/427, Nagy Road, Pune 411005",2017-04-01,False,active
+S0746,ADM20190746,Triya,Buch,Female,2013-03-29,C08B,25,P0617,triya.0746@students.example.org,,"61/42, Kunda Nagar, Pune 411016",2019-03-21,False,active
+S0747,ADM20160747,Charita,Desai,Female,2009-12-19,C11A,6,P0618,charita.0747@students.example.org,9259920104,"24/439, Dugar Path, Pimpri-Chinchwad 411013",2016-04-02,False,active
+S0748,ADM20260748,Ranveer,Date,Male,2020-06-24,C01C,18,P0619,,,"H.No. 365, Grover Nagar, Pune 411047",2026-03-23,True,active
+S0749,ADM20160749,Yagnesh,Magar,Male,2009-10-29,C11B,27,P0620,yagnesh.0749@students.example.org,6706238672,"054, Sur Marg, Pune 411061",2016-04-06,False,active
+S0750,ADM20260750,Nilima,Sandal,Female,2020-10-17,C01A,13,P0621,,,"889, Pall Nagar, Pimpri-Chinchwad 411003",2026-04-05,False,active
+S0751,ADM20260751,Samesh,Biswas,Male,2018-11-19,C02B,20,P0622,,,"564, Ganesan Ganj, Pune 411027",2026-04-06,True,active
+S0752,ADM20250752,Bahadurjit,Sawhney,Male,2018-05-01,C02B,2,P0623,,,"121, Chopra Zila, Pune 411038",2025-04-02,False,active
+S0753,ADM20160753,Owen,Gera,Male,2011-02-03,C11B,21,P0624,owen.0753@students.example.org,9583765887,"H.No. 791, Karpe Zila, Pune 411012",2016-03-25,True,active
+S0754,ADM20230754,Libni,Gera,Female,2017-10-21,C04C,16,P0624,,,"H.No. 791, Karpe Zila, Pune 411012",2023-03-22,True,active
+S0755,ADM20210755,Vaishnavi,Sarkar,Female,2015-02-23,C06B,25,P0625,vaishnavi.0755@students.example.org,,"H.No. 36, Trivedi Ganj, Pune 411040",2021-04-08,False,active
+S0756,ADM20210756,Bhavna,Upadhyay,Female,2014-11-03,C06A,2,P0626,bhavna.0756@students.example.org,,"91/49, Shenoy Chowk, Pune 411035",2021-04-04,False,active
+S0757,ADM20220757,Mohini,Date,Female,2015-05-28,C05C,15,P0627,,,"23, Dara Nagar, Pune 411060",2022-03-28,False,active
+S0758,ADM20170758,Qasim,Handa,Male,2010-03-25,C11C,23,P0628,qasim.0758@students.example.org,7078428928,"22, Ghosh Path, Pimpri-Chinchwad 411028",2017-03-21,True,active
+S0759,ADM20180759,Samuel,Handa,Male,2011-09-12,C09A,22,P0628,samuel.0759@students.example.org,,"22, Ghosh Path, Pimpri-Chinchwad 411028",2018-04-10,False,active
+S0760,ADM20150760,Farhan,Handa,Male,2008-09-29,C12C,8,P0628,farhan.0760@students.example.org,,"22, Ghosh Path, Pimpri-Chinchwad 411028",2015-04-02,True,active
+S0761,ADM20200761,Udyati,Vora,Female,2013-09-21,C07A,22,P0629,udyati.0761@students.example.org,,"71, Kadakia Chowk, Pimpri-Chinchwad 411021",2020-03-30,True,active
+S0762,ADM20240762,Zaid,Parmer,Male,2017-05-28,C03B,28,P0630,,,"H.No. 61, Maharaj Zila, Pune 411013",2024-04-10,False,active
+S0763,ADM20190763,Waida,Chopra,Female,2008-10-31,C12A,24,P0631,waida.0763@students.example.org,,"83, Gala Zila, Pune 411041",2019-04-09,False,active
+S0764,ADM20180764,Mugdha,Dugar,Female,2011-04-10,C09C,14,P0632,mugdha.0764@students.example.org,7931890773,"14/158, Chopra Zila, Pune 411029",2018-03-28,False,active
+S0765,ADM20250765,Sarthak,Dugar,Male,2013-02-12,C08C,22,P0632,sarthak.0765@students.example.org,,"14/158, Chopra Zila, Pune 411029",2025-03-24,True,active
+S0766,ADM20170766,Ekavir,Gera,Male,2008-04-25,C12A,9,P0633,ekavir.0766@students.example.org,9835153481,"69/05, Dara Path, Pune 411054",2017-03-22,False,active
+S0767,ADM20170767,Bhanumati,Chaudhary,Female,2011-03-22,C11B,4,P0634,bhanumati.0767@students.example.org,8185838498,"36/17, Chacko Marg, Pimpri-Chinchwad 411029",2017-04-10,True,active
+S0768,ADM20230768,Jackson,Bobal,Male,2017-10-12,C04C,11,P0635,,,"85/034, Chandra Path, Pimpri-Chinchwad 411054",2023-03-23,True,active
+S0769,ADM20220769,Girik,Mitter,Male,2012-12-27,C08A,7,P0636,girik.0769@students.example.org,,"668, Chakraborty Ganj, Pune 411025",2022-03-22,True,active
+S0770,ADM20240770,Abdul,Ahluwalia,Male,2019-02-15,C03B,1,P0637,,,"44/64, Chadha Zila, Pune 411007",2024-03-25,True,active
+S0771,ADM20250771,Wriddhish,Malhotra,Male,2019-01-23,C02B,24,P0638,,,"H.No. 259, Varghese Chowk, Pimpri-Chinchwad 411049",2025-04-03,False,active
+S0772,ADM20220772,Anamika,Ratta,Female,2016-02-05,C05B,5,P0639,,,"H.No. 660, Walla Zila, Pune 411016",2022-04-07,False,active
+S0773,ADM20170773,Saksham,Ratta,Male,2010-04-08,C10A,23,P0639,saksham.0773@students.example.org,9227002872,"H.No. 660, Walla Zila, Pune 411016",2017-03-20,False,active
+S0774,ADM20200774,Aarush,Bhatti,Male,2013-08-23,C07A,1,P0640,aarush.0774@students.example.org,,"58, Sampath Marg, Pune 411014",2020-03-21,False,active
+S0775,ADM20210775,Sanya,Bhatti,Female,2010-12-12,C10B,24,P0640,sanya.0775@students.example.org,9914375311,"58, Sampath Marg, Pune 411014",2021-04-07,False,active
+S0776,ADM20150776,Ayaan,Bassi,Male,2009-06-22,C12A,4,P0641,ayaan.0776@students.example.org,9734609064,"H.No. 324, Jaggi, Pimpri-Chinchwad 411052",2015-04-03,True,active
+S0777,ADM20230777,Xiti,Sami,Female,2016-06-27,C04B,22,P0642,,,"11, Nagy Zila, Pune 411016",2023-03-30,True,active
+S0778,ADM20170778,Gauri,Vasa,Female,2010-10-10,C10B,9,P0643,gauri.0778@students.example.org,8109807158,"32, Mukhopadhyay Zila, Pimpri-Chinchwad 411048",2017-03-21,False,active
+S0779,ADM20240779,Ekiya,Doshi,Female,2014-12-18,C07C,7,P0644,ekiya.0779@students.example.org,,"39, Kohli Chowk, Pune 411024",2024-03-23,True,active
+S0780,ADM20250780,Chaman,Sawhney,Female,2019-03-17,C03C,5,P0645,,,"H.No. 03, Saha, Pimpri-Chinchwad 411016",2025-03-23,False,active
+S0781,ADM20190781,Quincy,Goswami,Male,2012-06-20,C08C,19,P0646,quincy.0781@students.example.org,,"65/33, Minhas, Pune 411034",2019-04-10,False,active
+S0782,ADM20240782,Aachal,Pandey,Female,2012-02-17,C09A,1,P0647,aachal.0782@students.example.org,7503903591,"53/95, Dora Chowk, Pimpri-Chinchwad 411002",2024-04-10,False,active
+S0783,ADM20260783,Zinal,Rai,Female,2020-02-28,C01C,28,P0648,,,"328, Sant Circle, Pune 411058",2026-03-31,False,active
+S0784,ADM20240784,Om,Buch,Male,2011-06-16,C10C,21,P0649,om.0784@students.example.org,,"H.No. 508, Banik Street, Pimpri-Chinchwad 411035",2024-04-05,False,active
+S0785,ADM20180785,Xalak,Parikh,Female,2012-08-12,C09C,26,P0650,xalak.0785@students.example.org,7008115139,"H.No. 77, Sane Ganj, Pune 411002",2018-04-10,True,active
+S0786,ADM20230786,Orinder,Parikh,Male,2012-05-28,C08B,17,P0650,orinder.0786@students.example.org,,"H.No. 77, Sane Ganj, Pune 411002",2023-04-04,False,active
+S0787,ADM20250787,Barkha,Sabharwal,Female,2017-12-07,C03B,9,P0651,,,"17/028, Master, Pune 411006",2025-03-28,False,active
+S0788,ADM20190788,Anita,Goel,Female,2012-05-17,C08B,3,P0652,anita.0788@students.example.org,,"249, Johal Road, Pune 411028",2019-04-07,False,active
+S0789,ADM20260789,Rachana,Bera,Female,2019-08-18,C01B,22,P0653,,,"64/211, Misra Circle, Pimpri-Chinchwad 411025",2026-03-29,True,active
+S0790,ADM20260790,Yachana,Savant,Female,2019-01-01,C03C,27,P0654,,,"H.No. 546, Bhakta Path, Pune 411051",2026-04-01,False,active
+S0791,ADM20240791,Manbir,Saha,Male,2014-09-09,C06C,18,P0655,manbir.0791@students.example.org,,"78/158, Nadkarni Road, Pune 411029",2024-04-09,False,active
+S0792,ADM20170792,Oliver,Saha,Male,2010-12-08,C10A,17,P0655,oliver.0792@students.example.org,7451256542,"78/158, Nadkarni Road, Pune 411029",2017-03-26,False,active
+S0793,ADM20250793,Aayush,Panchal,Male,2020-03-12,C02A,1,P0656,,,"477, Golla, Pune 411060",2025-03-30,False,active
+S0794,ADM20260794,Xavier,Ravi,Male,2020-03-04,C01C,26,P0657,,,"80/314, Balay Nagar, Pimpri-Chinchwad 411058",2026-03-29,False,active
+S0795,ADM20250795,Akshay,Cheema,Male,2019-03-26,C02C,2,P0658,,,"414, Vaidya Marg, Pimpri-Chinchwad 411016",2025-04-08,True,active
+S0796,ADM20260796,Yatan,Mohanty,Male,2020-02-15,C01A,27,P0659,,,"156, Bala Street, Pimpri-Chinchwad 411002",2026-04-06,False,active
+S0797,ADM20170797,Lohit,Mohanty,Male,2010-05-14,C10A,16,P0659,lohit.0797@students.example.org,,"156, Bala Street, Pimpri-Chinchwad 411002",2017-04-09,True,active
+S0798,ADM20210798,Ekapad,Munshi,Male,2015-03-30,C06C,9,P0660,ekapad.0798@students.example.org,,"86/26, Palla Path, Pimpri-Chinchwad 411015",2021-04-10,False,active
+S0799,ADM20200799,Falak,Madan,Female,2013-04-08,C07B,12,P0661,falak.0799@students.example.org,,"13/06, Rana Zila, Pune 411057",2020-03-26,True,active
+S0800,ADM20190800,Qadim,Sachar,Male,2013-09-28,C08C,18,P0662,qadim.0800@students.example.org,,"455, Sethi Street, Pimpri-Chinchwad 411005",2019-03-24,False,active
+S0801,ADM20200801,Maanav,Om,Male,2013-11-02,C07A,14,P0663,maanav.0801@students.example.org,,"163, Kurian Path, Pune 411003",2020-03-30,True,active
+S0802,ADM20240802,Ekiya,Kant,Female,2017-03-31,C04A,12,P0664,,,"H.No. 550, Sibal Circle, Pune 411005",2024-03-30,False,active
+S0803,ADM20230803,Charita,Rao,Female,2016-10-29,C04A,7,P0665,,,"318, Dutt Chowk, Pimpri-Chinchwad 411029",2023-04-08,False,active
+S0804,ADM20190804,Siya,Rao,Female,2012-11-14,C08A,23,P0665,siya.0804@students.example.org,,"318, Dutt Chowk, Pimpri-Chinchwad 411029",2019-03-21,False,active
+S0805,ADM20220805,Ekaraj,Dugar,Male,2012-01-01,C10B,7,P0666,ekaraj.0805@students.example.org,6950735132,"25/27, Parekh Ganj, Pimpri-Chinchwad 411044",2022-03-24,False,active
+S0806,ADM20240806,Aarnav,Dugar,Male,2010-01-08,C12A,2,P0666,aarnav.0806@students.example.org,8034303564,"25/27, Parekh Ganj, Pimpri-Chinchwad 411044",2024-04-06,False,active
+S0807,ADM20160807,Ekalinga,Rajan,Male,2009-12-26,C11C,6,P0667,ekalinga.0807@students.example.org,8815323321,"96/97, Wali Chowk, Pune 411001",2016-04-08,False,active
+S0808,ADM20260808,Ayush,Chahal,Male,2019-11-14,C01C,2,P0668,,,"13/59, Patel Chowk, Pune 411018",2026-03-23,True,active
+S0809,ADM20260809,Harish,Borde,Male,2020-12-18,C01A,10,P0669,,,"H.No. 72, Gandhi Nagar, Pimpri-Chinchwad 411028",2026-03-26,True,active
+S0810,ADM20260810,Anirudh,Yohannan,Male,2012-04-04,C08B,2,P0670,anirudh.0810@students.example.org,,"17, Banerjee Road, Pune 411039",2026-03-23,True,active
+S0811,ADM20170811,Faraj,Dhillon,Male,2011-01-18,C10B,8,P0671,faraj.0811@students.example.org,7387417076,"02, Narang Marg, Pune 411001",2017-03-25,False,active
+S0812,ADM20230812,Jeevika,Gade,Female,2015-02-13,C06B,10,P0672,jeevika.0812@students.example.org,,"68, Wali Road, Pimpri-Chinchwad 411049",2023-04-04,False,active
+S0813,ADM20240813,Wakeeta,Chokshi,Female,2017-05-09,C03C,24,P0673,,,"29/468, Arya Path, Pune 411054",2024-03-31,False,active
+S0814,ADM20260814,Darpan,Prabhu,Male,2017-01-04,C04A,9,P0674,,,"256, Ganesan Circle, Pune 411024",2026-03-20,True,active
+S0815,ADM20200815,Panini,Barad,Female,2011-12-11,C09A,18,P0675,panini.0815@students.example.org,,"H.No. 849, Borde Path, Pimpri-Chinchwad 411019",2020-04-07,False,active
+S0816,ADM20220816,Omya,Palan,Female,2015-04-18,C05B,17,P0676,,,"61/488, Bhagat Road, Pune 411058",2022-03-20,False,active
+S0817,ADM20190817,Hema,Palla,Female,2010-08-23,C10A,13,P0677,hema.0817@students.example.org,9583892940,"95/365, Sarma Chowk, Pimpri-Chinchwad 411005",2019-04-06,False,active
+S0818,ADM20260818,Dev,Palla,Male,2019-05-27,C01A,8,P0677,,,"95/365, Sarma Chowk, Pimpri-Chinchwad 411005",2026-03-20,True,active
+S0819,ADM20200819,Zaid,Mammen,Male,2014-07-14,C07A,28,P0678,zaid.0819@students.example.org,,"52/49, Rajagopalan Circle, Pune 411018",2020-03-22,True,active
+S0820,ADM20210820,Tripti,Mammen,Female,2015-11-14,C06B,22,P0678,tripti.0820@students.example.org,,"52/49, Rajagopalan Circle, Pune 411018",2021-04-09,False,active
+S0821,ADM20240821,Yachana,Mukhopadhyay,Female,2017-08-06,C03C,26,P0679,,,"H.No. 97, Sandhu Ganj, Pune 411053",2024-03-31,True,active
+S0822,ADM20200822,Yasti,Deshmukh,Female,2014-02-01,C07A,27,P0680,yasti.0822@students.example.org,,"63/90, Srinivas Path, Pune 411041",2020-03-27,True,active
+S0823,ADM20220823,Madhavi,Zacharia,Female,2016-06-15,C05B,14,P0681,,,"H.No. 879, Gaba Nagar, Pune 411036",2022-04-09,False,active
+S0824,ADM20250824,Lila,Subramanian,Female,2018-11-09,C02A,16,P0682,,,"627, Kumer Circle, Pune 411059",2025-03-29,True,active
+S0825,ADM20240825,Upasna,Sarraf,Female,2017-05-12,C03A,23,P0683,,,"12, Lala Nagar, Pune 411031",2024-03-27,False,active
+S0826,ADM20230826,Hemangini,Khalsa,Female,2017-07-26,C04B,7,P0684,,,"44/50, Zacharia Ganj, Pune 411052",2023-03-21,True,active
+S0827,ADM20240827,Abha,Mukherjee,Female,2018-01-06,C03C,1,P0685,,,"H.No. 57, Gokhale Chowk, Pune 411058",2024-04-10,False,active
+S0828,ADM20230828,Mekhala,Dhillon,Female,2017-11-11,C04A,17,P0686,,,"577, Borra Path, Pune 411018",2023-03-20,False,active
+S0829,ADM20190829,Jalsa,Handa,Female,2011-08-08,C09A,13,P0687,jalsa.0829@students.example.org,8776423339,"490, Choudhry Ganj, Pune 411020",2019-03-23,True,active
+S0830,ADM20210830,Robert,Handa,Male,2014-11-12,C06B,16,P0687,robert.0830@students.example.org,,"490, Choudhry Ganj, Pune 411020",2021-03-27,False,active
+S0831,ADM20150831,Samaksh,Memon,Male,2009-03-23,C12A,18,P0688,samaksh.0831@students.example.org,8545767925,"351, Hegde Street, Pune 411014",2015-04-06,True,active
+S0832,ADM20240832,Vedika,Sane,Female,2016-08-08,C04C,25,P0689,,,"571, Kar, Pune 411052",2024-03-25,False,active
+S0833,ADM20210833,Warinder,Parsa,Male,2014-10-09,C06B,26,P0690,warinder.0833@students.example.org,,"H.No. 349, Edwin Ganj, Pune 411011",2021-03-22,False,active
+S0834,ADM20180834,Michael,Gokhale,Male,2011-04-21,C09C,13,P0691,michael.0834@students.example.org,9455416858,"032, Dar Street, Pimpri-Chinchwad 411055",2018-04-05,False,active
+S0835,ADM20180835,Anvi,Bora,Female,2011-07-24,C09B,2,P0692,anvi.0835@students.example.org,8274212179,"H.No. 154, Nagar Marg, Pimpri-Chinchwad 411046",2018-03-26,False,active
+S0836,ADM20150836,Yoshita,Narayan,Female,2009-09-28,C12C,28,P0693,yoshita.0836@students.example.org,6812342944,"H.No. 024, Som, Pimpri-Chinchwad 411053",2015-03-25,False,active
+S0837,ADM20180837,Faras,Narayan,Male,2011-12-04,C09B,10,P0693,faras.0837@students.example.org,8859523318,"H.No. 024, Som, Pimpri-Chinchwad 411053",2018-03-21,True,active
+S0838,ADM20210838,Varenya,Sandhu,Female,2014-12-22,C06A,23,P0694,varenya.0838@students.example.org,,"H.No. 69, Dora Path, Pune 411049",2021-04-10,False,active
+S0839,ADM20240839,Chatura,Anand,Male,2014-03-04,C07A,7,P0695,chatura.0839@students.example.org,,"00/14, Oommen Nagar, Pune 411002",2024-03-28,False,active
+S0840,ADM20170840,Amaira,Mishra,Female,2011-11-18,C10C,1,P0696,amaira.0840@students.example.org,9778164678,"99/116, Halder, Pune 411025",2017-04-02,False,active
+S0841,ADM20260841,Luke,Mishra,Male,2019-08-10,C01B,18,P0696,,,"99/116, Halder, Pune 411025",2026-04-01,False,active
+S0842,ADM20170842,Lajita,Walla,Female,2010-06-28,C10B,14,P0697,lajita.0842@students.example.org,,"H.No. 09, Roy Ganj, Pimpri-Chinchwad 411038",2017-04-04,False,active
+S0843,ADM20150843,Timothy,Brar,Male,2008-05-17,C12C,24,P0698,timothy.0843@students.example.org,7536071561,"94, Shan Road, Pune 411055",2015-04-05,False,active
+S0844,ADM20230844,Hredhaan,Nagi,Male,2014-05-16,C06B,8,P0699,hredhaan.0844@students.example.org,,"54/831, Desai Nagar, Pune 411041",2023-04-08,True,active
+S0845,ADM20180845,Hema,Dash,Female,2012-03-15,C09B,12,P0700,hema.0845@students.example.org,,"245, Sehgal Path, Pune 411026",2018-04-09,False,active
+S0846,ADM20160846,Aradhana,Bath,Female,2010-01-31,C11A,2,P0701,aradhana.0846@students.example.org,9177298981,"H.No. 64, Reddy Chowk, Pune 411006",2016-04-06,False,active
+S0847,ADM20260847,Bimala,Bhatt,Female,2019-07-16,C01A,6,P0702,,,"H.No. 333, Goel Path, Pimpri-Chinchwad 411060",2026-04-07,False,active
+S0848,ADM20150848,Advay,Lad,Male,2008-04-26,C12B,3,P0703,advay.0848@students.example.org,,"H.No. 217, Dhaliwal Chowk, Pune 411007",2015-04-04,False,active
+S0849,ADM20160849,Tanay,Lad,Male,2010-02-25,C11C,25,P0703,tanay.0849@students.example.org,8197046509,"H.No. 217, Dhaliwal Chowk, Pune 411007",2016-03-25,False,active
+S0850,ADM20230850,Meghana,Khatri,Female,2016-10-04,C04C,17,P0704,,,"H.No. 264, Khosla Path, Pune 411010",2023-04-09,False,active
+S0851,ADM20210851,Chandresh,Bahl,Male,2015-08-30,C06A,3,P0705,chandresh.0851@students.example.org,,"H.No. 768, Issac Ganj, Pimpri-Chinchwad 411012",2021-04-08,False,active
+S0852,ADM20240852,Reyansh,Dixit,Male,2018-08-05,C03C,18,P0706,,,"H.No. 643, Varty Circle, Pimpri-Chinchwad 411009",2024-03-22,False,active
+S0853,ADM20260853,Sathvik,Dixit,Male,2017-02-18,C04A,22,P0706,,,"H.No. 643, Varty Circle, Pimpri-Chinchwad 411009",2026-03-23,True,active
+S0854,ADM20230854,Harshil,Raj,Male,2015-09-03,C05A,13,P0707,,,"22, Bhattacharyya Nagar, Pimpri-Chinchwad 411048",2023-04-07,False,active
+S0855,ADM20250855,Chakradhar,Saran,Male,2013-05-17,C07B,5,P0708,chakradhar.0855@students.example.org,,"254, Balakrishnan Chowk, Pune 411031",2025-04-10,False,active
+S0856,ADM20180856,Geetika,Saran,Female,2011-04-03,C09B,11,P0708,geetika.0856@students.example.org,9204920997,"254, Balakrishnan Chowk, Pune 411031",2018-03-22,False,active
+S0857,ADM20230857,Mugdha,Magar,Female,2016-06-01,C04B,10,P0709,,,"80/655, Toor Chowk, Pune 411014",2023-03-26,False,active
+S0858,ADM20200858,Xalak,Magar,Female,2010-11-15,C11A,27,P0709,xalak.0858@students.example.org,,"80/655, Toor Chowk, Pune 411014",2020-03-23,False,active
+S0859,ADM20200859,Bhavya,Mani,Female,2011-05-19,C10A,2,P0710,bhavya.0859@students.example.org,7005694089,"29/45, Seth Marg, Pimpri-Chinchwad 411014",2020-03-24,False,active
+S0860,ADM20210860,Yasti,Mani,Female,2015-03-29,C06C,28,P0710,yasti.0860@students.example.org,,"29/45, Seth Marg, Pimpri-Chinchwad 411014",2021-04-01,True,active
+S0861,ADM20160861,Manya,Barman,Female,2010-09-29,C11A,14,P0711,manya.0861@students.example.org,8677101264,"46/92, Ratta Nagar, Pune 411055",2016-03-24,False,active
+S0862,ADM20250862,Azad,Subramanian,Male,2020-02-13,C02A,3,P0712,,,"H.No. 81, Raj Zila, Pimpri-Chinchwad 411055",2025-03-30,True,active
+S0863,ADM20240863,Gabriel,Iyengar,Male,2018-06-27,C03A,10,P0713,,,"11, Viswanathan, Pune 411055",2024-04-10,False,active
+S0864,ADM20200864,Nilima,Edwin,Female,2014-03-30,C07B,21,P0714,nilima.0864@students.example.org,,"66/281, Parsa Circle, Pune 411041",2020-03-20,False,active
+S0865,ADM20180865,Nathan,Edwin,Male,2011-02-10,C10B,19,P0714,nathan.0865@students.example.org,,"66/281, Parsa Circle, Pune 411041",2018-03-30,False,active
+S0866,ADM20260866,Kashvi,Walia,Female,2021-03-29,C01C,12,P0715,,,"H.No. 699, Pant Street, Pune 411011",2026-03-20,False,active
+S0867,ADM20220867,Chandani,Saha,Female,2015-04-28,C05C,6,P0716,,,"68, Wagle Circle, Pune 411031",2022-03-27,False,active
+S0868,ADM20180868,Jatin,Bal,Male,2012-03-16,C09C,9,P0717,jatin.0868@students.example.org,,"869, Mangal Chowk, Pune 411050",2018-04-04,False,active
+S0869,ADM20180869,Umang,Vora,Male,2008-05-03,C12C,25,P0718,umang.0869@students.example.org,8631579428,"75, Sane Ganj, Pimpri-Chinchwad 411059",2018-04-04,True,active
+S0870,ADM20240870,Pooja,Chana,Female,2017-04-09,C03C,16,P0719,,,"H.No. 09, Gaba Zila, Pune 411002",2024-04-03,False,active
+S0871,ADM20250871,Hardik,Som,Male,2009-10-26,C11C,10,P0720,hardik.0871@students.example.org,7873251313,"80/18, Aurora Chowk, Pimpri-Chinchwad 411002",2025-03-30,True,active
+S0872,ADM20200872,Chandresh,Uppal,Male,2014-02-08,C07A,6,P0721,chandresh.0872@students.example.org,,"H.No. 498, Mander Nagar, Pune 411050",2020-03-30,False,active
+S0873,ADM20240873,Amara,Bal,Female,2019-02-17,C03B,3,P0722,,,"09/670, Ranganathan, Pune 411027",2024-04-02,False,active
+S0874,ADM20180874,Fiyaz,Peri,Male,2013-03-06,C09A,8,P0723,fiyaz.0874@students.example.org,,"01/820, Bandi Street, Pimpri-Chinchwad 411060",2018-04-02,True,active
+S0875,ADM20250875,Janya,Ahuja,Female,2014-08-11,C06C,13,P0724,janya.0875@students.example.org,,"056, Thakkar Chowk, Pune 411061",2025-04-04,False,active
+S0876,ADM20240876,Yug,Garg,Male,2017-03-27,C04B,28,P0725,,,"H.No. 75, Sarraf Street, Pimpri-Chinchwad 411008",2024-03-25,True,active
+S0877,ADM20250877,Rudra,Sankaran,Male,2014-07-13,C06B,17,P0726,rudra.0877@students.example.org,,"66, Krishna, Pune 411052",2025-04-03,False,active
+S0878,ADM20150878,Hardik,Setty,Male,2008-06-10,C12B,12,P0727,hardik.0878@students.example.org,,"157, Kakar Nagar, Pimpri-Chinchwad 411035",2015-04-04,False,active
+S0879,ADM20220879,Lakshit,Nadig,Male,2017-02-27,C05C,12,P0728,,,"02, Contractor Circle, Pune 411023",2022-04-08,False,active
+S0880,ADM20260880,Balhaar,Bala,Male,2020-12-10,C01A,3,P0729,,,"39/872, Kumar Nagar, Pimpri-Chinchwad 411035",2026-03-20,True,active
+S0881,ADM20260881,Rachana,Batra,Female,2017-01-23,C04A,20,P0730,,,"655, Das Ganj, Pune 411022",2026-04-09,False,active
+S0882,ADM20250882,Bakhshi,Buch,Male,2018-12-26,C02C,5,P0731,,,"86/118, Pathak Zila, Pune 411062",2025-04-09,True,active
+S0883,ADM20200883,Rachita,Raju,Female,2011-10-22,C09A,20,P0732,rachita.0883@students.example.org,,"06, Arora Street, Pimpri-Chinchwad 411006",2020-04-05,False,active
+S0884,ADM20260884,Suhani,Tata,Female,2021-01-21,C01C,19,P0733,,,"591, Dhar Path, Pune 411035",2026-03-29,False,active
+S0885,ADM20190885,Lipika,Badami,Female,2013-10-26,C08C,13,P0734,lipika.0885@students.example.org,,"43, Biswas Chowk, Pune 411057",2019-04-06,True,active
+S0886,ADM20260886,Warinder,Kaul,Male,2015-12-17,C05A,23,P0735,,,"H.No. 095, Chandran Road, Pimpri-Chinchwad 411047",2026-03-28,True,active
+S0887,ADM20210887,Chandran,Gera,Male,2013-11-29,C07B,6,P0736,chandran.0887@students.example.org,,"776, Kadakia Marg, Pune 411060",2021-04-04,False,active
+S0888,ADM20170888,Rayaan,Gera,Male,2011-01-15,C10A,19,P0736,rayaan.0888@students.example.org,7536343243,"776, Kadakia Marg, Pune 411060",2017-04-10,False,active
+S0889,ADM20260889,Bishakha,Arora,Female,2020-06-28,C01B,4,P0737,,,"H.No. 357, Vig Nagar, Pune 411005",2026-03-31,False,active
+S0890,ADM20150890,Chameli,Arora,Female,2008-07-23,C12B,7,P0737,chameli.0890@students.example.org,,"H.No. 357, Vig Nagar, Pune 411005",2015-03-30,False,active
+S0891,ADM20260891,Omkaar,Pal,Male,2019-07-23,C01A,16,P0738,,,"63, Narasimhan Path, Pune 411043",2026-03-30,False,active
+S0892,ADM20160892,Rishi,Borde,Male,2009-01-31,C12A,16,P0739,rishi.0892@students.example.org,8546122103,"24/46, Ganesan Road, Pimpri-Chinchwad 411010",2016-03-23,False,active
+S0893,ADM20210893,Isaac,Apte,Male,2015-04-03,C06B,9,P0740,isaac.0893@students.example.org,,"H.No. 83, Prabhu Chowk, Pimpri-Chinchwad 411013",2021-04-04,False,active
+S0894,ADM20190894,Jonathan,Dash,Male,2014-03-28,C08B,12,P0741,jonathan.0894@students.example.org,,"38/441, Menon, Pimpri-Chinchwad 411059",2019-04-09,False,active
+S0895,ADM20260895,Bhavini,Chakraborty,Female,2019-11-27,C02A,7,P0742,,,"76, Bajaj Circle, Pune 411048",2026-04-05,False,active
+S0896,ADM20230896,Zilmil,Dani,Female,2014-11-12,C06A,28,P0743,zilmil.0896@students.example.org,,"794, Rout Path, Pune 411025",2023-03-29,True,active
+S0897,ADM20150897,Samuel,Dani,Male,2009-12-16,C12B,23,P0743,samuel.0897@students.example.org,7201283383,"794, Rout Path, Pune 411025",2015-03-20,False,active
+S0898,ADM20180898,Rachana,Narayan,Female,2012-03-28,C09C,18,P0744,rachana.0898@students.example.org,9175342844,"61/257, Vyas Ganj, Pimpri-Chinchwad 411050",2018-04-09,False,active
+S0899,ADM20200899,Nirja,Kade,Female,2008-12-30,C12C,17,P0745,nirja.0899@students.example.org,,"98, Sunder Road, Pimpri-Chinchwad 411026",2020-03-23,False,active
+S0900,ADM20180900,Chaman,Swamy,Female,2011-08-26,C09A,3,P0746,chaman.0900@students.example.org,6947792025,"44, Swamy Zila, Pune 411027",2018-04-03,True,active
+S0901,ADM20260901,Vidhi,Dave,Female,2019-08-28,C01C,25,P0747,,,"57/905, Bose, Pune 411053",2026-03-28,True,active
+S0902,ADM20180902,Kashvi,Dave,Female,2011-11-08,C09C,12,P0747,kashvi.0902@students.example.org,9724996029,"57/905, Bose, Pune 411053",2018-04-05,False,active
+S0903,ADM20160903,Guneet,Gandhi,Male,2009-12-25,C11B,12,P0748,guneet.0903@students.example.org,,"H.No. 115, Chada Street, Pune 411049",2016-03-27,False,active
+S0904,ADM20260904,Harshil,Gandhi,Male,2020-08-05,C01B,11,P0748,,,"H.No. 115, Chada Street, Pune 411049",2026-04-03,True,active
+S0905,ADM20260905,Reyansh,Wali,Male,2009-06-04,C11B,24,P0749,reyansh.0905@students.example.org,6164502428,"40/06, Mishra, Pune 411056",2026-04-08,False,active
+S0906,ADM20210906,Urvi,Sha,Female,2014-09-05,C06B,24,P0750,urvi.0906@students.example.org,,"H.No. 94, Deep Marg, Pimpri-Chinchwad 411021",2021-03-21,True,active
+S0907,ADM20260907,Theodore,Jayaraman,Male,2016-05-26,C04C,22,P0751,,,"51, Kashyap Marg, Pune 411047",2026-04-10,False,active
+S0908,ADM20210908,Mitesh,Madan,Male,2014-06-19,C06A,13,P0752,mitesh.0908@students.example.org,,"H.No. 110, Dave, Pune 411027",2021-03-30,True,active
+S0909,ADM20260909,Eshana,Gupta,Female,2020-01-17,C01C,5,P0753,,,"62/466, Jha Ganj, Pimpri-Chinchwad 411005",2026-03-24,True,active
+S0910,ADM20240910,Shivansh,Anand,Male,2018-02-23,C03B,22,P0754,,,"540, Chawla Path, Pune 411040",2024-03-31,False,active
+S0911,ADM20260911,Bhanumati,Anand,Female,2019-06-27,C01A,4,P0754,,,"540, Chawla Path, Pune 411040",2026-03-22,True,active
+S0912,ADM20220912,Aachal,Dey,Female,2015-09-02,C05A,1,P0755,,,"H.No. 16, Natt Nagar, Pune 411027",2022-04-04,False,active
+S0913,ADM20250913,Madhav,Nagi,Male,2019-09-27,C02B,11,P0756,,,"430, Puri Street, Pune 411055",2025-03-24,False,active
+S0914,ADM20170914,Charan,Wagle,Male,2010-10-23,C10C,8,P0757,charan.0914@students.example.org,7171440177,"61/932, Chander Path, Pune 411017",2017-03-22,True,active
+S0915,ADM20260915,Jai,Kumar,Male,2019-12-25,C01B,13,P0758,,,"096, Zacharia Zila, Pune 411037",2026-03-28,False,active
+S0916,ADM20150916,Ekiya,Suresh,Female,2009-07-19,C12A,10,P0759,ekiya.0916@students.example.org,8225904525,"66/02, Sabharwal Marg, Pune 411026",2015-03-29,False,active
+S0917,ADM20190917,Madhavi,Kade,Female,2013-06-22,C08C,14,P0760,madhavi.0917@students.example.org,,"H.No. 231, Suresh Zila, Pune 411016",2019-04-08,False,active
+S0918,ADM20240918,Inaya,Gill,Female,2017-10-02,C03B,17,P0761,,,"H.No. 07, Pal Chowk, Pune 411019",2024-04-10,False,active
+S0919,ADM20200919,Peter,Jani,Male,2014-10-17,C07B,22,P0762,peter.0919@students.example.org,,"H.No. 764, Dhawan Nagar, Pune 411042",2020-03-31,False,active
+S0920,ADM20210920,Manan,Rai,Male,2014-04-21,C06C,16,P0763,manan.0920@students.example.org,,"43/492, Sastry Marg, Pune 411061",2021-03-22,False,active
+S0921,ADM20220921,Barkha,Saxena,Female,2016-07-23,C05C,5,P0764,,,"91/659, Golla Circle, Pune 411052",2022-04-07,False,active
+S0922,ADM20220922,Reyansh,Chatterjee,Male,2014-08-10,C06B,15,P0765,reyansh.0922@students.example.org,,"778, Ramakrishnan Marg, Pune 411034",2022-03-29,True,active
+S0923,ADM20240923,Finn,Dara,Male,2018-11-06,C03A,9,P0766,,,"64/45, Bhatt Marg, Pimpri-Chinchwad 411011",2024-04-02,False,active
+S0924,ADM20220924,Wyatt,Som,Male,2016-10-29,C05A,26,P0767,,,"H.No. 838, Sidhu Street, Pune 411004",2022-04-01,False,active
+S0925,ADM20220925,Abhimanyu,Goda,Male,2016-10-30,C05C,2,P0768,,,"90/571, Raghavan Ganj, Pimpri-Chinchwad 411011",2022-03-29,True,active
+S0926,ADM20200926,Robert,Prabhakar,Male,2013-04-04,C07C,25,P0769,robert.0926@students.example.org,,"31, Hari Circle, Pune 411033",2020-04-09,True,active
+S0927,ADM20250927,Aradhana,Rana,Female,2018-03-21,C03A,2,P0770,,,"20/50, Sagar Chowk, Pimpri-Chinchwad 411046",2025-03-23,True,active
+S0928,ADM20260928,Sachi,Oza,Female,2014-05-17,C06C,26,P0771,sachi.0928@students.example.org,,"772, Sura Chowk, Pune 411022",2026-04-01,False,active
+S0929,ADM20260929,Vasatika,Patil,Female,2011-02-28,C11B,25,P0772,vasatika.0929@students.example.org,7189425243,"H.No. 647, Suri Chowk, Pune 411038",2026-04-08,False,active
+S0930,ADM20220930,Aashi,Misra,Female,2009-04-14,C11B,1,P0773,aashi.0930@students.example.org,,"876, Golla Chowk, Pune 411044",2022-04-04,False,active
+S0931,ADM20250931,Ekaraj,Golla,Male,2011-10-23,C10A,10,P0774,ekaraj.0931@students.example.org,8936227595,"95/65, Dhar, Pimpri-Chinchwad 411020",2025-03-22,True,active
+S0932,ADM20170932,Imaran,Kumer,Male,2011-07-05,C10C,15,P0775,imaran.0932@students.example.org,9610629985,"79, Kaur Road, Pune 411051",2017-03-23,False,active
+S0933,ADM20260933,Gayathri,Jayaraman,Female,2019-06-01,C01B,8,P0776,,,"H.No. 445, Warrior Nagar, Pune 411003",2026-04-03,True,active
+S0934,ADM20260934,Jacob,Samra,Male,2020-05-30,C01B,12,P0777,,,"H.No. 982, Chandran Zila, Pimpri-Chinchwad 411013",2026-04-01,True,active
+S0935,ADM20200935,Raghav,Chander,Male,2014-04-29,C07B,23,P0778,raghav.0935@students.example.org,,"76/73, Hora Path, Pune 411052",2020-03-20,False,active
+S0936,ADM20170936,Vritti,Ramanathan,Female,2010-10-02,C10B,27,P0779,vritti.0936@students.example.org,,"22/740, Behl Street, Pimpri-Chinchwad 411029",2017-03-27,False,active
+S0937,ADM20230937,Anthony,Khosla,Male,2014-01-13,C07A,3,P0780,anthony.0937@students.example.org,,"95/64, Borde Path, Pimpri-Chinchwad 411047",2023-04-09,False,active
+S0938,ADM20190938,Tanay,Khosla,Male,2013-04-23,C08C,23,P0780,tanay.0938@students.example.org,,"95/64, Borde Path, Pimpri-Chinchwad 411047",2019-04-04,False,active
+S0939,ADM20230939,Isaac,Mittal,Male,2017-02-27,C04A,14,P0781,,,"H.No. 123, Garg Ganj, Pune 411043",2023-03-26,False,active
+S0940,ADM20200940,Dakshesh,Mittal,Male,2014-05-20,C07A,8,P0781,dakshesh.0940@students.example.org,,"H.No. 123, Garg Ganj, Pune 411043",2020-03-25,True,active
+S0941,ADM20210941,Urmi,Bhatti,Female,2014-08-27,C06B,23,P0782,urmi.0941@students.example.org,,"96/713, Pathak, Pune 411055",2021-03-27,False,active
+S0942,ADM20160942,Mekhala,Vyas,Female,2010-02-22,C11B,16,P0783,mekhala.0942@students.example.org,6583997830,"334, Bhardwaj Street, Pune 411020",2016-03-29,True,active
+S0943,ADM20170943,Zashil,Gokhale,Male,2010-09-07,C10A,28,P0784,zashil.0943@students.example.org,,"H.No. 264, Gour Path, Pune 411007",2017-04-01,False,active
+S0944,ADM20210944,Raghav,Issac,Male,2014-12-18,C06C,22,P0785,raghav.0944@students.example.org,,"370, Nadig Marg, Pimpri-Chinchwad 411062",2021-03-22,False,active
+S0945,ADM20170945,Samuel,Chahal,Male,2010-10-11,C10B,23,P0786,samuel.0945@students.example.org,6821064521,"980, Saraf Street, Pimpri-Chinchwad 411053",2017-03-30,False,active
+S0946,ADM20150946,Garima,Ratti,Female,2009-04-22,C12C,9,P0787,garima.0946@students.example.org,8893272668,"35, Kala Road, Pune 411002",2015-03-25,False,active
+S0947,ADM20220947,Ethan,Keer,Male,2013-09-10,C07C,8,P0788,ethan.0947@students.example.org,,"H.No. 49, Dani, Pimpri-Chinchwad 411028",2022-03-27,False,active
+S0948,ADM20220948,Madhav,Parekh,Male,2016-02-29,C05A,15,P0789,,,"H.No. 680, Subramaniam Ganj, Pune 411041",2022-04-02,False,active
+S0949,ADM20260949,Mason,Kapoor,Male,2014-11-08,C07C,18,P0790,mason.0949@students.example.org,,"H.No. 919, Ram Chowk, Pune 411011",2026-04-05,False,active
+S0950,ADM20240950,Anusha,Raval,Female,2017-08-02,C03C,2,P0791,,,"H.No. 38, Handa Nagar, Pimpri-Chinchwad 411023",2024-04-01,True,active
+S0951,ADM20150951,Indira,Shetty,Female,2009-10-04,C12C,15,P0792,indira.0951@students.example.org,,"68/045, Patil Ganj, Pimpri-Chinchwad 411024",2015-03-20,False,active
+S0952,ADM20260952,Yamini,Shetty,Female,2020-08-11,C01A,24,P0792,,,"68/045, Patil Ganj, Pimpri-Chinchwad 411024",2026-03-28,False,active
+S0953,ADM20250953,Manbir,Swamy,Male,2019-01-31,C02A,17,P0793,,,"45/73, Bava Marg, Pimpri-Chinchwad 411022",2025-04-08,True,active
+S0954,ADM20200954,Darsh,Mahajan,Male,2013-08-27,C07C,5,P0794,darsh.0954@students.example.org,,"24/75, Kota Chowk, Pune 411012",2020-04-02,False,active
+S0955,ADM20190955,Vansha,Mahajan,Female,2013-01-07,C08C,28,P0794,vansha.0955@students.example.org,,"24/75, Kota Chowk, Pune 411012",2019-03-23,True,active
+S0956,ADM20150956,Oeshi,Cherian,Female,2008-08-24,C12B,19,P0795,oeshi.0956@students.example.org,9361209917,"H.No. 887, Butala Ganj, Pune 411026",2015-03-24,False,active
+S0957,ADM20180957,Pratyush,Vohra,Male,2012-03-28,C09B,21,P0796,pratyush.0957@students.example.org,8975536819,"82/17, Keer Road, Pune 411026",2018-03-27,False,active
+S0958,ADM20210958,Hritik,Vohra,Male,2013-03-05,C08A,10,P0796,hritik.0958@students.example.org,,"82/17, Keer Road, Pune 411026",2021-04-03,True,active
+S0959,ADM20210959,Sneha,Savant,Female,2015-01-29,C06A,18,P0797,sneha.0959@students.example.org,,"15/510, Dayal Street, Pimpri-Chinchwad 411021",2021-03-28,False,active
+S0960,ADM20160960,Daniel,Borah,Male,2009-05-04,C11C,5,P0798,daniel.0960@students.example.org,,"96/55, Ganesan Nagar, Pimpri-Chinchwad 411037",2016-03-25,False,active
+S0961,ADM20190961,Kala,Shetty,Female,2013-12-12,C08C,9,P0799,kala.0961@students.example.org,,"14/423, Sandal Path, Pune 411024",2019-04-04,False,active
+S0962,ADM20260962,Urmi,Keer,Female,2010-06-19,C10A,27,P0800,urmi.0962@students.example.org,7277366567,"88, Saraf Road, Pune 411055",2026-04-08,False,active
+S0963,ADM20230963,Qasim,Nadig,Male,2016-08-13,C04C,19,P0801,,,"49, Lad Street, Pune 411029",2023-03-20,False,active
+S0964,ADM20240964,Madhavi,Sharma,Female,2017-05-05,C03C,12,P0802,,,"16, Basak Road, Pune 411034",2024-04-02,False,active
+S0965,ADM20200965,Yashvi,Wason,Female,2012-04-30,C08B,27,P0803,yashvi.0965@students.example.org,,"06/190, Sekhon Marg, Pune 411033",2020-04-01,True,active
+S0966,ADM20260966,Aashi,Wason,Female,2020-02-17,C01A,1,P0803,,,"06/190, Sekhon Marg, Pune 411033",2026-03-28,True,active
+S0967,ADM20180967,Harsh,Wason,Male,2011-11-08,C09C,5,P0803,harsh.0967@students.example.org,,"06/190, Sekhon Marg, Pune 411033",2018-03-20,False,active
+S0968,ADM20170968,Tejas,Kapadia,Male,2008-05-31,C12C,23,P0804,tejas.0968@students.example.org,7870659294,"70, Rai Circle, Pune 411028",2017-03-21,False,active
+S0969,ADM20190969,Ishaan,Nagar,Male,2014-03-19,C08B,11,P0805,ishaan.0969@students.example.org,,"01/119, Contractor Road, Pune 411018",2019-04-03,True,active
+S0970,ADM20160970,Neel,Bawa,Male,2009-07-26,C11B,17,P0806,neel.0970@students.example.org,,"70/05, Sheth Ganj, Pune 411017",2016-04-07,False,active
+S0971,ADM20160971,Girik,Chaudhry,Male,2010-06-19,C11C,9,P0807,girik.0971@students.example.org,9053864070,"00, Parsa Zila, Pimpri-Chinchwad 411007",2016-03-29,False,active
+S0972,ADM20220972,Ekani,Chaudhry,Female,2016-11-04,C05A,8,P0807,,,"00, Parsa Zila, Pimpri-Chinchwad 411007",2022-03-21,False,active
+S0973,ADM20260973,Charita,Kapoor,Female,2014-06-03,C06B,4,P0808,charita.0973@students.example.org,,"31, Prashad Marg, Pune 411035",2026-03-27,False,active
+S0974,ADM20240974,Rohan,Kapoor,Male,2018-06-05,C03C,19,P0808,,,"31, Prashad Marg, Pune 411035",2024-03-24,False,active
+S0975,ADM20210975,Rajeshri,Nadkarni,Female,2012-04-05,C08C,20,P0809,rajeshri.0975@students.example.org,,"H.No. 37, Pai Zila, Pimpri-Chinchwad 411002",2021-04-07,False,active
+S0976,ADM20240976,Azad,Mohanty,Male,2017-04-03,C03B,7,P0810,,,"H.No. 227, Sachar Nagar, Pimpri-Chinchwad 411007",2024-04-02,True,active
+S0977,ADM20230977,Veda,Dugar,Female,2017-07-25,C04C,24,P0811,,,"53/185, Parmer Street, Pune 411016",2023-04-04,False,active
+S0978,ADM20160978,Jai,Dugar,Male,2009-12-06,C11A,10,P0811,jai.0978@students.example.org,7837391121,"53/185, Parmer Street, Pune 411016",2016-03-26,False,active
+S0979,ADM20220979,Ubika,Dugar,Female,2015-10-08,C05A,20,P0811,,,"53/185, Parmer Street, Pune 411016",2022-03-22,True,active
+S0980,ADM20240980,Vedhika,Suresh,Female,2017-04-17,C03A,26,P0812,,,"H.No. 409, Deo Circle, Pune 411037",2024-03-24,True,active
+S0981,ADM20150981,Amruta,Bhattacharyya,Female,2009-06-13,C12B,4,P0813,amruta.0981@students.example.org,7465503917,"481, Varughese Circle, Pimpri-Chinchwad 411006",2015-03-23,False,active
+S0982,ADM20180982,Pratyush,Bhattacharyya,Male,2011-12-18,C09B,20,P0813,pratyush.0982@students.example.org,6535270895,"481, Varughese Circle, Pimpri-Chinchwad 411006",2018-04-01,True,active
+S0983,ADM20250983,Girik,Sharaf,Male,2020-03-05,C02C,13,P0814,,,"567, Krishnamurthy Chowk, Pune 411041",2025-04-06,False,active
+S0984,ADM20250984,Rudra,Tank,Male,2017-08-18,C03C,20,P0815,,,"344, Shan Nagar, Pune 411003",2025-04-04,True,active
+S0985,ADM20230985,Bhavika,Hayer,Female,2017-03-18,C04A,4,P0816,,,"34/297, Kadakia Chowk, Pune 411018",2023-03-27,False,active
+S0986,ADM20250986,Wishi,Badal,Female,2013-04-29,C07C,27,P0817,wishi.0986@students.example.org,,"841, Shukla Nagar, Pune 411060",2025-04-03,False,active
+S0987,ADM20260987,Bhavini,Mammen,Female,2020-01-28,C01A,5,P0818,,,"62/266, Gara Road, Pune 411061",2026-04-09,True,active
+S0988,ADM20240988,Dalaja,Subramanian,Female,2019-03-08,C03C,6,P0819,,,"58/54, Manda, Pimpri-Chinchwad 411062",2024-03-30,True,active
+S0989,ADM20250989,Sai,Sane,Male,2018-06-06,C02B,17,P0820,,,"37/29, Minhas Nagar, Pimpri-Chinchwad 411057",2025-03-22,False,active
+S0990,ADM20170990,Hema,Virk,Female,2010-05-16,C10B,10,P0821,hema.0990@students.example.org,,"69, Bhalla, Pune 411017",2017-04-04,False,active
+S0991,ADM20250991,Omya,Merchant,Female,2018-10-07,C02B,15,P0822,,,"40/493, Kohli Zila, Pune 411052",2025-03-27,True,active
+S0992,ADM20180992,Geetika,Datta,Female,2012-01-07,C09C,3,P0823,geetika.0992@students.example.org,,"H.No. 50, Jani Road, Pune 411032",2018-04-04,False,active
+S0993,ADM20260993,Rehaan,Datta,Male,2021-03-18,C01A,19,P0823,,,"H.No. 50, Jani Road, Pune 411032",2026-03-23,True,active
+S0994,ADM20230994,Champak,Rattan,Male,2013-08-13,C08A,5,P0824,champak.0994@students.example.org,,"88/85, Khatri Zila, Pimpri-Chinchwad 411058",2023-03-31,False,active
+S0995,ADM20260995,Geetika,Borra,Female,2020-06-29,C01C,6,P0825,,,"23/59, Dhaliwal, Pune 411041",2026-03-21,True,active
+S0996,ADM20240996,Yashoda,Dash,Female,2017-06-29,C04C,28,P0826,,,"75, Dora Path, Pune 411060",2024-04-10,True,active
+S0997,ADM20160997,Faraj,Dash,Male,2010-06-21,C11C,7,P0826,faraj.0997@students.example.org,,"75, Dora Path, Pune 411060",2016-04-06,False,active
+S0998,ADM20200998,Faras,Patla,Male,2015-03-25,C07C,9,P0827,faras.0998@students.example.org,,"32, Kanda Chowk, Pune 411061",2020-04-01,False,active
+S0999,ADM20260999,Deepa,Agarwal,Female,2019-11-11,C02A,9,P0828,,,"H.No. 03, Wagle Chowk, Pune 411047",2026-03-30,False,active
+S1000,ADM20151000,Rachit,Agarwal,Male,2009-07-25,C12B,20,P0828,rachit.1000@students.example.org,7982381136,"H.No. 03, Wagle Chowk, Pune 411047",2015-03-29,True,active

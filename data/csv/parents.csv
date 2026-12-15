@@ -1,0 +1,829 @@
+parent_id,first_name,last_name,gender,relation,email,phone,alternate_phone,occupation,address,city,preferred_language
+P0001,Ekanta,Swamy,Female,Mother,ekanta.swamy@example.com,8907948490,8393906442,Driver,"92, Thaman, Pimpri-Chinchwad 411005",Pimpri-Chinchwad,English
+P0002,Sathvik,Chad,Male,Father,sathvik.chad@example.com,9818498139,6224573565,Lawyer,"948, Ramakrishnan Marg, Pune 411047",Pune,English
+P0003,Indira,Venkatesh,Female,Mother,indira.venkatesh@example.com,8929770475,,Pharmacist,"H.No. 161, Palan Nagar, Pune 411027",Pune,Marathi
+P0004,Agastya,Bal,Male,Father,agastya.bal@example.com,7482952219,6195251206,Engineer,"H.No. 47, Dara Path, Pune 411061",Pune,English
+P0005,Frederick,Shukla,Male,Father,frederick.shukla@example.com,8715372497,7027983531,Pharmacist,"83/69, Shanker Path, Pune 411040",Pune,Hindi
+P0006,Anika,Rastogi,Female,Mother,anika.rastogi@example.com,6357716827,,Homemaker,"20/807, Sule Ganj, Pune 411027",Pune,English
+P0007,Ikbal,Dayal,Male,Father,ikbal.dayal@example.com,7715275413,9682706538,Accountant,"264, Walia Marg, Pimpri-Chinchwad 411035",Pimpri-Chinchwad,English
+P0008,Sanaya,Brar,Female,Mother,sanaya.brar@example.com,7862961520,,Government Employee,"524, Tank Chowk, Pune 411054",Pune,English
+P0009,Vivaan,Mani,Male,Father,vivaan.mani@example.com,9465508270,8212878118,Business Owner,"H.No. 87, Dar Chowk, Pune 411011",Pune,Hindi
+P0010,Laksh,Vohra,Male,Guardian,laksh.vohra@example.com,8605546866,,Pharmacist,"301, Narayanan Chowk, Pune 411046",Pune,Hindi
+P0011,Amara,Gopal,Female,Mother,amara.gopal@example.com,9357143791,7419862317,Architect,"589, Kalita Circle, Pune 411044",Pune,English
+P0012,Jalsa,Mand,Female,Guardian,jalsa.mand@example.com,9455377227,7834938972,Homemaker,"48/21, Char Road, Pune 411030",Pune,English
+P0013,Damyanti,Garg,Female,Mother,damyanti.garg@example.com,9316856312,9395477267,Shopkeeper,"H.No. 21, Murthy Circle, Pune 411010",Pune,English
+P0014,Madhav,Bhatt,Male,Father,madhav.bhatt@example.com,7199586232,7599663830,Business Owner,"441, Sabharwal Nagar, Pune 411040",Pune,English
+P0015,Chanakya,Bhandari,Male,Father,chanakya.bhandari@example.com,6442557014,7374308627,Software Engineer,"H.No. 411, Palla Circle, Pune 411044",Pune,English
+P0016,Saksham,Barad,Male,Father,saksham.barad@example.com,8410505896,,Contractor,"39/76, Prasad Zila, Pune 411016",Pune,English
+P0017,Saumya,Krishnamurthy,Female,Mother,saumya.krishnamurthy@example.com,8644858749,9946474065,Business Owner,"H.No. 06, Manda Nagar, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,Marathi
+P0018,Neha,Das,Female,Mother,neha.das@example.com,8317280957,9437550261,Sales Manager,"H.No. 90, Oommen Circle, Pune 411013",Pune,Hindi
+P0019,Finn,Chowdhury,Male,Father,finn.chowdhury@example.com,8716855339,,Farmer,"H.No. 028, Mittal Path, Pune 411028",Pune,English
+P0020,Edhitha,Samra,Female,Mother,edhitha.samra@example.com,8236298671,,Software Engineer,"66, Sama Ganj, Pune 411006",Pune,Marathi
+P0021,Gavin,Dass,Male,Father,gavin.dass@example.com,6551685565,8314445941,Shopkeeper,"88/642, Bajaj Ganj, Pune 411028",Pune,English
+P0022,Sathvik,Srinivas,Male,Father,sathvik.srinivas@example.com,8538777988,,Driver,"H.No. 29, Gola Zila, Pune 411027",Pune,English
+P0023,Libni,Varkey,Female,Mother,libni.varkey@example.com,7813120166,7498647171,Driver,"85/003, Bhardwaj Chowk, Pune 411041",Pune,English
+P0024,Faqid,Trivedi,Male,Father,faqid.trivedi@example.com,6296263707,6607478784,Homemaker,"53/845, Prasad Ganj, Pimpri-Chinchwad 411018",Pimpri-Chinchwad,Marathi
+P0025,Vasudha,Sharaf,Female,Mother,vasudha.sharaf@example.com,8758077462,,Contractor,"94/326, Sundaram Street, Pune 411029",Pune,Hindi
+P0026,Yutika,Pandya,Female,Mother,yutika.pandya@example.com,9398889556,7855804844,Sales Manager,"H.No. 214, Lanka Path, Pimpri-Chinchwad 411007",Pimpri-Chinchwad,English
+P0027,Aditya,Chaudhuri,Male,Father,aditya.chaudhuri@example.com,7706310139,7598237721,Contractor,"94/906, Yohannan Marg, Pimpri-Chinchwad 411004",Pimpri-Chinchwad,Hindi
+P0028,Yashoda,Dugar,Female,Mother,yashoda.dugar@example.com,7301597693,9500436560,Government Employee,"H.No. 265, Lal Circle, Pimpri-Chinchwad 411026",Pimpri-Chinchwad,English
+P0029,Ikshita,Barman,Female,Mother,ikshita.barman@example.com,7275022186,,Homemaker,"H.No. 48, Parikh Road, Pune 411040",Pune,Marathi
+P0030,Ijaya,Rama,Female,Mother,ijaya.rama@example.com,6858321846,9582764630,Shopkeeper,"76/58, Varty Street, Pune 411015",Pune,Hindi
+P0031,Nakul,Gola,Male,Father,nakul.gola@example.com,8119251787,,Homemaker,"018, Prasad Nagar, Pune 411011",Pune,English
+P0032,Nidhi,Pillai,Female,Mother,nidhi.pillai@example.com,9124373200,,Homemaker,"29/93, Cherian Street, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,English
+P0033,Damyanti,Sundaram,Female,Mother,damyanti.sundaram@example.com,8251061224,,Homemaker,"49, Dalal Road, Pune 411031",Pune,Hindi
+P0034,Zaid,Som,Male,Father,zaid.som@example.com,6065772510,7312985192,Engineer,"83/57, Pai, Pune 411040",Pune,English
+P0035,Caleb,Biswas,Male,Father,caleb.biswas@example.com,6187485341,9301404530,Architect,"H.No. 43, Nair Street, Pune 411027",Pune,English
+P0036,Noah,Toor,Male,Father,noah.toor@example.com,6579383635,,Shopkeeper,"76/523, Kannan Chowk, Pune 411025",Pune,English
+P0037,Sai,Rout,Female,Mother,sai.rout@example.com,8491597684,8591399088,Doctor,"792, Loyal Marg, Pune 411041",Pune,Hindi
+P0038,Kiaan,Nagarajan,Male,Father,kiaan.nagarajan@example.com,8343677587,9204064110,Sales Manager,"H.No. 28, Kaur Road, Pune 411022",Pune,Hindi
+P0039,David,Dhar,Male,Father,david.dhar@example.com,8509078831,,Shopkeeper,"H.No. 97, Ratta Marg, Pune 411014",Pune,English
+P0040,Tara,Narayan,Female,Guardian,tara.narayan@example.com,8541301278,,Government Employee,"H.No. 788, Samra Ganj, Pune 411039",Pune,Hindi
+P0041,Ayushman,Narayanan,Male,Father,ayushman.narayanan@example.com,7352925113,,Bank Officer,"20/484, Natt Street, Pune 411006",Pune,English
+P0042,Pallavi,Subramanian,Female,Guardian,pallavi.subramanian@example.com,9008933942,,Farmer,"H.No. 314, Badami Path, Pune 411037",Pune,Marathi
+P0043,Manya,Varma,Female,Mother,manya.varma@example.com,6463324331,9317769382,Homemaker,"H.No. 838, Chandran Nagar, Pune 411043",Pune,English
+P0044,Imaran,Narayan,Male,Father,imaran.narayan@example.com,8921709291,,Homemaker,"924, Sahni Zila, Pune 411005",Pune,Marathi
+P0045,Chatura,Deol,Male,Father,chatura.deol@example.com,7770459161,6082762047,Software Engineer,"H.No. 60, Varghese Street, Pune 411018",Pune,English
+P0046,Panini,Sinha,Female,Mother,panini.sinha@example.com,8214355398,9704785109,Business Owner,"H.No. 59, Kumer Chowk, Pimpri-Chinchwad 411051",Pimpri-Chinchwad,Hindi
+P0047,Ladli,Narain,Female,Mother,ladli.narain@example.com,7855331972,,Homemaker,"72/075, Shukla Road, Pimpri-Chinchwad 411034",Pimpri-Chinchwad,English
+P0048,Mahika,Pillai,Female,Mother,mahika.pillai@example.com,6779247852,9420120756,Teacher,"H.No. 39, Roy Nagar, Pimpri-Chinchwad 411044",Pimpri-Chinchwad,Marathi
+P0049,Neha,Walia,Female,Mother,neha.walia@example.com,7041189940,,Engineer,"18/89, Suresh Path, Pune 411051",Pune,English
+P0050,Pranit,Nori,Male,Father,pranit.nori@example.com,9173361862,,Software Engineer,"H.No. 824, Verma Circle, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,English
+P0051,Hredhaan,Cherian,Male,Father,hredhaan.cherian@example.com,9657029975,7784222490,Lawyer,"33, Trivedi Marg, Pune 411006",Pune,Hindi
+P0052,Hitesh,Date,Male,Father,hitesh.date@example.com,9425457468,,Architect,"72/855, Walia Marg, Pune 411011",Pune,Marathi
+P0053,Ganga,Doshi,Female,Mother,ganga.doshi@example.com,7765068694,7315388097,Lawyer,"900, Mistry Road, Pune 411041",Pune,English
+P0054,Kiaan,Dewan,Male,Father,kiaan.dewan@example.com,8118522441,9150376105,Architect,"722, Grewal Nagar, Pune 411036",Pune,English
+P0055,Wishi,Sachdev,Female,Mother,wishi.sachdev@example.com,9625990181,6921461832,Homemaker,"H.No. 38, Chanda Path, Pune 411021",Pune,Hindi
+P0056,Faras,Ray,Male,Father,faras.ray@example.com,9992609379,,Nurse,"807, Bhardwaj Nagar, Pune 411005",Pune,English
+P0057,Kabir,Pandit,Male,Father,kabir.pandit@example.com,7881724398,7311357421,Lawyer,"H.No. 283, Sami Zila, Pune 411045",Pune,English
+P0058,Frederick,Iyengar,Male,Father,frederick.iyengar@example.com,6419439783,,Driver,"735, Wason Street, Pune 411005",Pune,Hindi
+P0059,Veda,Sampath,Female,Mother,veda.sampath@example.com,8379594941,8648390626,Homemaker,"34/789, Chand Chowk, Pune 411059",Pune,English
+P0060,Devika,Hayre,Female,Guardian,devika.hayre@example.com,7073269398,8196655281,Lawyer,"H.No. 92, Gera Zila, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,Hindi
+P0061,Ijaya,Sant,Female,Mother,ijaya.sant@example.com,6516459634,6608791272,Driver,"H.No. 824, Patla Road, Pune 411039",Pune,English
+P0062,Waida,Andra,Female,Mother,waida.andra@example.com,9675759954,6248984796,Homemaker,"H.No. 57, Chokshi Street, Pune 411022",Pune,Hindi
+P0063,Praneel,Kapadia,Male,Father,praneel.kapadia@example.com,6027571740,7013667005,Business Owner,"99, Narain Nagar, Pune 411044",Pune,Hindi
+P0064,Vihaan,Brar,Male,Father,vihaan.brar@example.com,7907677596,9090748832,Software Engineer,"H.No. 88, Chaudhari Circle, Pune 411030",Pune,English
+P0065,Banjeet,Barad,Male,Father,banjeet.barad@example.com,8647083458,,Farmer,"H.No. 879, Raju Zila, Pimpri-Chinchwad 411054",Pimpri-Chinchwad,Hindi
+P0066,Advay,Srinivas,Male,Father,advay.srinivas@example.com,7917087178,,Doctor,"H.No. 20, Ramanathan Zila, Pune 411045",Pune,Hindi
+P0067,Joshua,Ganguly,Male,Guardian,joshua.ganguly@example.com,9444278752,9657432685,Shopkeeper,"H.No. 198, Natt Zila, Pune 411003",Pune,Hindi
+P0068,Kavya,Sinha,Female,Mother,kavya.sinha@example.com,7442429325,,Homemaker,"73/638, Sahota Path, Pune 411051",Pune,Hindi
+P0069,George,Krish,Male,Father,george.krish@example.com,8962272239,,Software Engineer,"197, Raj, Pune 411027",Pune,English
+P0070,Abhiram,Wagle,Male,Father,abhiram.wagle@example.com,7334356413,7086351868,Nurse,"608, Dey Chowk, Pune 411053",Pune,English
+P0071,Yoshita,Khosla,Female,Mother,yoshita.khosla@example.com,6273099546,,Engineer,"H.No. 69, Pandit Nagar, Pune 411008",Pune,English
+P0072,Darsh,Wali,Male,Father,darsh.wali@example.com,8510685949,6298405402,Software Engineer,"918, Shankar Street, Pimpri-Chinchwad 411051",Pimpri-Chinchwad,Marathi
+P0073,Damyanti,Choudhry,Female,Mother,damyanti.choudhry@example.com,6595270602,,Software Engineer,"03, Behl Ganj, Pune 411004",Pune,English
+P0074,Kiaan,Gara,Male,Father,kiaan.gara@example.com,8427277430,6051505031,Accountant,"H.No. 420, D’Alia Ganj, Pimpri-Chinchwad 411041",Pimpri-Chinchwad,Hindi
+P0075,Pranav,Banik,Male,Father,pranav.banik@example.com,7616886792,,Doctor,"03/70, Chand Road, Pune 411013",Pune,Hindi
+P0076,Liam,Bhatti,Male,Father,liam.bhatti@example.com,9457902538,,Software Engineer,"H.No. 490, Lad Chowk, Pune 411062",Pune,Hindi
+P0077,Yauvani,Ganesh,Female,Mother,yauvani.ganesh@example.com,8987110911,6278877359,Engineer,"08, Kari Path, Pune 411057",Pune,English
+P0078,Keya,Chahal,Female,Mother,keya.chahal@example.com,6286219089,,Accountant,"H.No. 668, Sastry Zila, Pune 411029",Pune,English
+P0079,Kashish,Garg,Female,Guardian,kashish.garg@example.com,9252825864,,Bank Officer,"38/56, Ganguly Road, Pune 411001",Pune,English
+P0080,Pooja,Bahl,Female,Mother,pooja.bahl@example.com,7689514729,8940684499,Nurse,"29/837, Naidu Street, Pune 411052",Pune,English
+P0081,Dalbir,Talwar,Male,Father,dalbir.talwar@example.com,9237192900,,Business Owner,"H.No. 617, Nigam Marg, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,English
+P0082,Chakrika,Parekh,Female,Mother,chakrika.parekh@example.com,7937784046,9540806326,Contractor,"43/163, Gola Road, Pune 411013",Pune,English
+P0083,Aashi,Wali,Female,Guardian,aashi.wali@example.com,7415436086,,Farmer,"H.No. 27, Chatterjee, Pune 411020",Pune,English
+P0084,Fariq,Sinha,Male,Father,fariq.sinha@example.com,8387164123,6004661522,Homemaker,"H.No. 120, Wable, Pune 411049",Pune,English
+P0085,Samar,Divan,Male,Father,samar.divan@example.com,8201220489,,Nurse,"H.No. 794, Raj Street, Pune 411012",Pune,English
+P0086,Darsh,Sawhney,Male,Father,darsh.sawhney@example.com,7965542909,7651852427,Driver,"571, Mahal Marg, Pimpri-Chinchwad 411054",Pimpri-Chinchwad,Hindi
+P0087,Manthan,Sawhney,Male,Guardian,manthan.sawhney@example.com,8378452950,8976702371,Lawyer,"96, Minhas Chowk, Pune 411047",Pune,English
+P0088,Dalaja,Ganguly,Female,Mother,dalaja.ganguly@example.com,8162562478,7820398174,Engineer,"346, Nanda Ganj, Pune 411022",Pune,English
+P0089,Ishwar,Chaudhuri,Male,Father,ishwar.chaudhuri@example.com,9062252327,,Bank Officer,"958, Johal Marg, Pune 411018",Pune,English
+P0090,Ranbir,Yohannan,Male,Father,ranbir.yohannan@example.com,7153188574,8932443520,Homemaker,"H.No. 73, Trivedi Street, Pune 411056",Pune,English
+P0091,Guneet,Barad,Male,Father,guneet.barad@example.com,6718062999,8506307811,Driver,"692, Prashad Chowk, Pimpri-Chinchwad 411061",Pimpri-Chinchwad,English
+P0092,Nikita,Bhargava,Female,Mother,nikita.bhargava@example.com,7363238400,9413799332,Homemaker,"85/84, Kara Marg, Pune 411040",Pune,English
+P0093,Yashica,Mangal,Female,Mother,yashica.mangal@example.com,6803506042,,Software Engineer,"H.No. 68, Arya Ganj, Pune 411048",Pune,English
+P0094,Sara,Sanghvi,Female,Mother,sara.sanghvi@example.com,6570007622,,Farmer,"896, Balakrishnan Path, Pune 411020",Pune,English
+P0095,Gagan,Kale,Male,Father,gagan.kale@example.com,9120642030,,Bank Officer,"67/26, Gupta Circle, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,English
+P0096,Daksha,Chad,Female,Mother,daksha.chad@example.com,8765057128,,Engineer,"617, Palan, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,English
+P0097,Jacob,Saha,Male,Father,jacob.saha@example.com,9193796464,,Teacher,"H.No. 01, Om Zila, Pune 411034",Pune,English
+P0098,Samuel,Sharma,Male,Father,samuel.sharma@example.com,9681371131,9363706186,Lawyer,"13/875, Golla, Pune 411006",Pune,English
+P0099,Jagat,Pal,Male,Father,jagat.pal@example.com,7146030240,6553664946,Government Employee,"71, Sampath Circle, Pune 411048",Pune,Hindi
+P0100,Advaith,Chand,Male,Father,advaith.chand@example.com,7342484355,,Lawyer,"17, Bhat Chowk, Pune 411035",Pune,English
+P0101,Pushti,Soman,Female,Mother,pushti.soman@example.com,8235585157,9399315401,Accountant,"H.No. 626, Kumer Zila, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,English
+P0102,Chatura,Samra,Male,Father,chatura.samra@example.com,9344128586,8696316421,Pharmacist,"029, Mohanty, Pune 411008",Pune,Marathi
+P0103,Jeevika,Chaudry,Female,Mother,jeevika.chaudry@example.com,9485786438,,Farmer,"H.No. 619, Lalla, Pimpri-Chinchwad 411026",Pimpri-Chinchwad,Marathi
+P0104,Nimrat,Sane,Female,Mother,nimrat.sane@example.com,7287626207,6749666920,Engineer,"98/286, Bandi Road, Pune 411027",Pune,English
+P0105,Victor,Vyas,Male,Father,victor.vyas@example.com,6116650046,9117767529,Pharmacist,"43, Sathe, Pimpri-Chinchwad 411061",Pimpri-Chinchwad,Marathi
+P0106,Yauvani,Parmar,Female,Mother,yauvani.parmar@example.com,7923758532,7234662805,Architect,"H.No. 41, Koshy, Pune 411021",Pune,Marathi
+P0107,Om,Hora,Male,Father,om.hora@example.com,6643392271,9884371284,Lawyer,"15/669, Puri Chowk, Pune 411017",Pune,Hindi
+P0108,Upasna,Pradhan,Female,Mother,upasna.pradhan@example.com,9153306772,9957060188,Engineer,"59/65, Parekh Nagar, Pune 411022",Pune,English
+P0109,Abdul,Srinivasan,Male,Father,abdul.srinivasan@example.com,6238387310,,Accountant,"70, Bajaj, Pune 411054",Pune,Marathi
+P0110,Avni,Zachariah,Female,Mother,avni.zachariah@example.com,6073988221,,Shopkeeper,"H.No. 64, Mital Marg, Pune 411050",Pune,Hindi
+P0111,Harshil,Agate,Male,Father,harshil.agate@example.com,9866846941,9005076934,Architect,"H.No. 132, Peri Nagar, Pimpri-Chinchwad 411024",Pimpri-Chinchwad,English
+P0112,Yauvani,Chauhan,Female,Mother,yauvani.chauhan@example.com,9344742480,9073590431,Homemaker,"H.No. 21, Karnik Marg, Pune 411061",Pune,Hindi
+P0113,Charles,Bhavsar,Male,Father,charles.bhavsar@example.com,9109631726,9409748898,Shopkeeper,"60/27, Bajwa Circle, Pimpri-Chinchwad 411004",Pimpri-Chinchwad,Hindi
+P0114,Qasim,Rege,Male,Father,qasim.rege@example.com,8517092227,,Architect,"064, Loke Street, Pimpri-Chinchwad 411049",Pimpri-Chinchwad,English
+P0115,Arjun,Ranganathan,Male,Father,arjun.ranganathan@example.com,7652845437,9783012606,Bank Officer,"96, Sastry Chowk, Pune 411006",Pune,English
+P0116,Mitali,Acharya,Female,Mother,mitali.acharya@example.com,7948534017,,Engineer,"634, Viswanathan Chowk, Pune 411043",Pune,Marathi
+P0117,Naveen,Jha,Male,Father,naveen.jha@example.com,7193643106,7448721724,Sales Manager,"40/137, Bose Marg, Pune 411047",Pune,English
+P0118,Baljiwan,Raman,Male,Father,baljiwan.raman@example.com,9320430846,9215330387,Government Employee,"H.No. 91, Kanda Road, Pimpri-Chinchwad 411057",Pimpri-Chinchwad,English
+P0119,Lavanya,Oak,Female,Guardian,lavanya.oak@example.com,9326400291,9254203373,Pharmacist,"H.No. 88, Bora Zila, Pune 411015",Pune,English
+P0120,Ekantika,Pall,Female,Mother,ekantika.pall@example.com,6800242759,,Architect,"384, Ramakrishnan Zila, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,English
+P0121,Radhika,Sinha,Female,Mother,radhika.sinha@example.com,8181079061,8137612144,Pharmacist,"257, Deshmukh Zila, Pune 411001",Pune,English
+P0122,Jeevika,Pai,Female,Mother,jeevika.pai@example.com,8982257679,9733563054,Pharmacist,"04, Loyal Street, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,Hindi
+P0123,Dalaja,Ramaswamy,Female,Mother,dalaja.ramaswamy@example.com,8591832833,6051462700,Homemaker,"H.No. 14, Bora Marg, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,Hindi
+P0124,Meghana,Mutti,Female,Guardian,meghana.mutti@example.com,6906395097,9518539103,Homemaker,"014, Chana Marg, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,Marathi
+P0125,Aashi,Jain,Female,Mother,aashi.jain@example.com,8567385904,7802183047,Sales Manager,"H.No. 30, Chandra Path, Pune 411017",Pune,Hindi
+P0126,Samesh,Tara,Male,Father,samesh.tara@example.com,6300321984,8446968766,Driver,"93/05, Tailor, Pune 411002",Pune,English
+P0127,Bhavani,Sanghvi,Female,Mother,bhavani.sanghvi@example.com,9317460701,,Homemaker,"H.No. 38, Vohra Road, Pune 411058",Pune,Marathi
+P0128,Banjeet,Rau,Male,Father,banjeet.rau@example.com,6348219410,9498278355,Sales Manager,"70, Baral, Pune 411039",Pune,Hindi
+P0129,Vritti,Dhingra,Female,Mother,vritti.dhingra@example.com,6070356300,9177913783,Homemaker,"H.No. 514, Kibe Zila, Pune 411062",Pune,English
+P0130,Hemang,Kar,Male,Father,hemang.kar@example.com,7252094378,,Nurse,"701, Wable Nagar, Pimpri-Chinchwad 411025",Pimpri-Chinchwad,Hindi
+P0131,Shravya,Gera,Female,Mother,shravya.gera@example.com,8303646737,6254647319,Contractor,"942, Sankar Road, Pune 411012",Pune,English
+P0132,Urmi,Sami,Female,Guardian,urmi.sami@example.com,7276161396,8040491801,Farmer,"166, Kale Path, Pune 411015",Pune,Marathi
+P0133,Nathan,Lala,Male,Father,nathan.lala@example.com,8106456654,7266515032,Accountant,"58/134, Buch Street, Pune 411027",Pune,Marathi
+P0134,Imaran,Goda,Male,Father,imaran.goda@example.com,9825437138,9972959964,Sales Manager,"H.No. 96, Sha Chowk, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,English
+P0135,Maanav,Mahal,Male,Guardian,maanav.mahal@example.com,6366150064,,Architect,"04/751, Vohra Marg, Pune 411044",Pune,Hindi
+P0136,Shaurya,Murthy,Male,Father,shaurya.murthy@example.com,9691169925,,Software Engineer,"H.No. 410, Dayal Circle, Pimpri-Chinchwad 411026",Pimpri-Chinchwad,Marathi
+P0137,Nitara,Nanda,Female,Mother,nitara.nanda@example.com,8648472513,,Nurse,"H.No. 94, Mander Nagar, Pune 411013",Pune,Hindi
+P0138,Wridesh,Mahal,Male,Father,wridesh.mahal@example.com,6402861315,,Driver,"81, Dave Circle, Pune 411031",Pune,English
+P0139,Rushil,Lata,Male,Father,rushil.lata@example.com,6969815973,7870560831,Software Engineer,"619, Raval Path, Pune 411042",Pune,Hindi
+P0140,Bhavya,Acharya,Female,Mother,bhavya.acharya@example.com,8607400131,9960133156,Homemaker,"H.No. 052, Bail Nagar, Pune 411051",Pune,Marathi
+P0141,Adya,Behl,Female,Mother,adya.behl@example.com,8110726260,6709424810,Homemaker,"03, Dugal, Pune 411003",Pune,English
+P0142,Imaran,Iyer,Male,Father,imaran.iyer@example.com,6326865442,7744815157,Shopkeeper,"H.No. 70, Bansal Ganj, Pune 411011",Pune,Hindi
+P0143,Zayan,Vohra,Male,Father,zayan.vohra@example.com,7731419847,9299765862,Pharmacist,"81, Ratta Marg, Pune 411055",Pune,English
+P0144,Niharika,Cheema,Female,Mother,niharika.cheema@example.com,7090980090,,Engineer,"511, Grewal Nagar, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,Hindi
+P0145,Yashodhara,Korpal,Female,Mother,yashodhara.korpal@example.com,8852016357,6334402384,Business Owner,"H.No. 040, Aggarwal Ganj, Pimpri-Chinchwad 411023",Pimpri-Chinchwad,English
+P0146,Fiyaz,More,Male,Father,fiyaz.more@example.com,7208619977,7699975718,Pharmacist,"716, Chaudhari Chowk, Pune 411010",Pune,Hindi
+P0147,Gaurav,Panchal,Male,Father,gaurav.panchal@example.com,6193798021,7256761083,Nurse,"H.No. 126, Basak Chowk, Pune 411040",Pune,Hindi
+P0148,Falan,Chander,Male,Father,falan.chander@example.com,9732594838,7924727755,Homemaker,"05, Ghose Chowk, Pune 411044",Pune,Hindi
+P0149,Yashoda,Jani,Female,Mother,yashoda.jani@example.com,7378289731,,Homemaker,"33/702, Chaudhuri Chowk, Pune 411032",Pune,English
+P0150,Qarin,Das,Male,Father,qarin.das@example.com,9427584170,9035275345,Lawyer,"999, Master Zila, Pune 411003",Pune,English
+P0151,Tamanna,Bajaj,Female,Mother,tamanna.bajaj@example.com,9715768705,7749171816,Lawyer,"H.No. 54, Murthy Circle, Pune 411054",Pune,English
+P0152,Jyoti,Rana,Female,Mother,jyoti.rana@example.com,7918450623,,Homemaker,"H.No. 676, Din Circle, Pune 411042",Pune,English
+P0153,Guneet,Sheth,Male,Father,guneet.sheth@example.com,8878997851,7957406293,Homemaker,"12/41, Dyal Chowk, Pune 411029",Pune,Hindi
+P0154,Tanvi,Kapur,Female,Mother,tanvi.kapur@example.com,6798448584,,Accountant,"829, Ghosh Nagar, Pune 411027",Pune,English
+P0155,Ekalinga,Wable,Male,Father,ekalinga.wable@example.com,8984467281,8991479697,Nurse,"204, Raval Street, Pimpri-Chinchwad 411054",Pimpri-Chinchwad,English
+P0156,Isaac,Vig,Male,Father,isaac.vig@example.com,6931470134,6465986509,Shopkeeper,"09/506, Dar Nagar, Pune 411028",Pune,English
+P0157,Abdul,Sengupta,Male,Father,abdul.sengupta@example.com,7333955922,7008811097,Pharmacist,"H.No. 517, Bhagat Circle, Pune 411020",Pune,English
+P0158,Kala,Kaul,Female,Mother,kala.kaul@example.com,7271309048,8915220005,Accountant,"H.No. 26, Patla, Pimpri-Chinchwad 411032",Pimpri-Chinchwad,Marathi
+P0159,Wahab,Hayer,Male,Father,wahab.hayer@example.com,7247845789,8341297318,Lawyer,"60, Deol Circle, Pimpri-Chinchwad 411019",Pimpri-Chinchwad,Hindi
+P0160,Harita,Chopra,Female,Mother,harita.chopra@example.com,8390409756,,Homemaker,"856, Shah Nagar, Pune 411033",Pune,English
+P0161,Fiyaz,Bahri,Male,Father,fiyaz.bahri@example.com,6162554600,,Architect,"869, Natt Marg, Pimpri-Chinchwad 411060",Pimpri-Chinchwad,Hindi
+P0162,Janya,Lad,Female,Mother,janya.lad@example.com,9025559694,,Government Employee,"46, Nagi Path, Pune 411059",Pune,Hindi
+P0163,Isha,Bhatti,Female,Mother,isha.bhatti@example.com,9935282462,6806030412,Software Engineer,"H.No. 006, Sundaram Ganj, Pune 411010",Pune,English
+P0164,Balhaar,Som,Male,Father,balhaar.som@example.com,7632126411,7900884956,Accountant,"433, Bora Path, Pune 411042",Pune,English
+P0165,Qadim,Nigam,Male,Father,qadim.nigam@example.com,6436619758,7403136148,Doctor,"86/80, Nair Zila, Pune 411015",Pune,English
+P0166,Darika,Kalla,Female,Mother,darika.kalla@example.com,6984556329,8487054836,Homemaker,"H.No. 030, Goel Street, Pune 411036",Pune,English
+P0167,Darika,Dugar,Female,Mother,darika.dugar@example.com,6369050745,,Homemaker,"051, Magar Zila, Pune 411048",Pune,Hindi
+P0168,Hitesh,Dada,Male,Father,hitesh.dada@example.com,9330266382,9227947581,Engineer,"H.No. 908, Kala Street, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,Marathi
+P0169,Ishaan,Bhatti,Male,Father,ishaan.bhatti@example.com,8722901410,,Farmer,"122, Kalita Street, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,English
+P0170,Wishi,Jayaraman,Female,Mother,wishi.jayaraman@example.com,6530826444,7556405537,Homemaker,"60, Arora Road, Pune 411059",Pune,English
+P0171,Frederick,Mody,Male,Father,frederick.mody@example.com,7444707946,7999857651,Homemaker,"85, Doshi Road, Pune 411060",Pune,English
+P0172,Udant,Dey,Male,Father,udant.dey@example.com,6640192404,6943239027,Nurse,"H.No. 12, Suri, Pune 411052",Pune,Hindi
+P0173,Tristan,Kumer,Male,Father,tristan.kumer@example.com,7469156529,9363408860,Homemaker,"04, Chakrabarti Chowk, Pune 411029",Pune,English
+P0174,Rohan,Kari,Male,Father,rohan.kari@example.com,9270745213,,Farmer,"55/049, Patla Marg, Pimpri-Chinchwad 411054",Pimpri-Chinchwad,English
+P0175,Triveni,Apte,Female,Mother,triveni.apte@example.com,9831848733,,Lawyer,"H.No. 64, Kari Ganj, Pune 411017",Pune,English
+P0176,Vidhi,Upadhyay,Female,Mother,vidhi.upadhyay@example.com,7455282716,7500168876,Sales Manager,"87, Chopra Chowk, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,Hindi
+P0177,Lohit,Rattan,Male,Father,lohit.rattan@example.com,7298635497,,Pharmacist,"H.No. 69, Basu Road, Pune 411008",Pune,Hindi
+P0178,Agastya,Gokhale,Male,Father,agastya.gokhale@example.com,8601905633,9496001297,Contractor,"83, Salvi Street, Pune 411022",Pune,English
+P0179,Omkaar,Sood,Male,Guardian,omkaar.sood@example.com,8881792963,9126388061,Contractor,"96/51, Mittal Marg, Pune 411022",Pune,English
+P0180,Gagan,Tata,Male,Father,gagan.tata@example.com,9737826899,9821867778,Business Owner,"39/622, Walia Nagar, Pimpri-Chinchwad 411031",Pimpri-Chinchwad,Hindi
+P0181,Ojas,Rout,Male,Father,ojas.rout@example.com,9110347452,,Engineer,"97/110, Vasa Nagar, Pune 411057",Pune,English
+P0182,Alka,Reddy,Female,Mother,alka.reddy@example.com,8571179192,7616051689,Contractor,"822, Tak Nagar, Pune 411014",Pune,Hindi
+P0183,Simon,Chahal,Male,Father,simon.chahal@example.com,7924753821,,Farmer,"84/42, Varty Chowk, Pune 411029",Pune,English
+P0184,Faraj,Raghavan,Male,Father,faraj.raghavan@example.com,6767314234,9647966647,Lawyer,"H.No. 31, Sarna Chowk, Pimpri-Chinchwad 411012",Pimpri-Chinchwad,Marathi
+P0185,Reyansh,Sandal,Male,Father,reyansh.sandal@example.com,9956751714,8216926792,Driver,"231, Som Marg, Pune 411026",Pune,English
+P0186,Chaman,Dutt,Female,Mother,chaman.dutt@example.com,9920647432,,Engineer,"H.No. 534, Sathe Road, Pune 411044",Pune,English
+P0187,Ekani,Sarna,Female,Mother,ekani.sarna@example.com,9857326051,,Shopkeeper,"189, Banik, Pimpri-Chinchwad 411039",Pimpri-Chinchwad,English
+P0188,Frado,Kalita,Male,Father,frado.kalita@example.com,9729662741,6522648776,Software Engineer,"668, Dugar Marg, Pune 411017",Pune,Hindi
+P0189,Chaitanya,Shroff,Male,Father,chaitanya.shroff@example.com,9566241850,7801326865,Sales Manager,"31/29, Suresh Road, Pune 411048",Pune,English
+P0190,Akshay,Prabhu,Male,Father,akshay.prabhu@example.com,9540579779,,Architect,"95/292, Swaminathan Nagar, Pune 411044",Pune,Marathi
+P0191,Om,Garg,Male,Father,om.garg@example.com,8302867890,8055361585,Bank Officer,"H.No. 79, Gulati Circle, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,English
+P0192,Yagnesh,Chatterjee,Male,Father,yagnesh.chatterjee@example.com,6216265153,,Accountant,"452, Banerjee Marg, Pune 411009",Pune,Hindi
+P0193,Nisha,Kuruvilla,Female,Mother,nisha.kuruvilla@example.com,8051420260,7025508419,Homemaker,"H.No. 145, Mangat, Pune 411030",Pune,Hindi
+P0194,Pranit,Sani,Male,Father,pranit.sani@example.com,6374150873,8224082536,Business Owner,"H.No. 00, Loyal Chowk, Pune 411023",Pune,Hindi
+P0195,Devika,Mane,Female,Mother,devika.mane@example.com,7675205331,7268878719,Homemaker,"H.No. 331, Sangha Path, Pune 411052",Pune,Marathi
+P0196,Akshay,Kuruvilla,Male,Father,akshay.kuruvilla@example.com,9043835577,9739036119,Pharmacist,"81, Narula, Pune 411022",Pune,English
+P0197,Bimala,Aurora,Female,Mother,bimala.aurora@example.com,7465929055,9213529597,Homemaker,"H.No. 954, More Road, Pimpri-Chinchwad 411027",Pimpri-Chinchwad,English
+P0198,Charan,Peri,Male,Father,charan.peri@example.com,9703950611,,Lawyer,"53, Desai, Pune 411026",Pune,English
+P0199,Frederick,Bawa,Male,Father,frederick.bawa@example.com,6766912249,9320338880,Bank Officer,"H.No. 90, Gala, Pimpri-Chinchwad 411008",Pimpri-Chinchwad,Marathi
+P0200,Ayushman,Thaman,Male,Father,ayushman.thaman@example.com,8354273155,6342660811,Contractor,"95/31, Gola Road, Pimpri-Chinchwad 411053",Pimpri-Chinchwad,English
+P0201,Ishwar,Sunder,Male,Father,ishwar.sunder@example.com,6204265616,,Engineer,"69/795, Sahni Zila, Pimpri-Chinchwad 411024",Pimpri-Chinchwad,English
+P0202,Ekavir,Mani,Male,Father,ekavir.mani@example.com,6824834608,,Accountant,"44, Apte Circle, Pune 411044",Pune,English
+P0203,Zashil,Loke,Male,Father,zashil.loke@example.com,8964450069,9770051813,Teacher,"65/585, Devi Marg, Pune 411007",Pune,English
+P0204,Madhavi,Walla,Female,Mother,madhavi.walla@example.com,9011901880,7591598152,Lawyer,"18, Kala Marg, Pune 411015",Pune,English
+P0205,Orinder,Balakrishnan,Male,Father,orinder.balakrishnan@example.com,6315781273,7550565455,Driver,"H.No. 357, Bajaj Path, Pune 411003",Pune,Marathi
+P0206,Farhan,Mangat,Male,Guardian,farhan.mangat@example.com,7420188649,,Farmer,"69/814, Koshy Ganj, Pune 411035",Pune,Marathi
+P0207,Banjeet,Shukla,Male,Father,banjeet.shukla@example.com,6134016426,6862485586,Accountant,"074, Seshadri Chowk, Pune 411060",Pune,English
+P0208,Gunbir,Raju,Male,Father,gunbir.raju@example.com,9643449257,,Doctor,"91/804, Borde Road, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0209,Jack,Bir,Male,Father,jack.bir@example.com,6681158283,7494112105,Architect,"H.No. 695, Kari Marg, Pune 411042",Pune,English
+P0210,Ijaya,Madan,Female,Mother,ijaya.madan@example.com,9573103914,,Farmer,"H.No. 61, Bhasin Circle, Pimpri-Chinchwad 411051",Pimpri-Chinchwad,English
+P0211,Sai,Palla,Female,Mother,sai.palla@example.com,7553100424,8605088996,Lawyer,"17/24, Ratta Marg, Pune 411049",Pune,English
+P0212,Frederick,Brahmbhatt,Male,Father,frederick.brahmbhatt@example.com,6255979419,8928106418,Software Engineer,"H.No. 284, Nazareth Circle, Pune 411013",Pune,English
+P0213,Advay,Natarajan,Male,Father,advay.natarajan@example.com,7970675085,,Business Owner,"57/978, Sunder Zila, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0214,Yatin,Varughese,Male,Father,yatin.varughese@example.com,6389122920,7798428319,Homemaker,"99/61, Shanker Chowk, Pune 411025",Pune,Hindi
+P0215,Yatan,Nadig,Male,Guardian,yatan.nadig@example.com,7462223974,7579552246,Engineer,"60, Parsa Path, Pune 411054",Pune,English
+P0216,Wishi,Roy,Female,Mother,wishi.roy@example.com,8548846168,9494783038,Business Owner,"87/85, Boase Ganj, Pune 411002",Pune,English
+P0217,Leena,Grover,Female,Mother,leena.grover@example.com,7848391916,,Shopkeeper,"71/77, Verma Road, Pune 411024",Pune,English
+P0218,Ansh,Mallick,Male,Father,ansh.mallick@example.com,8324233234,7992821811,Teacher,"019, Savant Zila, Pune 411043",Pune,English
+P0219,Harsh,Bhagat,Male,Father,harsh.bhagat@example.com,6958075643,,Homemaker,"50, Wali Path, Pune 411007",Pune,English
+P0220,Yatan,Soman,Male,Father,yatan.soman@example.com,7000404385,,Nurse,"54/57, Chahal, Pune 411052",Pune,Marathi
+P0221,Gaurav,Rajan,Male,Father,gaurav.rajan@example.com,9237161003,9583976814,Sales Manager,"83/271, Mand Chowk, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,English
+P0222,Mahika,Dasgupta,Female,Mother,mahika.dasgupta@example.com,8828579180,7590026572,Business Owner,"H.No. 11, Joshi Path, Pune 411021",Pune,English
+P0223,Varsha,Varkey,Female,Mother,varsha.varkey@example.com,6855909609,7004329615,Farmer,"67, Subramanian Road, Pune 411005",Pune,English
+P0224,Vivaan,Mohanty,Male,Father,vivaan.mohanty@example.com,7245538395,8562138650,Engineer,"312, Prabhakar Road, Pune 411029",Pune,Hindi
+P0225,Wakeeta,Sura,Female,Mother,wakeeta.sura@example.com,7730903485,9342347622,Pharmacist,"274, Arya Road, Pune 411056",Pune,English
+P0226,Anmol,Kapoor,Male,Father,anmol.kapoor@example.com,6392989197,,Contractor,"H.No. 28, More Street, Pimpri-Chinchwad 411057",Pimpri-Chinchwad,Hindi
+P0227,Mason,Das,Male,Father,mason.das@example.com,8013519367,9153074535,Software Engineer,"591, Jhaveri Circle, Pune 411046",Pune,English
+P0228,Ojas,Mann,Male,Father,ojas.mann@example.com,7056955152,7476119960,Contractor,"H.No. 41, Yadav Path, Pune 411020",Pune,English
+P0229,Baljiwan,Sinha,Male,Father,baljiwan.sinha@example.com,6718926628,7213567265,Software Engineer,"H.No. 20, Dhar Road, Pune 411003",Pune,Marathi
+P0230,Bakhshi,Pillay,Male,Father,bakhshi.pillay@example.com,9361695698,,Pharmacist,"62/695, Keer Circle, Pune 411053",Pune,English
+P0231,Gaurang,Bhargava,Male,Father,gaurang.bhargava@example.com,7283770690,8298275919,Sales Manager,"H.No. 052, Rao Circle, Pimpri-Chinchwad 411012",Pimpri-Chinchwad,English
+P0232,Tanish,Mody,Male,Father,tanish.mody@example.com,7491970089,6591667828,Government Employee,"H.No. 51, Kapadia Circle, Pune 411009",Pune,English
+P0233,Varsha,Bansal,Female,Mother,varsha.bansal@example.com,8859582982,,Architect,"H.No. 65, Narasimhan Path, Pune 411035",Pune,English
+P0234,Hamsini,Gokhale,Female,Mother,hamsini.gokhale@example.com,9708975637,9384619661,Homemaker,"H.No. 88, Kashyap Circle, Pune 411005",Pune,Hindi
+P0235,Falguni,Garde,Female,Mother,falguni.garde@example.com,9227635870,6194401877,Doctor,"54/908, Vig, Pimpri-Chinchwad 411008",Pimpri-Chinchwad,English
+P0236,Kamya,Kannan,Female,Mother,kamya.kannan@example.com,6045618588,9573900116,Accountant,"059, Samra Nagar, Pune 411013",Pune,English
+P0237,Ekbal,Datta,Male,Father,ekbal.datta@example.com,7109850090,,Business Owner,"H.No. 53, Mukhopadhyay Path, Pune 411004",Pune,Hindi
+P0238,Meghana,Lall,Female,Guardian,meghana.lall@example.com,8240720707,8135230200,Farmer,"H.No. 45, Nagarajan Zila, Pune 411025",Pune,Hindi
+P0239,Chameli,Zachariah,Female,Mother,chameli.zachariah@example.com,6951166456,,Homemaker,"H.No. 361, Savant Ganj, Pune 411010",Pune,English
+P0240,Jatin,Apte,Male,Father,jatin.apte@example.com,8903894905,,Pharmacist,"H.No. 26, Amble Circle, Pune 411034",Pune,English
+P0241,Samar,Tak,Male,Father,samar.tak@example.com,7741030971,,Nurse,"H.No. 18, Solanki Ganj, Pune 411017",Pune,English
+P0242,Onkar,Dhillon,Male,Father,onkar.dhillon@example.com,7110298328,8676251301,Farmer,"82/57, Khalsa Path, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,English
+P0243,Vrishti,Banik,Female,Mother,vrishti.banik@example.com,6630607921,,Business Owner,"H.No. 809, Yogi Nagar, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,English
+P0244,Udant,Dugar,Male,Father,udant.dugar@example.com,6868659229,7840256166,Homemaker,"264, Narang Road, Pune 411001",Pune,English
+P0245,Manan,Tak,Male,Father,manan.tak@example.com,8076118306,8815877737,Government Employee,"80, Jha Road, Pune 411027",Pune,English
+P0246,Maanav,Bath,Male,Father,maanav.bath@example.com,8484756462,9540268336,Accountant,"26, Majumdar Zila, Pune 411051",Pune,English
+P0247,Oliver,Ganguly,Male,Father,oliver.ganguly@example.com,9043741650,7665929632,Sales Manager,"H.No. 21, Nigam Marg, Pune 411049",Pune,English
+P0248,Udant,Rastogi,Male,Father,udant.rastogi@example.com,7528578904,7769451323,Accountant,"26/058, Vohra Zila, Pune 411004",Pune,Marathi
+P0249,Gunbir,Zacharia,Male,Father,gunbir.zacharia@example.com,8310341553,,Architect,"990, Soni Chowk, Pune 411039",Pune,English
+P0250,Jasmit,Chandran,Female,Mother,jasmit.chandran@example.com,7056331684,,Accountant,"57, Ramachandran Nagar, Pune 411016",Pune,Hindi
+P0251,Rudra,Dar,Male,Father,rudra.dar@example.com,7207978672,,Contractor,"64, Sen Road, Pune 411023",Pune,Hindi
+P0252,Jai,Vaidya,Male,Father,jai.vaidya@example.com,9053401564,,Pharmacist,"89, Shukla Zila, Pimpri-Chinchwad 411049",Pimpri-Chinchwad,English
+P0253,Maanav,Gulati,Male,Father,maanav.gulati@example.com,7884815844,6639811174,Driver,"659, Radhakrishnan Marg, Pune 411051",Pune,Marathi
+P0254,Tejas,Gole,Male,Father,tejas.gole@example.com,7349521192,8946089226,Homemaker,"54, Mall Chowk, Pune 411024",Pune,Hindi
+P0255,Lohit,Narayan,Male,Father,lohit.narayan@example.com,9251896583,,Bank Officer,"33, Shanker Ganj, Pune 411059",Pune,English
+P0256,Siddharth,Kaul,Male,Father,siddharth.kaul@example.com,6882452846,,Accountant,"30/446, Chanda Zila, Pune 411034",Pune,English
+P0257,Jacob,Toor,Male,Father,jacob.toor@example.com,6019191104,,Government Employee,"H.No. 782, Nagar Nagar, Pimpri-Chinchwad 411010",Pimpri-Chinchwad,English
+P0258,Nilima,Amble,Female,Mother,nilima.amble@example.com,8091632783,,Doctor,"H.No. 32, Sagar Zila, Pune 411024",Pune,English
+P0259,Advaith,Srivastava,Male,Father,advaith.srivastava@example.com,6739137390,,Software Engineer,"44/31, Kashyap Chowk, Pune 411035",Pune,Hindi
+P0260,Parth,Srinivasan,Male,Father,parth.srinivasan@example.com,7701061823,7853472537,Teacher,"725, Naidu Path, Pune 411061",Pune,English
+P0261,Dayita,Nanda,Female,Mother,dayita.nanda@example.com,6848583357,7136248364,Farmer,"H.No. 72, Baria Marg, Pune 411059",Pune,Hindi
+P0262,Ekaraj,Chada,Male,Father,ekaraj.chada@example.com,6078259522,8041030746,Software Engineer,"26/627, Shere, Pune 411003",Pune,English
+P0263,Tanay,Sekhon,Male,Father,tanay.sekhon@example.com,8547076964,,Teacher,"97, Purohit Zila, Pimpri-Chinchwad 411010",Pimpri-Chinchwad,English
+P0264,Balendra,Hegde,Male,Father,balendra.hegde@example.com,8971202967,8092286750,Government Employee,"H.No. 89, Vala Zila, Pimpri-Chinchwad 411004",Pimpri-Chinchwad,Hindi
+P0265,Henry,Balasubramanian,Male,Father,henry.balasubramanian@example.com,9143560837,,Accountant,"74/96, Deshpande Street, Pune 411012",Pune,Hindi
+P0266,Aashi,Parmar,Female,Mother,aashi.parmar@example.com,9287764888,7850161124,Homemaker,"H.No. 71, Mukhopadhyay Circle, Pune 411059",Pune,English
+P0267,Gaurika,Taneja,Female,Mother,gaurika.taneja@example.com,9192958240,6393938386,Accountant,"55/04, Tandon Ganj, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,English
+P0268,Abhimanyu,Mishra,Male,Father,abhimanyu.mishra@example.com,6981460605,,Accountant,"H.No. 21, Sampath, Pune 411040",Pune,Hindi
+P0269,Tejas,Sridhar,Male,Father,tejas.sridhar@example.com,8967384379,7005695487,Nurse,"65/35, Batra Zila, Pune 411025",Pune,English
+P0270,Arjun,Sinha,Male,Father,arjun.sinha@example.com,7927223107,,Engineer,"13, Nazareth Chowk, Pimpri-Chinchwad 411026",Pimpri-Chinchwad,English
+P0271,Widisha,Krishnan,Female,Mother,widisha.krishnan@example.com,8040396394,,Engineer,"22, Gole Marg, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,English
+P0272,Deepa,Gopal,Female,Mother,deepa.gopal@example.com,8797999025,6323079039,Homemaker,"07/887, Nigam Road, Pimpri-Chinchwad 411023",Pimpri-Chinchwad,English
+P0273,Neel,Lala,Male,Father,neel.lala@example.com,6306218055,,Government Employee,"250, Kata Road, Pune 411035",Pune,English
+P0274,Theodore,Chad,Male,Father,theodore.chad@example.com,7257054180,9638032371,Pharmacist,"H.No. 434, Chakraborty Ganj, Pune 411031",Pune,Marathi
+P0275,Chakrika,Dugal,Female,Mother,chakrika.dugal@example.com,9949672611,6864507214,Doctor,"39/95, Varma Marg, Pune 411048",Pune,Hindi
+P0276,Gaurang,Saran,Male,Father,gaurang.saran@example.com,9419131883,6092526857,Lawyer,"H.No. 481, Keer Nagar, Pune 411050",Pune,English
+P0277,Lucky,Grewal,Male,Guardian,lucky.grewal@example.com,8222065695,9021796288,Homemaker,"75/30, Pandey Nagar, Pune 411027",Pune,English
+P0278,Xalak,Gopal,Female,Mother,xalak.gopal@example.com,7511498747,,Farmer,"H.No. 74, Walia Circle, Pune 411010",Pune,English
+P0279,Balhaar,Bansal,Male,Father,balhaar.bansal@example.com,9395684059,,Farmer,"10/23, Balay Street, Pune 411047",Pune,English
+P0280,Tanveer,Bhasin,Male,Father,tanveer.bhasin@example.com,8005458626,,Farmer,"H.No. 77, Date Zila, Pune 411004",Pune,English
+P0281,Fariq,Sangha,Male,Father,fariq.sangha@example.com,6572243154,,Engineer,"20/453, Bir Ganj, Pune 411060",Pune,English
+P0282,Zarna,Contractor,Female,Mother,zarna.contractor@example.com,9812434826,8879409680,Contractor,"H.No. 43, Sawhney Ganj, Pune 411008",Pune,Marathi
+P0283,Anamika,Babu,Female,Mother,anamika.babu@example.com,8287246963,7187553681,Lawyer,"120, Rajagopal Marg, Pune 411050",Pune,English
+P0284,Abdul,Din,Male,Father,abdul.din@example.com,9883811524,7032246984,Farmer,"H.No. 93, Deep Street, Pune 411014",Pune,English
+P0285,Yatin,Bail,Male,Father,yatin.bail@example.com,7220941219,8566326618,Homemaker,"H.No. 465, Sahni Chowk, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,Hindi
+P0286,Unnati,Dave,Female,Guardian,unnati.dave@example.com,7352622519,7707575545,Homemaker,"24/913, Chaudhry Circle, Pune 411038",Pune,English
+P0287,Rehaan,Madan,Male,Father,rehaan.madan@example.com,9342895400,,Bank Officer,"H.No. 325, Zacharia Circle, Pimpri-Chinchwad 411024",Pimpri-Chinchwad,English
+P0288,Vyanjana,Deshpande,Female,Mother,vyanjana.deshpande@example.com,8651184158,,Homemaker,"33, Dewan, Pune 411056",Pune,English
+P0289,Anirudh,Chopra,Male,Father,anirudh.chopra@example.com,8072512810,7485936860,Lawyer,"949, Mane Street, Pune 411004",Pune,Marathi
+P0290,Divya,Dutta,Female,Mother,divya.dutta@example.com,6152549155,,Doctor,"135, Sodhi Chowk, Pune 411023",Pune,English
+P0291,Abhimanyu,Chawla,Male,Father,abhimanyu.chawla@example.com,9798940741,6342906503,Contractor,"57/999, Dara Marg, Pimpri-Chinchwad 411045",Pimpri-Chinchwad,English
+P0292,Avni,Hari,Female,Mother,avni.hari@example.com,8739654159,7240014363,Software Engineer,"H.No. 21, Butala Zila, Pune 411005",Pune,English
+P0293,Yashoda,Roy,Female,Mother,yashoda.roy@example.com,9471243967,8169647314,Accountant,"28/540, Nagi Zila, Pune 411041",Pune,English
+P0294,Hemani,Shenoy,Female,Mother,hemani.shenoy@example.com,7758865999,9359620695,Homemaker,"11, Chaudhuri Street, Pimpri-Chinchwad 411059",Pimpri-Chinchwad,Marathi
+P0295,Lucky,Lanka,Male,Father,lucky.lanka@example.com,7824893885,8322294161,Teacher,"H.No. 84, Narayanan Zila, Pune 411033",Pune,Hindi
+P0296,Girindra,Bhagat,Male,Father,girindra.bhagat@example.com,9398510492,6041750631,Lawyer,"H.No. 983, Mittal, Pimpri-Chinchwad 411017",Pimpri-Chinchwad,English
+P0297,Azad,Morar,Male,Father,azad.morar@example.com,9965028654,,Software Engineer,"07/01, Srinivas Road, Pune 411045",Pune,Marathi
+P0298,Anay,Datta,Male,Father,anay.datta@example.com,8041789732,,Sales Manager,"H.No. 491, Bajaj Circle, Pune 411041",Pune,English
+P0299,Omkaar,Kaul,Male,Father,omkaar.kaul@example.com,8059415904,9609899298,Nurse,"H.No. 919, Mutti Marg, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,English
+P0300,Anvi,Bhargava,Female,Mother,anvi.bhargava@example.com,9172827194,,Engineer,"46/842, Jaggi Nagar, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,Hindi
+P0301,Veda,Bali,Female,Mother,veda.bali@example.com,8633992414,,Engineer,"H.No. 15, Mistry Street, Pimpri-Chinchwad 411001",Pimpri-Chinchwad,English
+P0302,Advay,Setty,Male,Father,advay.setty@example.com,7497521134,9755417100,Nurse,"365, Dhingra Marg, Pune 411009",Pune,English
+P0303,Daksh,Bhasin,Male,Father,daksh.bhasin@example.com,9314036152,,Driver,"H.No. 875, Bassi Ganj, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,English
+P0304,Abha,Arora,Female,Mother,abha.arora@example.com,9381106503,,Homemaker,"H.No. 37, Chaudhari, Pune 411034",Pune,English
+P0305,Varsha,Char,Female,Mother,varsha.char@example.com,6101995695,7490861276,Software Engineer,"17, Deep Street, Pune 411032",Pune,English
+P0306,Meghana,Nagar,Female,Mother,meghana.nagar@example.com,7777029042,,Lawyer,"H.No. 52, Korpal, Pune 411034",Pune,Marathi
+P0307,Chandani,Gulati,Female,Guardian,chandani.gulati@example.com,9675023016,,Government Employee,"00/26, Loyal Road, Pimpri-Chinchwad 411059",Pimpri-Chinchwad,Hindi
+P0308,Siddharth,D’Alia,Male,Father,siddharth.dalia@example.com,7639992479,,Sales Manager,"36/066, Kala Zila, Pune 411024",Pune,English
+P0309,Ranveer,Lata,Male,Guardian,ranveer.lata@example.com,9177451708,7700246649,Engineer,"67/995, Sharaf Zila, Pune 411041",Pune,Marathi
+P0310,Manan,Sampath,Male,Father,manan.sampath@example.com,9220935565,8916205541,Bank Officer,"107, Dave Chowk, Pune 411020",Pune,English
+P0311,Qadim,Naik,Male,Father,qadim.naik@example.com,9422310996,6966319070,Engineer,"00/83, Kala Nagar, Pune 411022",Pune,English
+P0312,Imaran,Mahajan,Male,Father,imaran.mahajan@example.com,8131722844,7016455229,Shopkeeper,"975, Swaminathan Nagar, Pimpri-Chinchwad 411013",Pimpri-Chinchwad,English
+P0313,Guneet,Saxena,Male,Father,guneet.saxena@example.com,7700463891,8925484596,Nurse,"H.No. 05, Mishra Zila, Pimpri-Chinchwad 411062",Pimpri-Chinchwad,English
+P0314,Onkar,Chauhan,Male,Father,onkar.chauhan@example.com,9527637818,7848848742,Doctor,"H.No. 10, Magar Ganj, Pimpri-Chinchwad 411004",Pimpri-Chinchwad,English
+P0315,Oviya,Sinha,Female,Mother,oviya.sinha@example.com,8828043632,7044725358,Shopkeeper,"280, Oak Circle, Pimpri-Chinchwad 411032",Pimpri-Chinchwad,English
+P0316,Kashish,Bhat,Female,Mother,kashish.bhat@example.com,6667137875,9382291150,Teacher,"454, Dora Marg, Pimpri-Chinchwad 411046",Pimpri-Chinchwad,Hindi
+P0317,Pahal,Thaker,Female,Mother,pahal.thaker@example.com,7331070621,,Lawyer,"130, Cherian Path, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,Hindi
+P0318,Samar,Chowdhury,Male,Father,samar.chowdhury@example.com,6962051305,7734239577,Pharmacist,"50, Dhillon Path, Pune 411006",Pune,Hindi
+P0319,Chanchal,Narayan,Female,Mother,chanchal.narayan@example.com,7560623809,,Engineer,"H.No. 336, Ramanathan, Pune 411048",Pune,English
+P0320,Rushil,Hari,Male,Father,rushil.hari@example.com,7398053714,9984620909,Architect,"23/76, Narayanan Circle, Pune 411059",Pune,English
+P0321,Ekani,Mangal,Female,Mother,ekani.mangal@example.com,9963250828,9991149614,Bank Officer,"H.No. 56, Johal Nagar, Pune 411001",Pune,Marathi
+P0322,Anita,Sagar,Female,Mother,anita.sagar@example.com,9863715123,,Pharmacist,"729, Borra Marg, Pune 411051",Pune,English
+P0323,Warhi,Chauhan,Female,Mother,warhi.chauhan@example.com,9587380039,8509810517,Homemaker,"71/042, Dani Road, Pune 411051",Pune,English
+P0324,Zarna,Suresh,Female,Mother,zarna.suresh@example.com,7385948882,7527957573,Business Owner,"H.No. 22, Natarajan Circle, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,English
+P0325,Yashvi,Natarajan,Female,Mother,yashvi.natarajan@example.com,7545982858,7352259326,Driver,"22/693, Ben Zila, Pune 411037",Pune,English
+P0326,Bakhshi,Chaudhry,Male,Father,bakhshi.chaudhry@example.com,8005642765,6421339739,Sales Manager,"02/77, Dhaliwal Path, Pune 411034",Pune,English
+P0327,Lopa,Chana,Female,Mother,lopa.chana@example.com,6467666033,,Homemaker,"61/343, Nadkarni, Pune 411001",Pune,English
+P0328,Shaurya,Kunda,Male,Guardian,shaurya.kunda@example.com,9406711153,8288370159,Business Owner,"H.No. 554, Naik Circle, Pune 411040",Pune,English
+P0329,Kiaan,Sahni,Male,Father,kiaan.sahni@example.com,7802463237,,Business Owner,"386, Sachar Zila, Pune 411031",Pune,English
+P0330,Ranveer,Narula,Male,Father,ranveer.narula@example.com,7494842004,,Driver,"H.No. 95, Shan Nagar, Pune 411048",Pune,English
+P0331,Pranit,Jayaraman,Male,Father,pranit.jayaraman@example.com,8322004714,,Shopkeeper,"49/368, Kaur Marg, Pimpri-Chinchwad 411061",Pimpri-Chinchwad,English
+P0332,Arunima,Shah,Female,Mother,arunima.shah@example.com,9149594796,9296773700,Engineer,"41, Khatri Chowk, Pune 411020",Pune,English
+P0333,Praneel,Mukhopadhyay,Male,Father,praneel.mukhopadhyay@example.com,8586264567,7539449396,Contractor,"81, Chacko Circle, Pune 411002",Pune,English
+P0334,Upadhriti,Balasubramanian,Female,Mother,upadhriti.balasubramanian@example.com,6111881177,8568342804,Homemaker,"H.No. 971, Bal Zila, Pune 411004",Pune,Hindi
+P0335,Krishna,Divan,Male,Father,krishna.divan@example.com,7180422008,6015723330,Accountant,"H.No. 751, Dugal Road, Pune 411022",Pune,English
+P0336,Hemal,Balakrishnan,Female,Mother,hemal.balakrishnan@example.com,9605436068,,Lawyer,"H.No. 080, Bava Road, Pune 411053",Pune,Marathi
+P0337,Lohit,Suresh,Male,Father,lohit.suresh@example.com,6789979943,8163314409,Sales Manager,"H.No. 86, Sunder Nagar, Pune 411003",Pune,Marathi
+P0338,Krishna,Raju,Male,Father,krishna.raju@example.com,6392918994,,Contractor,"83, Vig Zila, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,Hindi
+P0339,Jatin,Parsa,Male,Father,jatin.parsa@example.com,6695263556,,Pharmacist,"H.No. 53, Dua Nagar, Pune 411042",Pune,English
+P0340,Netra,Mitter,Female,Mother,netra.mitter@example.com,8928330014,,Bank Officer,"21/174, Pingle Nagar, Pune 411043",Pune,Hindi
+P0341,Oliver,Mahal,Male,Father,oliver.mahal@example.com,8200970628,,Lawyer,"H.No. 420, Salvi Road, Pune 411035",Pune,Hindi
+P0342,Baljiwan,Atwal,Male,Father,baljiwan.atwal@example.com,8741193736,8602055430,Driver,"515, Walla Chowk, Pune 411032",Pune,Hindi
+P0343,Zayan,Kuruvilla,Male,Father,zayan.kuruvilla@example.com,9613778269,,Engineer,"H.No. 02, Som Marg, Pune 411001",Pune,English
+P0344,Leela,Saha,Female,Mother,leela.saha@example.com,9094159452,,Farmer,"68/596, Bala, Pune 411018",Pune,Marathi
+P0345,Vidhi,Basu,Female,Mother,vidhi.basu@example.com,8114737239,7645921743,Contractor,"99/19, Om Chowk, Pune 411036",Pune,English
+P0346,Alka,Baria,Female,Mother,alka.baria@example.com,6019380554,,Pharmacist,"H.No. 65, Raval, Pune 411031",Pune,Hindi
+P0347,Rohan,Mohan,Male,Father,rohan.mohan@example.com,9073822340,,Teacher,"57/34, Cherian Circle, Pune 411014",Pune,English
+P0348,Vedhika,Dhaliwal,Female,Mother,vedhika.dhaliwal@example.com,6023740702,7447932622,Homemaker,"812, Ravi, Pune 411028",Pune,Hindi
+P0349,Vedant,Madan,Male,Father,vedant.madan@example.com,9145941369,,Pharmacist,"98/604, D’Alia Nagar, Pune 411013",Pune,English
+P0350,Samesh,Vala,Male,Father,samesh.vala@example.com,8311400469,9688856968,Software Engineer,"24/157, Kohli Road, Pune 411038",Pune,Marathi
+P0351,Hitesh,Balay,Male,Father,hitesh.balay@example.com,9740636262,,Nurse,"06, Tella, Pune 411041",Pune,Marathi
+P0352,Deepa,Lata,Female,Mother,deepa.lata@example.com,8797764793,6342808005,Driver,"271, Dhingra, Pune 411036",Pune,English
+P0353,Kamala,Lal,Female,Mother,kamala.lal@example.com,9849826451,8406954222,Homemaker,"89/68, Singh Marg, Pune 411037",Pune,English
+P0354,Rishi,Keer,Male,Father,rishi.keer@example.com,6018190570,6646360288,Sales Manager,"705, Murty Chowk, Pimpri-Chinchwad 411060",Pimpri-Chinchwad,English
+P0355,Advaith,Maharaj,Male,Father,advaith.maharaj@example.com,8080642352,8869545770,Bank Officer,"50/73, Ghosh, Pune 411003",Pune,Hindi
+P0356,Diya,Kashyap,Female,Mother,diya.kashyap@example.com,6787888104,8828859907,Government Employee,"170, Bava, Pimpri-Chinchwad 411037",Pimpri-Chinchwad,English
+P0357,Xavier,Lall,Male,Father,xavier.lall@example.com,6841396409,9296219977,Shopkeeper,"66/83, Loke Zila, Pune 411023",Pune,English
+P0358,Henry,Aggarwal,Male,Father,henry.aggarwal@example.com,6973307015,,Lawyer,"23/040, Mittal Path, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,English
+P0359,Upkaar,Wagle,Male,Father,upkaar.wagle@example.com,6241311105,7419602845,Pharmacist,"H.No. 92, Menon Circle, Pune 411031",Pune,English
+P0360,Chaitaly,Kadakia,Female,Mother,chaitaly.kadakia@example.com,6135464669,8738247929,Homemaker,"H.No. 277, Goda, Pune 411016",Pune,English
+P0361,Warhi,Gill,Female,Mother,warhi.gill@example.com,6558461586,6730111895,Pharmacist,"H.No. 177, Krishnan Road, Pune 411011",Pune,Marathi
+P0362,Dalaja,Pingle,Female,Mother,dalaja.pingle@example.com,6932885867,,Government Employee,"29/257, Bhardwaj, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,English
+P0363,Vedhika,Chada,Female,Mother,vedhika.chada@example.com,7471325820,7433680560,Accountant,"21, Kuruvilla Circle, Pune 411025",Pune,English
+P0364,Neel,Om,Male,Father,neel.om@example.com,9716846701,7899528693,Nurse,"60/80, Ghosh Street, Pimpri-Chinchwad 411023",Pimpri-Chinchwad,English
+P0365,Krishna,Grover,Male,Father,krishna.grover@example.com,6334017293,,Sales Manager,"50, Lad Path, Pune 411007",Pune,English
+P0366,Niharika,Lala,Female,Guardian,niharika.lala@example.com,7694006474,,Shopkeeper,"H.No. 31, Amble Street, Pimpri-Chinchwad 411032",Pimpri-Chinchwad,English
+P0367,Chatura,Mitra,Male,Father,chatura.mitra@example.com,9792304272,9048859946,Contractor,"43/21, Mallick Road, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,Hindi
+P0368,Onkar,Randhawa,Male,Father,onkar.randhawa@example.com,7861546694,,Driver,"38/232, Kanda Circle, Pune 411010",Pune,Hindi
+P0369,Yamini,Mital,Female,Mother,yamini.mital@example.com,6737674716,,Driver,"H.No. 122, Dhingra Circle, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,Marathi
+P0370,Yashawini,Ganesh,Female,Mother,yashawini.ganesh@example.com,9958025649,9113890870,Homemaker,"80/73, Kumar Nagar, Pimpri-Chinchwad 411036",Pimpri-Chinchwad,English
+P0371,Faris,Naik,Male,Father,faris.naik@example.com,7323763346,9412606998,Nurse,"03/59, Om Nagar, Pune 411028",Pune,English
+P0372,Timothy,Magar,Male,Father,timothy.magar@example.com,6594569223,,Government Employee,"45/43, Yohannan Ganj, Pune 411029",Pune,English
+P0373,Mohammed,Bala,Male,Father,mohammed.bala@example.com,6866188871,8154484617,Software Engineer,"44, Kala Zila, Pune 411018",Pune,Hindi
+P0374,Vamakshi,Arora,Female,Guardian,vamakshi.arora@example.com,9511959089,,Homemaker,"H.No. 36, Ramaswamy Road, Pune 411003",Pune,English
+P0375,Zarna,Merchant,Female,Mother,zarna.merchant@example.com,6468625746,,Government Employee,"H.No. 784, Lata Nagar, Pune 411032",Pune,English
+P0376,Ranveer,Mander,Male,Father,ranveer.mander@example.com,7717842697,,Farmer,"54, Saha Street, Pune 411052",Pune,English
+P0377,Yachana,Chad,Female,Mother,yachana.chad@example.com,7371844408,8529652179,Shopkeeper,"H.No. 31, Chandran Marg, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,Marathi
+P0378,Darpan,Naik,Male,Father,darpan.naik@example.com,6356311678,,Government Employee,"H.No. 06, Ganguly Nagar, Pune 411012",Pune,English
+P0379,Azad,Chaudhuri,Male,Father,azad.chaudhuri@example.com,8415050225,,Shopkeeper,"H.No. 54, Modi, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,Marathi
+P0380,Bhavya,Chaudhary,Female,Mother,bhavya.chaudhary@example.com,7466840808,6851648910,Accountant,"H.No. 73, Anne Ganj, Pune 411012",Pune,English
+P0381,Harsh,Kulkarni,Male,Father,harsh.kulkarni@example.com,9169312189,,Lawyer,"84/44, Natt Marg, Pune 411019",Pune,English
+P0382,Aahana,Sundaram,Female,Mother,aahana.sundaram@example.com,8014221720,,Sales Manager,"H.No. 062, Chandra Nagar, Pune 411049",Pune,English
+P0383,Nilima,Chokshi,Female,Mother,nilima.chokshi@example.com,6573913806,8578519488,Sales Manager,"325, Bobal Nagar, Pune 411061",Pune,English
+P0384,Sanaya,Dua,Female,Mother,sanaya.dua@example.com,8790410725,,Accountant,"687, Mukhopadhyay Marg, Pune 411027",Pune,English
+P0385,Bishakha,Ratta,Female,Mother,bishakha.ratta@example.com,9285157213,,Doctor,"H.No. 20, Sarma Chowk, Pimpri-Chinchwad 411062",Pimpri-Chinchwad,English
+P0386,Riya,Dasgupta,Female,Guardian,riya.dasgupta@example.com,9545453235,,Homemaker,"H.No. 72, Pall Circle, Pune 411011",Pune,English
+P0387,Ronith,Sridhar,Male,Father,ronith.sridhar@example.com,8286617065,7157762909,Engineer,"77/634, Toor Road, Pune 411002",Pune,Hindi
+P0388,Frado,Bala,Male,Father,frado.bala@example.com,6047307162,6890642340,Shopkeeper,"35/18, Kata Marg, Pune 411021",Pune,Marathi
+P0389,Lucky,Mitter,Male,Father,lucky.mitter@example.com,6016080228,8328391505,Sales Manager,"H.No. 43, Ghosh Ganj, Pune 411010",Pune,Hindi
+P0390,Akshay,Kapadia,Male,Father,akshay.kapadia@example.com,9521647332,8067862536,Contractor,"H.No. 494, Tandon Zila, Pune 411023",Pune,English
+P0391,Gauri,Sur,Female,Guardian,gauri.sur@example.com,7280021128,6106426778,Business Owner,"10, Kalita Zila, Pune 411003",Pune,Hindi
+P0392,Harish,Agarwal,Male,Father,harish.agarwal@example.com,9586521562,9119910531,Homemaker,"46/186, More Marg, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,English
+P0393,Hardik,Palla,Male,Father,hardik.palla@example.com,7862672449,7971003250,Business Owner,"35/492, Misra Marg, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,English
+P0394,Samaksh,Vig,Male,Father,samaksh.vig@example.com,9307944601,,Accountant,"H.No. 547, Chaudhari Chowk, Pune 411005",Pune,English
+P0395,Ronith,Mital,Male,Father,ronith.mital@example.com,9525543022,9587130105,Sales Manager,"102, Vala Street, Pune 411041",Pune,English
+P0396,Parth,Yogi,Male,Father,parth.yogi@example.com,8197180342,,Teacher,"H.No. 882, Konda Circle, Pune 411062",Pune,English
+P0397,Jeremiah,Nagarajan,Male,Father,jeremiah.nagarajan@example.com,9873931245,7852040879,Engineer,"54/914, Prakash Marg, Pune 411016",Pune,Hindi
+P0398,Yashawini,Narula,Female,Mother,yashawini.narula@example.com,6853932666,,Government Employee,"436, Boase Ganj, Pune 411036",Pune,Hindi
+P0399,Jonathan,Raja,Male,Father,jonathan.raja@example.com,6319393613,6067118557,Contractor,"H.No. 91, Venkataraman Path, Pune 411050",Pune,Hindi
+P0400,Aarnav,Bhattacharyya,Male,Father,aarnav.bhattacharyya@example.com,6594578651,7133326486,Business Owner,"771, Shetty Zila, Pune 411022",Pune,Hindi
+P0401,Elijah,Modi,Male,Father,elijah.modi@example.com,7556064553,6762236832,Teacher,"49, Halder Ganj, Pimpri-Chinchwad 411034",Pimpri-Chinchwad,English
+P0402,Reva,Pal,Female,Mother,reva.pal@example.com,8617524429,7661222909,Teacher,"073, Sathe Ganj, Pune 411035",Pune,English
+P0403,Simon,Deshpande,Male,Father,simon.deshpande@example.com,6474838139,8674334753,Software Engineer,"932, Issac Path, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,English
+P0404,Oeshi,D’Alia,Female,Guardian,oeshi.dalia@example.com,9625100623,,Bank Officer,"H.No. 82, Sandal Circle, Pimpri-Chinchwad 411051",Pimpri-Chinchwad,English
+P0405,Nilima,Raghavan,Female,Mother,nilima.raghavan@example.com,9947363502,9565051804,Bank Officer,"89/429, Srinivasan Circle, Pune 411010",Pune,English
+P0406,Girindra,Kota,Male,Father,girindra.kota@example.com,6145354739,6252695486,Doctor,"20, Dhar Street, Pune 411032",Pune,Marathi
+P0407,Anita,Banerjee,Female,Mother,anita.banerjee@example.com,8307617149,,Lawyer,"97/81, Mistry Path, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,English
+P0408,Quincy,Vohra,Male,Father,quincy.vohra@example.com,9315164611,6233350130,Business Owner,"42/103, Shetty Chowk, Pune 411061",Pune,Hindi
+P0409,Vritti,Patla,Female,Guardian,vritti.patla@example.com,8431675946,,Teacher,"27/10, Choudhary Nagar, Pune 411037",Pune,English
+P0410,Oliver,Dasgupta,Male,Father,oliver.dasgupta@example.com,8540199309,9817793935,Bank Officer,"68/350, Arora Road, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,English
+P0411,Zilmil,Bir,Female,Mother,zilmil.bir@example.com,6025864535,,Bank Officer,"524, Sahota Nagar, Pimpri-Chinchwad 411018",Pimpri-Chinchwad,English
+P0412,Aarna,Khalsa,Female,Guardian,aarna.khalsa@example.com,8927262631,,Software Engineer,"48, Nath Road, Pune 411040",Pune,Hindi
+P0413,Abeer,Chad,Male,Father,abeer.chad@example.com,7889708647,8617644426,Architect,"81/34, Swamy Zila, Pune 411008",Pune,English
+P0414,Ikbal,Bhattacharyya,Male,Father,ikbal.bhattacharyya@example.com,7254456577,,Accountant,"493, Sur Street, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,English
+P0415,Girish,Bala,Male,Father,girish.bala@example.com,6738271594,7058439459,Driver,"57/63, Sidhu Ganj, Pune 411051",Pune,English
+P0416,Zaid,Parsa,Male,Father,zaid.parsa@example.com,8368963421,6155718653,Pharmacist,"H.No. 285, Mahal Street, Pimpri-Chinchwad 411060",Pimpri-Chinchwad,English
+P0417,Falguni,Jha,Female,Mother,falguni.jha@example.com,8943674053,9512341425,Shopkeeper,"34/07, Guha Circle, Pune 411056",Pune,English
+P0418,Mitesh,Deep,Male,Father,mitesh.deep@example.com,9630501334,8911002256,Doctor,"H.No. 46, Gour Circle, Pune 411008",Pune,English
+P0419,Hemal,Thaman,Female,Mother,hemal.thaman@example.com,8090691307,,Homemaker,"H.No. 40, Kata Path, Pimpri-Chinchwad 411059",Pimpri-Chinchwad,English
+P0420,Warhi,Jha,Female,Mother,warhi.jha@example.com,7540698001,9818339927,Driver,"H.No. 024, Master Nagar, Pune 411029",Pune,English
+P0421,Logan,Taneja,Male,Father,logan.taneja@example.com,7969430820,,Teacher,"H.No. 397, Boase Road, Pimpri-Chinchwad 411018",Pimpri-Chinchwad,English
+P0422,Nisha,Bajwa,Female,Mother,nisha.bajwa@example.com,7311898007,9006680167,Sales Manager,"H.No. 714, Sha Zila, Pune 411029",Pune,Marathi
+P0423,Anita,Natt,Female,Mother,anita.natt@example.com,9378597908,,Homemaker,"H.No. 49, Gala Road, Pune 411029",Pune,English
+P0424,Eta,Parikh,Female,Mother,eta.parikh@example.com,7333496313,,Homemaker,"41/68, Shere Ganj, Pune 411054",Pune,English
+P0425,Netra,Saraf,Female,Mother,netra.saraf@example.com,9860786398,7557465403,Accountant,"57/29, Palan, Pune 411051",Pune,Marathi
+P0426,Yachana,Menon,Female,Mother,yachana.menon@example.com,6363704171,8147014271,Lawyer,"654, Deo Ganj, Pune 411007",Pune,Hindi
+P0427,Daksha,Natarajan,Female,Mother,daksha.natarajan@example.com,6926333929,,Sales Manager,"H.No. 76, Mammen Nagar, Pune 411012",Pune,English
+P0428,Gaurav,Kulkarni,Male,Father,gaurav.kulkarni@example.com,6714578987,6201183996,Bank Officer,"51, Bora Path, Pune 411044",Pune,Hindi
+P0429,Vrishti,Madan,Female,Mother,vrishti.madan@example.com,6366639291,,Teacher,"78, Kapur Path, Pune 411016",Pune,English
+P0430,Ubika,Dora,Female,Mother,ubika.dora@example.com,6995369346,,Nurse,"H.No. 835, Vohra Nagar, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,English
+P0431,Frado,Sinha,Male,Father,frado.sinha@example.com,8515942712,7705550014,Architect,"73/35, Karan Path, Pune 411002",Pune,Hindi
+P0432,David,Kamdar,Male,Father,david.kamdar@example.com,6065032303,,Driver,"55/902, Dayal Street, Pimpri-Chinchwad 411001",Pimpri-Chinchwad,English
+P0433,Vamakshi,Tara,Female,Mother,vamakshi.tara@example.com,7461907549,,Sales Manager,"56, Pillai Path, Pune 411057",Pune,Hindi
+P0434,Finn,Garg,Male,Father,finn.garg@example.com,8661128466,9555430603,Architect,"72, Venkatesh Zila, Pune 411014",Pune,English
+P0435,Yahvi,Varughese,Female,Mother,yahvi.varughese@example.com,6304490235,8551173226,Homemaker,"H.No. 250, Handa Street, Pimpri-Chinchwad 411058",Pimpri-Chinchwad,English
+P0436,Timothy,Cheema,Male,Father,timothy.cheema@example.com,8507377428,,Engineer,"87, Patil Road, Pune 411034",Pune,English
+P0437,Arya,Bal,Female,Mother,arya.bal@example.com,7840588140,7054196909,Homemaker,"53/97, Chakraborty Marg, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,Hindi
+P0438,Bhavika,Chad,Female,Mother,bhavika.chad@example.com,9443135618,6752202714,Government Employee,"99, Chand Ganj, Pune 411029",Pune,English
+P0439,Hredhaan,Dasgupta,Male,Father,hredhaan.dasgupta@example.com,6390631696,9388282090,Shopkeeper,"H.No. 71, Walla Chowk, Pune 411051",Pune,Hindi
+P0440,Rushil,Pillai,Male,Father,rushil.pillai@example.com,6207889557,7824186682,Contractor,"H.No. 066, Issac Street, Pune 411054",Pune,English
+P0441,Naksh,Mandal,Male,Father,naksh.mandal@example.com,7668418514,,Lawyer,"H.No. 272, Handa Nagar, Pune 411015",Pune,Hindi
+P0442,Jeet,Deep,Male,Father,jeet.deep@example.com,6382630685,8225967700,Driver,"H.No. 70, Seshadri Circle, Pune 411059",Pune,Marathi
+P0443,Warinder,Babu,Male,Father,warinder.babu@example.com,8420735002,7889506368,Farmer,"H.No. 787, Varma Street, Pune 411017",Pune,English
+P0444,Varsha,Nagar,Female,Mother,varsha.nagar@example.com,6057594228,,Farmer,"973, Butala Ganj, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,Hindi
+P0445,Siya,Bora,Female,Mother,siya.bora@example.com,7745041720,8831058812,Nurse,"H.No. 340, Parekh Road, Pune 411022",Pune,English
+P0446,Tarak,Peri,Male,Father,tarak.peri@example.com,6037254530,6024136961,Government Employee,"H.No. 70, Sule Marg, Pune 411059",Pune,Hindi
+P0447,Akshay,Varkey,Male,Father,akshay.varkey@example.com,7329719127,9379772628,Accountant,"64, Walia Zila, Pune 411018",Pune,Hindi
+P0448,Hardik,Batta,Male,Father,hardik.batta@example.com,6997911711,6177750725,Business Owner,"97/62, Sama Path, Pune 411025",Pune,Marathi
+P0449,Champak,Pai,Male,Father,champak.pai@example.com,8599621639,,Homemaker,"H.No. 07, Savant Path, Pune 411045",Pune,English
+P0450,Falan,Ramachandran,Male,Father,falan.ramachandran@example.com,7845867594,,Lawyer,"667, Narayan Road, Pune 411003",Pune,Hindi
+P0451,Amol,Soman,Male,Father,amol.soman@example.com,7620242537,,Lawyer,"28, Baral Street, Pune 411009",Pune,Hindi
+P0452,Frederick,Sundaram,Male,Guardian,frederick.sundaram@example.com,9227194935,6903168709,Pharmacist,"76, Kala Nagar, Pune 411016",Pune,Hindi
+P0453,Jonathan,Doshi,Male,Father,jonathan.doshi@example.com,6422360876,8972417119,Shopkeeper,"767, Sawhney Ganj, Pune 411040",Pune,Marathi
+P0454,Hritik,Munshi,Male,Father,hritik.munshi@example.com,8182471515,6885301069,Business Owner,"H.No. 27, Dhar Chowk, Pune 411039",Pune,Hindi
+P0455,Ekanta,Gopal,Female,Mother,ekanta.gopal@example.com,7670770006,8055588213,Teacher,"41/035, Tandon Zila, Pimpri-Chinchwad 411006",Pimpri-Chinchwad,Hindi
+P0456,Isha,Mohanty,Female,Guardian,isha.mohanty@example.com,9748673277,,Lawyer,"H.No. 68, Varkey Ganj, Pune 411058",Pune,English
+P0457,Abeer,Babu,Male,Father,abeer.babu@example.com,8539555625,6206837305,Accountant,"12/500, Parikh Marg, Pune 411057",Pune,Hindi
+P0458,Devansh,Bala,Male,Father,devansh.bala@example.com,9266183082,,Government Employee,"86/42, Chatterjee Zila, Pune 411033",Pune,English
+P0459,Kashish,Rastogi,Female,Mother,kashish.rastogi@example.com,9354415972,,Engineer,"318, Ratta Nagar, Pune 411037",Pune,English
+P0460,Kala,Som,Female,Guardian,kala.som@example.com,8797295668,7314076956,Homemaker,"H.No. 20, Chandran Marg, Pimpri-Chinchwad 411018",Pimpri-Chinchwad,Marathi
+P0461,Viraj,Sama,Male,Guardian,viraj.sama@example.com,8832086162,,Teacher,"590, Char Marg, Pune 411024",Pune,Hindi
+P0462,Lopa,Ratta,Female,Mother,lopa.ratta@example.com,7154250104,9656886006,Homemaker,"H.No. 577, Karnik Marg, Pune 411027",Pune,English
+P0463,Qabil,Chowdhury,Male,Father,qabil.chowdhury@example.com,9265458312,9986913882,Contractor,"12/629, Reddy Road, Pune 411057",Pune,English
+P0464,Isaiah,Kaur,Male,Father,isaiah.kaur@example.com,7680204362,8384029068,Business Owner,"52/29, Sodhi Nagar, Pune 411053",Pune,Hindi
+P0465,Vrishti,Sule,Female,Mother,vrishti.sule@example.com,6794799409,6904957997,Homemaker,"84/20, Gara Marg, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,English
+P0466,Jatin,Nayar,Male,Father,jatin.nayar@example.com,6270792862,6413615624,Doctor,"H.No. 47, Borra Zila, Pune 411003",Pune,Marathi
+P0467,Frederick,Borah,Male,Father,frederick.borah@example.com,7007850734,,Homemaker,"73/607, Palla Ganj, Pune 411002",Pune,English
+P0468,Elijah,Chakraborty,Male,Father,elijah.chakraborty@example.com,8982813040,9045751204,Sales Manager,"08/33, Deep Ganj, Pune 411047",Pune,English
+P0469,Saanvi,Bhatnagar,Female,Mother,saanvi.bhatnagar@example.com,7464490936,8691610383,Architect,"H.No. 744, Chandra Nagar, Pune 411009",Pune,Hindi
+P0470,Yug,Nadkarni,Male,Father,yug.nadkarni@example.com,7038405210,9314760736,Architect,"940, Mangal Nagar, Pune 411058",Pune,English
+P0471,Yashoda,Karan,Female,Guardian,yashoda.karan@example.com,9961341490,,Pharmacist,"76, Mani Ganj, Pimpri-Chinchwad 411037",Pimpri-Chinchwad,English
+P0472,Amrita,Sankaran,Female,Mother,amrita.sankaran@example.com,9530014051,,Homemaker,"48, Dass Chowk, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,Hindi
+P0473,Aishani,Singhal,Female,Mother,aishani.singhal@example.com,8139430386,6923771658,Bank Officer,"H.No. 92, Sankaran Path, Pimpri-Chinchwad 411008",Pimpri-Chinchwad,English
+P0474,Adweta,Seshadri,Female,Mother,adweta.seshadri@example.com,8145775409,7592401418,Lawyer,"954, Natarajan Zila, Pune 411062",Pune,English
+P0475,Bahadurjit,Lala,Male,Father,bahadurjit.lala@example.com,8112878976,,Homemaker,"10, Kohli Street, Pune 411027",Pune,English
+P0476,Amaira,Goswami,Female,Mother,amaira.goswami@example.com,6369893722,,Contractor,"H.No. 166, Lad Road, Pune 411029",Pune,English
+P0477,Tanish,Gill,Male,Father,tanish.gill@example.com,9708406021,6912667105,Homemaker,"H.No. 394, Rai Nagar, Pune 411061",Pune,Marathi
+P0478,Abeer,Wason,Male,Father,abeer.wason@example.com,6223222362,6711391161,Accountant,"19/325, Devi Circle, Pune 411027",Pune,Marathi
+P0479,Chakradev,Naidu,Male,Father,chakradev.naidu@example.com,8367113965,,Government Employee,"83, Merchant, Pune 411048",Pune,Hindi
+P0480,Vasana,Rai,Female,Mother,vasana.rai@example.com,8033854211,,Teacher,"95, Kala, Pune 411027",Pune,Hindi
+P0481,Ishita,Batra,Female,Mother,ishita.batra@example.com,7082898777,6748228951,Homemaker,"16/108, Nadkarni, Pune 411006",Pune,Marathi
+P0482,Dalbir,Tandon,Male,Father,dalbir.tandon@example.com,9809219363,6721650689,Pharmacist,"H.No. 85, Basak Marg, Pimpri-Chinchwad 411006",Pimpri-Chinchwad,Hindi
+P0483,Falguni,Gill,Female,Mother,falguni.gill@example.com,8654685316,,Homemaker,"704, Dua Nagar, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,English
+P0484,Kabir,Lad,Male,Father,kabir.lad@example.com,6125044708,6247790241,Doctor,"H.No. 14, Pandit, Pune 411046",Pune,English
+P0485,Lakshmi,Nayar,Female,Mother,lakshmi.nayar@example.com,8739360783,6103148623,Lawyer,"H.No. 330, Dugar Ganj, Pimpri-Chinchwad 411011",Pimpri-Chinchwad,English
+P0486,Urmi,Goda,Female,Mother,urmi.goda@example.com,7721960489,,Homemaker,"97/579, Khatri Chowk, Pune 411059",Pune,English
+P0487,Dalbir,Choudhury,Male,Father,dalbir.choudhury@example.com,7305792810,,Bank Officer,"521, Barad Chowk, Pune 411011",Pune,Marathi
+P0488,Sanaya,Pandya,Female,Mother,sanaya.pandya@example.com,8873305610,,Architect,"H.No. 94, Cheema, Pune 411044",Pune,English
+P0489,Balvan,Ramanathan,Male,Father,balvan.ramanathan@example.com,6194997267,,Contractor,"93/75, Setty Marg, Pune 411026",Pune,English
+P0490,Warda,Loyal,Female,Mother,warda.loyal@example.com,9255149334,,Driver,"H.No. 718, Chakrabarti Nagar, Pune 411001",Pune,Hindi
+P0491,Jacob,Bhardwaj,Male,Father,jacob.bhardwaj@example.com,7403694075,7299640473,Teacher,"H.No. 404, Korpal Street, Pune 411038",Pune,English
+P0492,Rohan,Dash,Male,Father,rohan.dash@example.com,7676369529,,Contractor,"H.No. 71, Jhaveri Path, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,Hindi
+P0493,Faraj,Keer,Male,Father,faraj.keer@example.com,7526591945,7599711133,Engineer,"47/44, Suresh Path, Pune 411039",Pune,Marathi
+P0494,Azaan,Sani,Male,Father,azaan.sani@example.com,9547588992,,Doctor,"29, Dutta Chowk, Pune 411040",Pune,English
+P0495,Neelima,Vasa,Female,Mother,neelima.vasa@example.com,7153865607,9035608210,Homemaker,"86/150, Sagar Circle, Pune 411029",Pune,English
+P0496,Ekanta,Sathe,Female,Mother,ekanta.sathe@example.com,6097374546,,Nurse,"H.No. 96, Mangal Path, Pune 411045",Pune,Marathi
+P0497,Girik,Shenoy,Male,Father,girik.shenoy@example.com,6956092410,,Farmer,"12/591, Behl Ganj, Pune 411019",Pune,English
+P0498,Gauri,Chakrabarti,Female,Mother,gauri.chakrabarti@example.com,7226882131,7270574034,Sales Manager,"34/88, Bhattacharyya Path, Pune 411028",Pune,Marathi
+P0499,Omkaar,Upadhyay,Male,Father,omkaar.upadhyay@example.com,6211544512,,Sales Manager,"995, Balasubramanian Chowk, Pimpri-Chinchwad 411040",Pimpri-Chinchwad,English
+P0500,Bahadurjit,Dada,Male,Father,bahadurjit.dada@example.com,6103116947,6184472943,Pharmacist,"49/635, Pingle Path, Pune 411026",Pune,Hindi
+P0501,Luke,Nori,Male,Father,luke.nori@example.com,7050272577,,Teacher,"H.No. 02, Nagar Path, Pimpri-Chinchwad 411056",Pimpri-Chinchwad,Marathi
+P0502,Triya,Upadhyay,Female,Mother,triya.upadhyay@example.com,6270278116,,Business Owner,"52/457, Gala Ganj, Pune 411021",Pune,English
+P0503,Yahvi,Kumer,Female,Mother,yahvi.kumer@example.com,6520020906,,Shopkeeper,"53/130, Uppal Circle, Pune 411022",Pune,Marathi
+P0504,Garima,Brar,Female,Mother,garima.brar@example.com,8474486568,7671313444,Sales Manager,"H.No. 316, Patla Zila, Pune 411004",Pune,English
+P0505,Dalaja,Vohra,Female,Mother,dalaja.vohra@example.com,7952644270,,Sales Manager,"69/41, Mani Ganj, Pune 411060",Pune,Hindi
+P0506,Madhav,Sachdeva,Male,Father,madhav.sachdeva@example.com,6780151422,8948895925,Driver,"H.No. 01, Sama Zila, Pune 411042",Pune,English
+P0507,Lakshit,Narula,Male,Father,lakshit.narula@example.com,6158068792,7045090253,Lawyer,"50/25, Deo, Pune 411007",Pune,Hindi
+P0508,Nitara,Ramanathan,Female,Mother,nitara.ramanathan@example.com,6329292992,,Sales Manager,"H.No. 554, Sama Chowk, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,English
+P0509,Pranav,Khare,Male,Father,pranav.khare@example.com,7502218056,6876881469,Nurse,"83/51, Palan Nagar, Pune 411047",Pune,English
+P0510,Lavanya,Sinha,Female,Mother,lavanya.sinha@example.com,6615011657,8277107310,Software Engineer,"33/256, Chandran Chowk, Pune 411008",Pune,English
+P0511,Falguni,Lad,Female,Mother,falguni.lad@example.com,8174837473,,Doctor,"05/27, Shetty Zila, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,English
+P0512,Kalpit,Jhaveri,Male,Father,kalpit.jhaveri@example.com,7755087033,,Government Employee,"H.No. 457, Prashad Chowk, Pimpri-Chinchwad 411018",Pimpri-Chinchwad,English
+P0513,Kala,Srinivas,Female,Mother,kala.srinivas@example.com,6351676147,9259050257,Driver,"21/652, Verma Marg, Pune 411051",Pune,Hindi
+P0514,Pooja,Amble,Female,Guardian,pooja.amble@example.com,6959840024,,Shopkeeper,"00/24, Srinivas Ganj, Pimpri-Chinchwad 411025",Pimpri-Chinchwad,English
+P0515,Maanav,Misra,Male,Father,maanav.misra@example.com,9869152792,9025787190,Government Employee,"34/540, Kulkarni Chowk, Pune 411006",Pune,English
+P0516,Hitesh,Dube,Male,Father,hitesh.dube@example.com,6743157750,,Contractor,"99/27, Nadkarni Circle, Pune 411013",Pune,English
+P0517,Farhan,Deo,Male,Father,farhan.deo@example.com,6815574320,8397470619,Driver,"H.No. 497, Vora, Pune 411062",Pune,English
+P0518,Umang,Parekh,Male,Father,umang.parekh@example.com,7359243289,9563369726,Driver,"57, Acharya Nagar, Pune 411060",Pune,Marathi
+P0519,Wridesh,Loke,Male,Guardian,wridesh.loke@example.com,7294618968,,Bank Officer,"07/250, Chander Zila, Pune 411059",Pune,English
+P0520,Jagat,Saha,Male,Father,jagat.saha@example.com,8821250600,7543487348,Farmer,"73/21, Mittal Ganj, Pimpri-Chinchwad 411036",Pimpri-Chinchwad,English
+P0521,Panini,Sinha,Female,Mother,panini.sinha2@example.com,8536139542,7410366830,Pharmacist,"H.No. 617, Sane Zila, Pimpri-Chinchwad 411028",Pimpri-Chinchwad,Marathi
+P0522,Advay,Sarma,Male,Father,advay.sarma@example.com,7925739149,,Government Employee,"H.No. 97, Pai Road, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,Hindi
+P0523,Sanaya,Bhagat,Female,Mother,sanaya.bhagat@example.com,8975441257,9964016682,Doctor,"H.No. 818, Walia Zila, Pune 411055",Pune,Hindi
+P0524,Ekta,Deshpande,Female,Mother,ekta.deshpande@example.com,8908969589,,Farmer,"54, Kuruvilla Ganj, Pune 411021",Pune,English
+P0525,Hredhaan,Keer,Male,Father,hredhaan.keer@example.com,7167305336,,Farmer,"H.No. 56, Mital, Pune 411055",Pune,Hindi
+P0526,Pratyush,Radhakrishnan,Male,Father,pratyush.radhakrishnan@example.com,8466090651,6097827131,Farmer,"H.No. 34, Cherian Marg, Pune 411009",Pune,English
+P0527,Hardik,Rajagopalan,Male,Father,hardik.rajagopalan@example.com,8316492702,,Lawyer,"770, Dasgupta Nagar, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0528,Shravya,Gole,Female,Mother,shravya.gole@example.com,9329497463,7855827614,Software Engineer,"81, Parsa Chowk, Pune 411003",Pune,English
+P0529,Avi,Saha,Male,Father,avi.saha@example.com,6025579239,9081475499,Doctor,"H.No. 448, Morar Zila, Pune 411052",Pune,English
+P0530,Omkaar,Koshy,Male,Father,omkaar.koshy@example.com,7488029361,6079036412,Business Owner,"526, Kalita Path, Pune 411061",Pune,Hindi
+P0531,Ladli,Panchal,Female,Mother,ladli.panchal@example.com,7772121691,8926775522,Doctor,"H.No. 710, Pandit, Pimpri-Chinchwad 411032",Pimpri-Chinchwad,Hindi
+P0532,Dayita,Nanda,Female,Mother,dayita.nanda2@example.com,7387418583,9024618121,Business Owner,"25/105, Setty, Pune 411049",Pune,Marathi
+P0533,Hardik,Madan,Male,Father,hardik.madan@example.com,8726126269,8346312190,Accountant,"77/43, Varghese Street, Pune 411035",Pune,English
+P0534,William,Modi,Male,Father,william.modi@example.com,7644835505,7376176836,Government Employee,"036, Tata Street, Pimpri-Chinchwad 411056",Pimpri-Chinchwad,English
+P0535,Theodore,Bawa,Male,Father,theodore.bawa@example.com,8355912388,7213401075,Shopkeeper,"66/34, Garde Marg, Pimpri-Chinchwad 411035",Pimpri-Chinchwad,Marathi
+P0536,Charles,Bala,Male,Father,charles.bala@example.com,7065553453,,Lawyer,"19, Babu Nagar, Pune 411024",Pune,English
+P0537,Ekavir,Shah,Male,Father,ekavir.shah@example.com,6154584778,,Driver,"52/21, Rajan Ganj, Pune 411057",Pune,English
+P0538,Devika,Pathak,Female,Mother,devika.pathak@example.com,8242913790,9853758071,Teacher,"58/08, Mahajan Path, Pune 411030",Pune,English
+P0539,Bhavini,Babu,Female,Mother,bhavini.babu@example.com,6086465664,8291151691,Accountant,"H.No. 44, Bahri Circle, Pune 411045",Pune,Marathi
+P0540,Alka,Badal,Female,Mother,alka.badal@example.com,8177395871,9798571867,Homemaker,"023, Dubey Road, Pune 411021",Pune,English
+P0541,Triya,Din,Female,Mother,triya.din@example.com,7350897135,8511075095,Shopkeeper,"H.No. 102, Sem Path, Pune 411055",Pune,Marathi
+P0542,Naveen,Thakur,Male,Father,naveen.thakur@example.com,7820473396,,Lawyer,"77/17, Dass Chowk, Pune 411006",Pune,English
+P0543,Aarnav,Bhatnagar,Male,Father,aarnav.bhatnagar@example.com,6946196840,8014613470,Business Owner,"909, Bajaj Ganj, Pune 411044",Pune,Hindi
+P0544,Ansh,Kapoor,Male,Father,ansh.kapoor@example.com,8710872305,7461659931,Lawyer,"H.No. 733, Batta Marg, Pune 411046",Pune,English
+P0545,Ekansh,Kale,Male,Father,ekansh.kale@example.com,7569995899,,Farmer,"959, Setty Chowk, Pune 411061",Pune,Hindi
+P0546,Reyansh,Konda,Male,Father,reyansh.konda@example.com,9674993806,7039141903,Software Engineer,"H.No. 787, Setty Marg, Pune 411024",Pune,Hindi
+P0547,Joshua,Bains,Male,Father,joshua.bains@example.com,9043013927,,Bank Officer,"H.No. 21, Prashad Street, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,Hindi
+P0548,Aarnav,Baral,Male,Father,aarnav.baral@example.com,7782292173,,Software Engineer,"854, Tailor Ganj, Pune 411038",Pune,English
+P0549,Laksh,Bora,Male,Father,laksh.bora@example.com,8808716216,7473903178,Farmer,"21/29, Deol Marg, Pimpri-Chinchwad 411056",Pimpri-Chinchwad,Hindi
+P0550,Girish,Ram,Male,Father,girish.ram@example.com,8291510969,7617968340,Architect,"H.No. 896, Din Nagar, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,English
+P0551,Jack,Kanda,Male,Father,jack.kanda@example.com,6098574247,,Business Owner,"503, Tank Street, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0552,Upasna,Iyengar,Female,Mother,upasna.iyengar@example.com,9887652743,8324479609,Farmer,"592, Chaudry Circle, Pune 411042",Pune,Hindi
+P0553,Jeremiah,Kala,Male,Father,jeremiah.kala@example.com,6358990416,,Homemaker,"520, Joshi Nagar, Pune 411060",Pune,English
+P0554,Azad,Behl,Male,Father,azad.behl@example.com,6433003415,8071711142,Software Engineer,"03/10, Karpe Circle, Pune 411039",Pune,English
+P0555,Onveer,Mangal,Male,Father,onveer.mangal@example.com,8867220156,7180169128,Business Owner,"H.No. 56, Patla Marg, Pune 411016",Pune,English
+P0556,Aarav,Mall,Male,Father,aarav.mall@example.com,8658452361,6720634969,Doctor,"04, Bedi Nagar, Pimpri-Chinchwad 411052",Pimpri-Chinchwad,English
+P0557,Sudiksha,Kant,Female,Mother,sudiksha.kant@example.com,8121823199,8547316456,Business Owner,"106, Sheth Road, Pune 411036",Pune,English
+P0558,Hamsini,Bhakta,Female,Mother,hamsini.bhakta@example.com,6191491180,9904831276,Homemaker,"43/85, Din Street, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,English
+P0559,Harish,Cherian,Male,Father,harish.cherian@example.com,9254799968,,Nurse,"10, Merchant Ganj, Pune 411055",Pune,English
+P0560,Eesha,Din,Female,Mother,eesha.din@example.com,6813692862,7378553466,Doctor,"07, Ramakrishnan Road, Pimpri-Chinchwad 411001",Pimpri-Chinchwad,Marathi
+P0561,Sarthak,Basu,Male,Father,sarthak.basu@example.com,9830662968,8392492516,Farmer,"64/04, Khare Marg, Pune 411044",Pune,Hindi
+P0562,Samesh,Hayre,Male,Father,samesh.hayre@example.com,8995646979,6457958505,Bank Officer,"167, Bakshi Ganj, Pimpri-Chinchwad 411037",Pimpri-Chinchwad,English
+P0563,Neel,Virk,Male,Father,neel.virk@example.com,7052899344,6698853936,Business Owner,"H.No. 74, Bandi, Pune 411022",Pune,English
+P0564,Christopher,Thaman,Male,Father,christopher.thaman@example.com,7150044794,6457212265,Government Employee,"55/32, Nadig Nagar, Pimpri-Chinchwad 411011",Pimpri-Chinchwad,English
+P0565,Caleb,Choudhry,Male,Father,caleb.choudhry@example.com,6767285996,6548839545,Government Employee,"H.No. 57, Palan Path, Pimpri-Chinchwad 411051",Pimpri-Chinchwad,Hindi
+P0566,Pranav,Suresh,Male,Father,pranav.suresh@example.com,6927649641,7119675714,Accountant,"H.No. 820, Dhillon Zila, Pune 411004",Pune,English
+P0567,Kala,Memon,Female,Mother,kala.memon@example.com,9047987640,,Software Engineer,"H.No. 41, Rana Marg, Pune 411022",Pune,English
+P0568,Advay,Thaker,Male,Father,advay.thaker@example.com,9218223930,,Driver,"511, Dugar Chowk, Pimpri-Chinchwad 411024",Pimpri-Chinchwad,Hindi
+P0569,Chakrika,Pingle,Female,Mother,chakrika.pingle@example.com,6999198189,9952521895,Architect,"79, Rege, Pune 411049",Pune,Hindi
+P0570,Urmi,Hayer,Female,Mother,urmi.hayer@example.com,6347788954,,Homemaker,"06/132, Saxena Nagar, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,Marathi
+P0571,Charles,Mani,Male,Father,charles.mani@example.com,8519417483,6890493700,Sales Manager,"831, Lala Path, Pune 411043",Pune,English
+P0572,Ikbal,Dave,Male,Father,ikbal.dave@example.com,8935954467,,Homemaker,"H.No. 67, Prabhakar Marg, Pune 411058",Pune,English
+P0573,Gautam,Mohanty,Male,Guardian,gautam.mohanty@example.com,7824602102,,Driver,"30, Vora Path, Pune 411045",Pune,English
+P0574,Sara,Radhakrishnan,Female,Guardian,sara.radhakrishnan@example.com,9274493015,7319833700,Homemaker,"36, Rajan Road, Pune 411047",Pune,English
+P0575,Andrew,Subramanian,Male,Father,andrew.subramanian@example.com,8681292025,8066023696,Shopkeeper,"74/18, Pillai Ganj, Pune 411005",Pune,Hindi
+P0576,Dalbir,Varty,Male,Father,dalbir.varty@example.com,7253766353,,Farmer,"02/627, Saxena Street, Pune 411050",Pune,English
+P0577,Anika,Parsa,Female,Mother,anika.parsa@example.com,6952637410,7706742711,Government Employee,"85/550, Sachdeva, Pimpri-Chinchwad 411025",Pimpri-Chinchwad,Marathi
+P0578,Irya,Aurora,Female,Mother,irya.aurora@example.com,7913257278,9092218815,Sales Manager,"584, Narayanan, Pune 411049",Pune,English
+P0579,Nitesh,Dani,Male,Father,nitesh.dani@example.com,7847028392,,Sales Manager,"683, Balakrishnan Street, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0580,Vedhika,Das,Female,Mother,vedhika.das@example.com,7519131537,,Pharmacist,"H.No. 22, Bail Street, Pune 411034",Pune,English
+P0581,Hitesh,Parmer,Male,Guardian,hitesh.parmer@example.com,8778377701,,Business Owner,"083, Menon Nagar, Pune 411024",Pune,English
+P0582,Tristan,Sundaram,Male,Father,tristan.sundaram@example.com,7231654785,,Doctor,"H.No. 735, Sodhi Chowk, Pune 411053",Pune,English
+P0583,Raghav,Oak,Male,Father,raghav.oak@example.com,6090972766,,Engineer,"486, Kashyap Ganj, Pune 411053",Pune,English
+P0584,Ekanta,Gaba,Female,Mother,ekanta.gaba@example.com,8308217099,,Engineer,"74/70, Shankar Zila, Pune 411047",Pune,English
+P0585,Amruta,Prashad,Female,Mother,amruta.prashad@example.com,7107570899,,Homemaker,"41/75, Dua Marg, Pune 411029",Pune,English
+P0586,Pooja,Ratti,Female,Mother,pooja.ratti@example.com,7959304147,8505868248,Shopkeeper,"13/528, Gola Circle, Pune 411054",Pune,English
+P0587,Abeer,Chokshi,Male,Father,abeer.chokshi@example.com,8828134156,9025290553,Bank Officer,"H.No. 37, Parmar Ganj, Pune 411015",Pune,Hindi
+P0588,Jyoti,Date,Female,Guardian,jyoti.date@example.com,8440511512,6851557252,Homemaker,"250, Swamy Zila, Pune 411014",Pune,Hindi
+P0589,Wriddhish,Pillai,Male,Father,wriddhish.pillai@example.com,9780071888,,Business Owner,"31/572, Pant Path, Pune 411009",Pune,Hindi
+P0590,Chanakya,Lala,Male,Father,chanakya.lala@example.com,7108547724,,Teacher,"95/58, Master Chowk, Pune 411035",Pune,English
+P0591,Bimala,Kashyap,Female,Mother,bimala.kashyap@example.com,9410095949,8758518239,Doctor,"74/24, Narain Street, Pune 411025",Pune,Hindi
+P0592,Jasmit,Parmar,Female,Mother,jasmit.parmar@example.com,8811341987,6580438323,Shopkeeper,"40/71, Balakrishnan Circle, Pune 411049",Pune,English
+P0593,Gagan,Sankaran,Male,Father,gagan.sankaran@example.com,7978580602,7707434705,Teacher,"H.No. 53, Yohannan Road, Pune 411053",Pune,Hindi
+P0594,Krish,Kibe,Male,Father,krish.kibe@example.com,7487932047,8779669862,Farmer,"493, Sengupta Circle, Pune 411012",Pune,English
+P0595,Qabil,Raja,Male,Father,qabil.raja@example.com,7107035708,8231818206,Nurse,"35/108, Madan Marg, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,Hindi
+P0596,Hardik,Ravel,Male,Father,hardik.ravel@example.com,8978995924,7915642399,Software Engineer,"64/90, Sama Nagar, Pune 411026",Pune,English
+P0597,Omisha,Das,Female,Guardian,omisha.das@example.com,9169927965,8016524533,Driver,"H.No. 074, Raju Chowk, Pune 411002",Pune,Hindi
+P0598,Rachit,Agarwal,Male,Father,rachit.agarwal@example.com,6081017469,9967510801,Contractor,"55/864, Ben Marg, Pune 411025",Pune,English
+P0599,Ishani,Kant,Female,Mother,ishani.kant@example.com,9614160302,,Bank Officer,"41, Zachariah Zila, Pune 411054",Pune,English
+P0600,Irya,Biswas,Female,Mother,irya.biswas@example.com,8556218549,,Bank Officer,"28, Minhas, Pune 411010",Pune,English
+P0601,Chakradhar,Thakur,Male,Father,chakradhar.thakur@example.com,8452129832,8574135035,Architect,"11/871, Thakkar Road, Pune 411060",Pune,Hindi
+P0602,Shaurya,Setty,Male,Father,shaurya.setty@example.com,7811771954,9535464115,Driver,"851, Jani Ganj, Pune 411060",Pune,English
+P0603,Isaiah,Patil,Male,Father,isaiah.patil@example.com,8453342575,6711120203,Business Owner,"74, Solanki Nagar, Pune 411057",Pune,English
+P0604,Harini,Gour,Female,Mother,harini.gour@example.com,6951305280,,Homemaker,"H.No. 393, Dugar Ganj, Pune 411019",Pune,English
+P0605,Azaan,Gade,Male,Father,azaan.gade@example.com,9144175554,9761157691,Sales Manager,"06/17, Dugal Ganj, Pune 411045",Pune,English
+P0606,Vivaan,Khanna,Male,Father,vivaan.khanna@example.com,7576766148,,Doctor,"251, Kala, Pune 411047",Pune,Hindi
+P0607,Devansh,Doctor,Male,Father,devansh.doctor@example.com,9729870661,8926663193,Doctor,"823, Parmer Zila, Pune 411027",Pune,Hindi
+P0608,Harita,Sule,Female,Mother,harita.sule@example.com,7992885099,,Bank Officer,"H.No. 493, Kalla Ganj, Pimpri-Chinchwad 411062",Pimpri-Chinchwad,Hindi
+P0609,Samesh,Bal,Male,Father,samesh.bal@example.com,8602476394,6425776438,Nurse,"04, Narayanan Nagar, Pune 411028",Pune,Hindi
+P0610,Yatin,Samra,Male,Father,yatin.samra@example.com,9068174305,9253306668,Software Engineer,"062, Brahmbhatt Circle, Pune 411038",Pune,English
+P0611,Banjeet,Sundaram,Male,Father,banjeet.sundaram@example.com,8628072901,8743926739,Homemaker,"H.No. 099, Ramanathan Circle, Pune 411034",Pune,Hindi
+P0612,Yutika,Sood,Female,Mother,yutika.sood@example.com,7999481457,,Contractor,"H.No. 184, Sen Nagar, Pune 411034",Pune,English
+P0613,Faraj,Sharaf,Male,Father,faraj.sharaf@example.com,8524375170,7266495147,Contractor,"95/50, Dara Marg, Pune 411052",Pune,Hindi
+P0614,Pooja,Lanka,Female,Mother,pooja.lanka@example.com,7939510680,9345882779,Homemaker,"H.No. 43, Sampath Street, Pune 411012",Pune,English
+P0615,Neel,Patla,Male,Father,neel.patla@example.com,9739728676,,Nurse,"H.No. 45, Doshi Chowk, Pimpri-Chinchwad 411042",Pimpri-Chinchwad,English
+P0616,Ojasvi,Konda,Female,Mother,ojasvi.konda@example.com,6470097382,,Software Engineer,"93/427, Nagy Road, Pune 411005",Pune,English
+P0617,Yamini,Buch,Female,Mother,yamini.buch@example.com,8212966235,,Homemaker,"61/42, Kunda Nagar, Pune 411016",Pune,English
+P0618,Veda,Desai,Female,Mother,veda.desai@example.com,9998895843,6013439014,Pharmacist,"24/439, Dugar Path, Pimpri-Chinchwad 411013",Pimpri-Chinchwad,English
+P0619,Viraj,Date,Male,Father,viraj.date@example.com,8318837190,9937029367,Farmer,"H.No. 365, Grover Nagar, Pune 411047",Pune,Marathi
+P0620,Damyanti,Magar,Female,Mother,damyanti.magar@example.com,8945484603,,Pharmacist,"054, Sur Marg, Pune 411061",Pune,English
+P0621,Rachit,Sandal,Male,Father,rachit.sandal@example.com,6701441950,9744063769,Shopkeeper,"889, Pall Nagar, Pimpri-Chinchwad 411003",Pimpri-Chinchwad,English
+P0622,Diya,Biswas,Female,Mother,diya.biswas@example.com,8899462757,,Shopkeeper,"564, Ganesan Ganj, Pune 411027",Pune,English
+P0623,Warinder,Sawhney,Male,Father,warinder.sawhney@example.com,8201869902,,Architect,"121, Chopra Zila, Pune 411038",Pune,Hindi
+P0624,Amruta,Gera,Female,Mother,amruta.gera@example.com,7395942093,,Engineer,"H.No. 791, Karpe Zila, Pune 411012",Pune,Marathi
+P0625,Ayush,Sarkar,Male,Father,ayush.sarkar@example.com,9341086337,,Driver,"H.No. 36, Trivedi Ganj, Pune 411040",Pune,English
+P0626,Lucky,Upadhyay,Male,Father,lucky.upadhyay@example.com,7385754693,6704801388,Doctor,"91/49, Shenoy Chowk, Pune 411035",Pune,Hindi
+P0627,Dakshesh,Date,Male,Father,dakshesh.date@example.com,8557965664,,Engineer,"23, Dara Nagar, Pune 411060",Pune,Hindi
+P0628,Gauri,Handa,Female,Mother,gauri.handa@example.com,7298685720,6941952047,Nurse,"22, Ghosh Path, Pimpri-Chinchwad 411028",Pimpri-Chinchwad,English
+P0629,Panini,Vora,Female,Mother,panini.vora@example.com,9871123681,8037751432,Homemaker,"71, Kadakia Chowk, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,English
+P0630,Hredhaan,Parmer,Male,Father,hredhaan.parmer@example.com,9355912048,7136298344,Teacher,"H.No. 61, Maharaj Zila, Pune 411013",Pune,English
+P0631,Chandran,Chopra,Male,Father,chandran.chopra@example.com,9078247757,,Bank Officer,"83, Gala Zila, Pune 411041",Pune,English
+P0632,Yoshita,Dugar,Female,Mother,yoshita.dugar@example.com,8964839846,,Architect,"14/158, Chopra Zila, Pune 411029",Pune,English
+P0633,Indali,Gera,Female,Mother,indali.gera@example.com,8532599948,,Doctor,"69/05, Dara Path, Pune 411054",Pune,Marathi
+P0634,Idika,Chaudhary,Female,Mother,idika.chaudhary@example.com,6253051154,,Homemaker,"36/17, Chacko Marg, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,English
+P0635,Ekani,Bobal,Female,Mother,ekani.bobal@example.com,6708739639,,Homemaker,"85/034, Chandra Path, Pimpri-Chinchwad 411054",Pimpri-Chinchwad,English
+P0636,Yahvi,Mitter,Female,Mother,yahvi.mitter@example.com,8408017457,8820030815,Doctor,"668, Chakraborty Ganj, Pune 411025",Pune,Hindi
+P0637,Kashvi,Ahluwalia,Female,Mother,kashvi.ahluwalia@example.com,7629635786,9614564578,Sales Manager,"44/64, Chadha Zila, Pune 411007",Pune,Hindi
+P0638,Parth,Malhotra,Male,Father,parth.malhotra@example.com,8089751429,8349466829,Government Employee,"H.No. 259, Varghese Chowk, Pimpri-Chinchwad 411049",Pimpri-Chinchwad,English
+P0639,Dakshesh,Ratta,Male,Father,dakshesh.ratta@example.com,6153458619,8972688142,Pharmacist,"H.No. 660, Walla Zila, Pune 411016",Pune,Hindi
+P0640,Kamala,Bhatti,Female,Mother,kamala.bhatti@example.com,7467793375,,Homemaker,"58, Sampath Marg, Pune 411014",Pune,English
+P0641,Pushti,Bassi,Female,Mother,pushti.bassi@example.com,7733036415,9130440337,Homemaker,"H.No. 324, Jaggi, Pimpri-Chinchwad 411052",Pimpri-Chinchwad,Hindi
+P0642,Manan,Sami,Male,Father,manan.sami@example.com,7332049496,,Software Engineer,"11, Nagy Zila, Pune 411016",Pune,English
+P0643,Ryan,Vasa,Male,Father,ryan.vasa@example.com,9158691666,,Sales Manager,"32, Mukhopadhyay Zila, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,Marathi
+P0644,Peter,Doshi,Male,Father,peter.doshi@example.com,9669448580,8740655368,Software Engineer,"39, Kohli Chowk, Pune 411024",Pune,Hindi
+P0645,Onveer,Sawhney,Male,Father,onveer.sawhney@example.com,7254819696,8592907901,Lawyer,"H.No. 03, Saha, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,English
+P0646,Januja,Goswami,Female,Mother,januja.goswami@example.com,7095363951,7023625244,Engineer,"65/33, Minhas, Pune 411034",Pune,Hindi
+P0647,Ijaya,Pandey,Female,Mother,ijaya.pandey@example.com,8830043136,,Homemaker,"53/95, Dora Chowk, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,Hindi
+P0648,Dhruv,Rai,Male,Father,dhruv.rai@example.com,6303860191,,Doctor,"328, Sant Circle, Pune 411058",Pune,English
+P0649,Oliver,Buch,Male,Father,oliver.buch@example.com,8333242070,7132952342,Nurse,"H.No. 508, Banik Street, Pimpri-Chinchwad 411035",Pimpri-Chinchwad,English
+P0650,Dipta,Parikh,Female,Mother,dipta.parikh@example.com,7017201047,,Architect,"H.No. 77, Sane Ganj, Pune 411002",Pune,English
+P0651,Netra,Sabharwal,Female,Mother,netra.sabharwal@example.com,7877686400,6919910645,Homemaker,"17/028, Master, Pune 411006",Pune,Hindi
+P0652,Yauvani,Goel,Female,Mother,yauvani.goel@example.com,9945430541,6542103889,Driver,"249, Johal Road, Pune 411028",Pune,English
+P0653,Isaac,Bera,Male,Father,isaac.bera@example.com,6977682402,,Bank Officer,"64/211, Misra Circle, Pimpri-Chinchwad 411025",Pimpri-Chinchwad,English
+P0654,Upadhriti,Savant,Female,Mother,upadhriti.savant@example.com,9882262994,,Homemaker,"H.No. 546, Bhakta Path, Pune 411051",Pune,English
+P0655,Sanaya,Saha,Female,Guardian,sanaya.saha@example.com,8908295193,7384075452,Nurse,"78/158, Nadkarni Road, Pune 411029",Pune,English
+P0656,Janya,Panchal,Female,Mother,janya.panchal@example.com,6423592438,7853286801,Homemaker,"477, Golla, Pune 411060",Pune,Hindi
+P0657,Kai,Ravi,Male,Father,kai.ravi@example.com,9238093228,,Pharmacist,"80/314, Balay Nagar, Pimpri-Chinchwad 411058",Pimpri-Chinchwad,English
+P0658,Brinda,Cheema,Female,Mother,brinda.cheema@example.com,8907602865,7688726336,Homemaker,"414, Vaidya Marg, Pimpri-Chinchwad 411016",Pimpri-Chinchwad,English
+P0659,Fitan,Mohanty,Male,Father,fitan.mohanty@example.com,9291471040,9635084393,Sales Manager,"156, Bala Street, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,English
+P0660,Jacob,Munshi,Male,Father,jacob.munshi@example.com,6967058715,7416245130,Business Owner,"86/26, Palla Path, Pimpri-Chinchwad 411015",Pimpri-Chinchwad,English
+P0661,Amol,Madan,Male,Father,amol.madan@example.com,7563986537,8677536616,Doctor,"13/06, Rana Zila, Pune 411057",Pune,English
+P0662,Eshana,Sachar,Female,Mother,eshana.sachar@example.com,7291172006,6521985801,Nurse,"455, Sethi Street, Pimpri-Chinchwad 411005",Pimpri-Chinchwad,English
+P0663,Vinaya,Om,Female,Mother,vinaya.om@example.com,6711801301,,Homemaker,"163, Kurian Path, Pune 411003",Pune,Hindi
+P0664,Krisha,Kant,Female,Mother,krisha.kant@example.com,7704321698,9435494903,Driver,"H.No. 550, Sibal Circle, Pune 411005",Pune,English
+P0665,Sarthak,Rao,Male,Father,sarthak.rao@example.com,7237140662,,Driver,"318, Dutt Chowk, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,Marathi
+P0666,Nidhi,Dugar,Female,Mother,nidhi.dugar@example.com,7731989315,6918730686,Lawyer,"25/27, Parekh Ganj, Pimpri-Chinchwad 411044",Pimpri-Chinchwad,Hindi
+P0667,Chakradev,Rajan,Male,Father,chakradev.rajan@example.com,6905604632,,Driver,"96/97, Wali Chowk, Pune 411001",Pune,English
+P0668,Sarthak,Chahal,Male,Father,sarthak.chahal@example.com,6006024617,,Homemaker,"13/59, Patel Chowk, Pune 411018",Pune,English
+P0669,Udant,Borde,Male,Father,udant.borde@example.com,8485061316,,Driver,"H.No. 72, Gandhi Nagar, Pimpri-Chinchwad 411028",Pimpri-Chinchwad,English
+P0670,Ekani,Yohannan,Female,Mother,ekani.yohannan@example.com,6369158903,,Lawyer,"17, Banerjee Road, Pune 411039",Pune,English
+P0671,Arjun,Dhillon,Male,Guardian,arjun.dhillon@example.com,9587474110,8647196304,Government Employee,"02, Narang Marg, Pune 411001",Pune,English
+P0672,Jatin,Gade,Male,Father,jatin.gade@example.com,6096947084,,Teacher,"68, Wali Road, Pimpri-Chinchwad 411049",Pimpri-Chinchwad,Hindi
+P0673,Gaurav,Chokshi,Male,Father,gaurav.chokshi@example.com,8024172194,6790197614,Farmer,"29/468, Arya Path, Pune 411054",Pune,Hindi
+P0674,Sanaya,Prabhu,Female,Mother,sanaya.prabhu@example.com,7719470947,6395811267,Sales Manager,"256, Ganesan Circle, Pune 411024",Pune,English
+P0675,Vanya,Barad,Female,Mother,vanya.barad@example.com,8505311678,9822333294,Contractor,"H.No. 849, Borde Path, Pimpri-Chinchwad 411019",Pimpri-Chinchwad,English
+P0676,Jackson,Palan,Male,Father,jackson.palan@example.com,6514132653,6148649065,Shopkeeper,"61/488, Bhagat Road, Pune 411058",Pune,English
+P0677,Krishna,Palla,Male,Father,krishna.palla@example.com,8852060939,,Contractor,"95/365, Sarma Chowk, Pimpri-Chinchwad 411005",Pimpri-Chinchwad,English
+P0678,Bhavika,Mammen,Female,Mother,bhavika.mammen@example.com,9843453896,,Bank Officer,"52/49, Rajagopalan Circle, Pune 411018",Pune,English
+P0679,Chandani,Mukhopadhyay,Female,Mother,chandani.mukhopadhyay@example.com,9350598078,7590591555,Doctor,"H.No. 97, Sandhu Ganj, Pune 411053",Pune,English
+P0680,Owen,Deshmukh,Male,Father,owen.deshmukh@example.com,9223585308,,Government Employee,"63/90, Srinivas Path, Pune 411041",Pune,English
+P0681,Liam,Zacharia,Male,Father,liam.zacharia@example.com,6631356964,6147023584,Lawyer,"H.No. 879, Gaba Nagar, Pune 411036",Pune,English
+P0682,Gayathri,Subramanian,Female,Mother,gayathri.subramanian@example.com,8654204951,9514642770,Homemaker,"627, Kumer Circle, Pune 411059",Pune,English
+P0683,Raagini,Sarraf,Female,Mother,raagini.sarraf@example.com,6122524236,6627061285,Bank Officer,"12, Lala Nagar, Pune 411031",Pune,English
+P0684,Anmol,Khalsa,Male,Guardian,anmol.khalsa@example.com,6059110905,6397006612,Business Owner,"44/50, Zacharia Ganj, Pune 411052",Pune,Hindi
+P0685,Orinder,Mukherjee,Male,Father,orinder.mukherjee@example.com,9208190740,9396097315,Shopkeeper,"H.No. 57, Gokhale Chowk, Pune 411058",Pune,Hindi
+P0686,Forum,Dhillon,Female,Mother,forum.dhillon@example.com,8745570481,,Homemaker,"577, Borra Path, Pune 411018",Pune,English
+P0687,Joshua,Handa,Male,Father,joshua.handa@example.com,7059080543,6693285628,Sales Manager,"490, Choudhry Ganj, Pune 411020",Pune,Marathi
+P0688,Varenya,Memon,Female,Mother,varenya.memon@example.com,7301575775,,Homemaker,"351, Hegde Street, Pune 411014",Pune,English
+P0689,Tanvi,Sane,Female,Mother,tanvi.sane@example.com,8818769647,,Pharmacist,"571, Kar, Pune 411052",Pune,Hindi
+P0690,Samesh,Parsa,Male,Father,samesh.parsa@example.com,8620681603,,Bank Officer,"H.No. 349, Edwin Ganj, Pune 411011",Pune,English
+P0691,Ayushman,Gokhale,Male,Father,ayushman.gokhale@example.com,9831341262,9621069847,Homemaker,"032, Dar Street, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,English
+P0692,Vincent,Bora,Male,Father,vincent.bora@example.com,7681483065,6807454388,Doctor,"H.No. 154, Nagar Marg, Pimpri-Chinchwad 411046",Pimpri-Chinchwad,Marathi
+P0693,Nitara,Narayan,Female,Mother,nitara.narayan@example.com,9508867538,,Pharmacist,"H.No. 024, Som, Pimpri-Chinchwad 411053",Pimpri-Chinchwad,Hindi
+P0694,Triveni,Sandhu,Female,Mother,triveni.sandhu@example.com,6973304160,8426206660,Teacher,"H.No. 69, Dora Path, Pune 411049",Pune,Marathi
+P0695,Krishna,Anand,Female,Mother,krishna.anand@example.com,8102336121,9478211243,Government Employee,"00/14, Oommen Nagar, Pune 411002",Pune,Marathi
+P0696,Lohit,Mishra,Male,Father,lohit.mishra@example.com,7223927178,8294358652,Bank Officer,"99/116, Halder, Pune 411025",Pune,English
+P0697,Shaurya,Walla,Male,Father,shaurya.walla@example.com,8525172889,8586334753,Contractor,"H.No. 09, Roy Ganj, Pimpri-Chinchwad 411038",Pimpri-Chinchwad,Hindi
+P0698,Dakshesh,Brar,Male,Father,dakshesh.brar@example.com,9160339413,8737647591,Lawyer,"94, Shan Road, Pune 411055",Pune,English
+P0699,Hritik,Nagi,Male,Father,hritik.nagi@example.com,6698547371,7587106690,Business Owner,"54/831, Desai Nagar, Pune 411041",Pune,English
+P0700,Mitali,Dash,Female,Mother,mitali.dash@example.com,9755986340,9288472060,Doctor,"245, Sehgal Path, Pune 411026",Pune,English
+P0701,Xiti,Bath,Female,Mother,xiti.bath@example.com,9358370809,,Homemaker,"H.No. 64, Reddy Chowk, Pune 411006",Pune,English
+P0702,Mason,Bhatt,Male,Father,mason.bhatt@example.com,6334722124,6048995771,Accountant,"H.No. 333, Goel Path, Pimpri-Chinchwad 411060",Pimpri-Chinchwad,English
+P0703,Laksh,Lad,Male,Father,laksh.lad@example.com,8203615916,,Teacher,"H.No. 217, Dhaliwal Chowk, Pune 411007",Pune,Marathi
+P0704,Aadi,Khatri,Male,Father,aadi.khatri@example.com,6447430848,,Business Owner,"H.No. 264, Khosla Path, Pune 411010",Pune,English
+P0705,Sachi,Bahl,Female,Mother,sachi.bahl@example.com,8526965231,7440887046,Homemaker,"H.No. 768, Issac Ganj, Pimpri-Chinchwad 411012",Pimpri-Chinchwad,English
+P0706,Watika,Dixit,Female,Mother,watika.dixit@example.com,9455085098,8662603434,Driver,"H.No. 643, Varty Circle, Pimpri-Chinchwad 411009",Pimpri-Chinchwad,English
+P0707,Niharika,Raj,Female,Mother,niharika.raj@example.com,6752132328,9162746816,Nurse,"22, Bhattacharyya Nagar, Pimpri-Chinchwad 411048",Pimpri-Chinchwad,English
+P0708,Advika,Saran,Female,Mother,advika.saran@example.com,9887088039,8923389622,Bank Officer,"254, Balakrishnan Chowk, Pune 411031",Pune,Hindi
+P0709,Hemangini,Magar,Female,Mother,hemangini.magar@example.com,8008729404,,Nurse,"80/655, Toor Chowk, Pune 411014",Pune,Hindi
+P0710,Meghana,Mani,Female,Mother,meghana.mani@example.com,7921186837,9228354951,Accountant,"29/45, Seth Marg, Pimpri-Chinchwad 411014",Pimpri-Chinchwad,English
+P0711,Girish,Barman,Male,Father,girish.barman@example.com,9991941771,,Architect,"46/92, Ratta Nagar, Pune 411055",Pune,English
+P0712,Ekapad,Subramanian,Male,Father,ekapad.subramanian@example.com,9973739015,9328406693,Shopkeeper,"H.No. 81, Raj Zila, Pimpri-Chinchwad 411055",Pimpri-Chinchwad,English
+P0713,Madhav,Iyengar,Male,Father,madhav.iyengar@example.com,8248683969,,Software Engineer,"11, Viswanathan, Pune 411055",Pune,English
+P0714,Fitan,Edwin,Male,Father,fitan.edwin@example.com,9873503299,9509761608,Government Employee,"66/281, Parsa Circle, Pune 411041",Pune,English
+P0715,Arin,Walia,Male,Father,arin.walia@example.com,6454698165,7324047487,Software Engineer,"H.No. 699, Pant Street, Pune 411011",Pune,English
+P0716,Krishna,Saha,Female,Mother,krishna.saha@example.com,8906854834,9149534391,Lawyer,"68, Wagle Circle, Pune 411031",Pune,Hindi
+P0717,Liam,Bal,Male,Father,liam.bal@example.com,6787243054,9515749540,Contractor,"869, Mangal Chowk, Pune 411050",Pune,English
+P0718,Shravya,Vora,Female,Guardian,shravya.vora@example.com,8064064922,8116331923,Farmer,"75, Sane Ganj, Pimpri-Chinchwad 411059",Pimpri-Chinchwad,Marathi
+P0719,Falguni,Chana,Female,Mother,falguni.chana@example.com,6833082390,7916949370,Business Owner,"H.No. 09, Gaba Zila, Pune 411002",Pune,English
+P0720,Nirja,Som,Female,Mother,nirja.som@example.com,8974809720,6522402906,Homemaker,"80/18, Aurora Chowk, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,English
+P0721,Tamanna,Uppal,Female,Guardian,tamanna.uppal@example.com,6901869377,,Bank Officer,"H.No. 498, Mander Nagar, Pune 411050",Pune,English
+P0722,Vrishti,Bal,Female,Mother,vrishti.bal@example.com,9089047720,,Accountant,"09/670, Ranganathan, Pune 411027",Pune,Hindi
+P0723,Neelima,Peri,Female,Mother,neelima.peri@example.com,7827767657,7683660866,Government Employee,"01/820, Bandi Street, Pimpri-Chinchwad 411060",Pimpri-Chinchwad,Hindi
+P0724,Chaman,Ahuja,Female,Mother,chaman.ahuja@example.com,6334240119,,Accountant,"056, Thakkar Chowk, Pune 411061",Pune,English
+P0725,Ladli,Garg,Female,Guardian,ladli.garg@example.com,9987646922,,Lawyer,"H.No. 75, Sarraf Street, Pimpri-Chinchwad 411008",Pimpri-Chinchwad,English
+P0726,Arin,Sankaran,Male,Father,arin.sankaran@example.com,7253116002,6697823876,Software Engineer,"66, Krishna, Pune 411052",Pune,Hindi
+P0727,Oviya,Setty,Female,Guardian,oviya.setty@example.com,9274315310,,Homemaker,"157, Kakar Nagar, Pimpri-Chinchwad 411035",Pimpri-Chinchwad,English
+P0728,Gaurang,Nadig,Male,Father,gaurang.nadig@example.com,7364937854,6808559183,Bank Officer,"02, Contractor Circle, Pune 411023",Pune,Hindi
+P0729,Sanaya,Bala,Female,Mother,sanaya.bala@example.com,8895083026,8679682964,Homemaker,"39/872, Kumar Nagar, Pimpri-Chinchwad 411035",Pimpri-Chinchwad,English
+P0730,Dhriti,Batra,Female,Mother,dhriti.batra@example.com,8375689130,,Homemaker,"655, Das Ganj, Pune 411022",Pune,English
+P0731,Raghav,Buch,Male,Father,raghav.buch@example.com,6444930551,,Lawyer,"86/118, Pathak Zila, Pune 411062",Pune,English
+P0732,Anamika,Raju,Female,Mother,anamika.raju@example.com,6184962122,8436688333,Teacher,"06, Arora Street, Pimpri-Chinchwad 411006",Pimpri-Chinchwad,Hindi
+P0733,Saanvi,Tata,Female,Mother,saanvi.tata@example.com,6105540354,8394570271,Homemaker,"591, Dhar Path, Pune 411035",Pune,English
+P0734,Sai,Badami,Female,Mother,sai.badami@example.com,6581781497,7092775352,Homemaker,"43, Biswas Chowk, Pune 411057",Pune,Hindi
+P0735,Yatin,Kaul,Male,Father,yatin.kaul@example.com,9702425978,8866418895,Business Owner,"H.No. 095, Chandran Road, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,English
+P0736,Udant,Gera,Male,Father,udant.gera@example.com,7598224635,7608456301,Bank Officer,"776, Kadakia Marg, Pune 411060",Pune,English
+P0737,Jagvi,Arora,Female,Mother,jagvi.arora@example.com,9929598080,8103049468,Architect,"H.No. 357, Vig Nagar, Pune 411005",Pune,English
+P0738,Bachittar,Pal,Male,Father,bachittar.pal@example.com,9498085711,9466339844,Lawyer,"63, Narasimhan Path, Pune 411043",Pune,English
+P0739,Kevin,Borde,Male,Father,kevin.borde@example.com,9866669921,,Accountant,"24/46, Ganesan Road, Pimpri-Chinchwad 411010",Pimpri-Chinchwad,English
+P0740,Anika,Apte,Female,Mother,anika.apte@example.com,8640361421,,Homemaker,"H.No. 83, Prabhu Chowk, Pimpri-Chinchwad 411013",Pimpri-Chinchwad,Hindi
+P0741,Kamala,Dash,Female,Mother,kamala.dash@example.com,6745287547,,Homemaker,"38/441, Menon, Pimpri-Chinchwad 411059",Pimpri-Chinchwad,English
+P0742,Ojas,Chakraborty,Male,Father,ojas.chakraborty@example.com,6877345160,7504675124,Driver,"76, Bajaj Circle, Pune 411048",Pune,English
+P0743,Falan,Dani,Male,Father,falan.dani@example.com,8877613825,9338616896,Government Employee,"794, Rout Path, Pune 411025",Pune,Hindi
+P0744,Zarna,Narayan,Female,Guardian,zarna.narayan@example.com,7625306719,,Sales Manager,"61/257, Vyas Ganj, Pimpri-Chinchwad 411050",Pimpri-Chinchwad,Hindi
+P0745,Sai,Kade,Male,Father,sai.kade@example.com,8052494819,8211344656,Farmer,"98, Sunder Road, Pimpri-Chinchwad 411026",Pimpri-Chinchwad,Hindi
+P0746,Damyanti,Swamy,Female,Mother,damyanti.swamy@example.com,9554059279,8607406116,Homemaker,"44, Swamy Zila, Pune 411027",Pune,English
+P0747,Warda,Dave,Female,Mother,warda.dave@example.com,7392673855,7011116873,Sales Manager,"57/905, Bose, Pune 411053",Pune,English
+P0748,Turvi,Gandhi,Female,Mother,turvi.gandhi@example.com,8756298019,8795576443,Lawyer,"H.No. 115, Chada Street, Pune 411049",Pune,English
+P0749,Anusha,Wali,Female,Mother,anusha.wali@example.com,6775335700,6820042336,Government Employee,"40/06, Mishra, Pune 411056",Pune,English
+P0750,Lakshmi,Sha,Female,Mother,lakshmi.sha@example.com,9208889665,6949590478,Engineer,"H.No. 94, Deep Marg, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,English
+P0751,Qarin,Jayaraman,Male,Father,qarin.jayaraman@example.com,8207408325,,Business Owner,"51, Kashyap Marg, Pune 411047",Pune,English
+P0752,Nicholas,Madan,Male,Guardian,nicholas.madan@example.com,6437573071,7093674732,Accountant,"H.No. 110, Dave, Pune 411027",Pune,Hindi
+P0753,Logan,Gupta,Male,Father,logan.gupta@example.com,7232015870,,Contractor,"62/466, Jha Ganj, Pimpri-Chinchwad 411005",Pimpri-Chinchwad,English
+P0754,Wazir,Anand,Male,Father,wazir.anand@example.com,7362609445,,Pharmacist,"540, Chawla Path, Pune 411040",Pune,English
+P0755,Yashodhara,Dey,Female,Mother,yashodhara.dey@example.com,8341594006,7216749401,Homemaker,"H.No. 16, Natt Nagar, Pune 411027",Pune,Marathi
+P0756,Ekavir,Nagi,Male,Father,ekavir.nagi@example.com,6423090884,,Farmer,"430, Puri Street, Pune 411055",Pune,Marathi
+P0757,Balendra,Wagle,Male,Father,balendra.wagle@example.com,9156037488,6525950142,Bank Officer,"61/932, Chander Path, Pune 411017",Pune,English
+P0758,Anmol,Kumar,Male,Father,anmol.kumar@example.com,6317874496,,Accountant,"096, Zacharia Zila, Pune 411037",Pune,Hindi
+P0759,Yatan,Suresh,Male,Father,yatan.suresh@example.com,9615554100,,Pharmacist,"66/02, Sabharwal Marg, Pune 411026",Pune,English
+P0760,Theodore,Kade,Male,Father,theodore.kade@example.com,7994716476,,Pharmacist,"H.No. 231, Suresh Zila, Pune 411016",Pune,Hindi
+P0761,Tamanna,Gill,Female,Guardian,tamanna.gill@example.com,6669111984,,Government Employee,"H.No. 07, Pal Chowk, Pune 411019",Pune,Hindi
+P0762,Varsha,Jani,Female,Mother,varsha.jani@example.com,7477188405,,Lawyer,"H.No. 764, Dhawan Nagar, Pune 411042",Pune,Marathi
+P0763,Mitesh,Rai,Male,Father,mitesh.rai@example.com,9840761640,7120867034,Lawyer,"43/492, Sastry Marg, Pune 411061",Pune,English
+P0764,Kabir,Saxena,Male,Father,kabir.saxena@example.com,6599245257,6993084288,Lawyer,"91/659, Golla Circle, Pune 411052",Pune,English
+P0765,Neelima,Chatterjee,Female,Mother,neelima.chatterjee@example.com,7858556305,,Sales Manager,"778, Ramakrishnan Marg, Pune 411034",Pune,Hindi
+P0766,Thomas,Dara,Male,Father,thomas.dara@example.com,9151987464,,Business Owner,"64/45, Bhatt Marg, Pimpri-Chinchwad 411011",Pimpri-Chinchwad,Marathi
+P0767,Tanvi,Som,Female,Mother,tanvi.som@example.com,7975389622,,Accountant,"H.No. 838, Sidhu Street, Pune 411004",Pune,Hindi
+P0768,Atharv,Goda,Male,Father,atharv.goda@example.com,8793398310,,Engineer,"90/571, Raghavan Ganj, Pimpri-Chinchwad 411011",Pimpri-Chinchwad,English
+P0769,Banjeet,Prabhakar,Male,Father,banjeet.prabhakar@example.com,9121161685,8650603996,Business Owner,"31, Hari Circle, Pune 411033",Pune,English
+P0770,Rachita,Rana,Female,Mother,rachita.rana@example.com,9757840433,,Pharmacist,"20/50, Sagar Chowk, Pimpri-Chinchwad 411046",Pimpri-Chinchwad,English
+P0771,Upadhriti,Oza,Female,Mother,upadhriti.oza@example.com,9923755955,7539255407,Nurse,"772, Sura Chowk, Pune 411022",Pune,English
+P0772,Varsha,Patil,Female,Mother,varsha.patil@example.com,7665602273,7214505681,Business Owner,"H.No. 647, Suri Chowk, Pune 411038",Pune,English
+P0773,Anvi,Misra,Female,Mother,anvi.misra@example.com,7774107018,7622059061,Lawyer,"876, Golla Chowk, Pune 411044",Pune,English
+P0774,Charita,Golla,Female,Mother,charita.golla@example.com,6550410327,,Homemaker,"95/65, Dhar, Pimpri-Chinchwad 411020",Pimpri-Chinchwad,English
+P0775,Rachita,Kumer,Female,Mother,rachita.kumer@example.com,9829647522,9623791514,Bank Officer,"79, Kaur Road, Pune 411051",Pune,English
+P0776,David,Jayaraman,Male,Father,david.jayaraman@example.com,6707401143,7209275688,Nurse,"H.No. 445, Warrior Nagar, Pune 411003",Pune,English
+P0777,Advaith,Samra,Male,Father,advaith.samra@example.com,7615259368,,Software Engineer,"H.No. 982, Chandran Zila, Pimpri-Chinchwad 411013",Pimpri-Chinchwad,English
+P0778,Bina,Chander,Female,Mother,bina.chander@example.com,8075806753,7863598814,Sales Manager,"76/73, Hora Path, Pune 411052",Pune,English
+P0779,Faqid,Ramanathan,Male,Father,faqid.ramanathan@example.com,8697029769,,Doctor,"22/740, Behl Street, Pimpri-Chinchwad 411029",Pimpri-Chinchwad,English
+P0780,Hitesh,Khosla,Male,Father,hitesh.khosla@example.com,6618193339,,Pharmacist,"95/64, Borde Path, Pimpri-Chinchwad 411047",Pimpri-Chinchwad,Marathi
+P0781,Urvashi,Mittal,Female,Mother,urvashi.mittal@example.com,6664301184,7441383573,Government Employee,"H.No. 123, Garg Ganj, Pune 411043",Pune,Marathi
+P0782,Vasatika,Bhatti,Female,Mother,vasatika.bhatti@example.com,7962058206,,Contractor,"96/713, Pathak, Pune 411055",Pune,English
+P0783,Lohit,Vyas,Male,Father,lohit.vyas@example.com,7850691521,,Nurse,"334, Bhardwaj Street, Pune 411020",Pune,English
+P0784,Damyanti,Gokhale,Female,Mother,damyanti.gokhale@example.com,6805022246,,Sales Manager,"H.No. 264, Gour Path, Pune 411007",Pune,English
+P0785,Udyati,Issac,Female,Mother,udyati.issac@example.com,6252467422,,Architect,"370, Nadig Marg, Pimpri-Chinchwad 411062",Pimpri-Chinchwad,English
+P0786,Samar,Chahal,Male,Father,samar.chahal@example.com,8970515561,,Driver,"980, Saraf Street, Pimpri-Chinchwad 411053",Pimpri-Chinchwad,Hindi
+P0787,Lakshit,Ratti,Male,Father,lakshit.ratti@example.com,9323527033,,Shopkeeper,"35, Kala Road, Pune 411002",Pune,English
+P0788,Chatresh,Keer,Male,Guardian,chatresh.keer@example.com,6773450303,,Pharmacist,"H.No. 49, Dani, Pimpri-Chinchwad 411028",Pimpri-Chinchwad,English
+P0789,Raksha,Parekh,Female,Mother,raksha.parekh@example.com,8535245479,8617373940,Engineer,"H.No. 680, Subramaniam Ganj, Pune 411041",Pune,Hindi
+P0790,Lavanya,Kapoor,Female,Mother,lavanya.kapoor@example.com,8688096513,9129995438,Homemaker,"H.No. 919, Ram Chowk, Pune 411011",Pune,English
+P0791,Om,Raval,Male,Father,om.raval@example.com,8391985686,7688609288,Business Owner,"H.No. 38, Handa Nagar, Pimpri-Chinchwad 411023",Pimpri-Chinchwad,English
+P0792,Lakshit,Shetty,Male,Father,lakshit.shetty@example.com,9113532256,7966124740,Contractor,"68/045, Patil Ganj, Pimpri-Chinchwad 411024",Pimpri-Chinchwad,English
+P0793,Vihaan,Swamy,Male,Father,vihaan.swamy@example.com,6834404526,9443136631,Shopkeeper,"45/73, Bava Marg, Pimpri-Chinchwad 411022",Pimpri-Chinchwad,English
+P0794,Onkar,Mahajan,Male,Father,onkar.mahajan@example.com,7133618810,9176246301,Driver,"24/75, Kota Chowk, Pune 411012",Pune,Hindi
+P0795,Shaurya,Cherian,Male,Father,shaurya.cherian@example.com,6222044350,9730677753,Driver,"H.No. 887, Butala Ganj, Pune 411026",Pune,English
+P0796,Reva,Vohra,Female,Guardian,reva.vohra@example.com,8792870416,,Architect,"82/17, Keer Road, Pune 411026",Pune,English
+P0797,Mahika,Savant,Female,Mother,mahika.savant@example.com,8653209338,,Homemaker,"15/510, Dayal Street, Pimpri-Chinchwad 411021",Pimpri-Chinchwad,English
+P0798,Nitesh,Borah,Male,Father,nitesh.borah@example.com,6512226075,6693786863,Doctor,"96/55, Ganesan Nagar, Pimpri-Chinchwad 411037",Pimpri-Chinchwad,English
+P0799,Anirudh,Shetty,Male,Father,anirudh.shetty@example.com,7352460851,,Pharmacist,"14/423, Sandal Path, Pune 411024",Pune,Marathi
+P0800,Aryan,Keer,Male,Father,aryan.keer@example.com,9615201080,,Teacher,"88, Saraf Road, Pune 411055",Pune,English
+P0801,Pranit,Nadig,Male,Father,pranit.nadig@example.com,7468037111,,Government Employee,"49, Lad Street, Pune 411029",Pune,Marathi
+P0802,Peter,Sharma,Male,Father,peter.sharma@example.com,9302653891,,Lawyer,"16, Basak Road, Pune 411034",Pune,Hindi
+P0803,Ganga,Wason,Female,Mother,ganga.wason@example.com,6147605122,,Homemaker,"06/190, Sekhon Marg, Pune 411033",Pune,English
+P0804,Faris,Kapadia,Male,Father,faris.kapadia@example.com,6570163809,9987446542,Software Engineer,"70, Rai Circle, Pune 411028",Pune,English
+P0805,Edhitha,Nagar,Female,Mother,edhitha.nagar@example.com,6931484203,,Homemaker,"01/119, Contractor Road, Pune 411018",Pune,English
+P0806,Maanas,Bawa,Male,Father,maanas.bawa@example.com,8422511940,,Teacher,"70/05, Sheth Ganj, Pune 411017",Pune,English
+P0807,Kabir,Chaudhry,Male,Father,kabir.chaudhry@example.com,6989524755,6931740402,Driver,"00, Parsa Zila, Pimpri-Chinchwad 411007",Pimpri-Chinchwad,Marathi
+P0808,Wyatt,Kapoor,Male,Father,wyatt.kapoor@example.com,7809362117,9502606362,Doctor,"31, Prashad Marg, Pune 411035",Pune,English
+P0809,Saumya,Nadkarni,Female,Mother,saumya.nadkarni@example.com,7927868891,8765093985,Teacher,"H.No. 37, Pai Zila, Pimpri-Chinchwad 411002",Pimpri-Chinchwad,Hindi
+P0810,Vasatika,Mohanty,Female,Mother,vasatika.mohanty@example.com,8615110890,8239635643,Doctor,"H.No. 227, Sachar Nagar, Pimpri-Chinchwad 411007",Pimpri-Chinchwad,English
+P0811,Nicholas,Dugar,Male,Father,nicholas.dugar@example.com,7869483404,,Shopkeeper,"53/185, Parmer Street, Pune 411016",Pune,Hindi
+P0812,Yamini,Suresh,Female,Mother,yamini.suresh@example.com,8316774770,7548541520,Contractor,"H.No. 409, Deo Circle, Pune 411037",Pune,Hindi
+P0813,Bhanumati,Bhattacharyya,Female,Mother,bhanumati.bhattacharyya@example.com,7087933692,9321749329,Homemaker,"481, Varughese Circle, Pimpri-Chinchwad 411006",Pimpri-Chinchwad,Hindi
+P0814,Divya,Sharaf,Female,Mother,divya.sharaf@example.com,8366585048,,Homemaker,"567, Krishnamurthy Chowk, Pune 411041",Pune,English
+P0815,Finn,Tank,Male,Father,finn.tank@example.com,7495826486,8027821087,Driver,"344, Shan Nagar, Pune 411003",Pune,English
+P0816,Neelima,Hayer,Female,Guardian,neelima.hayer@example.com,9112998273,,Architect,"34/297, Kadakia Chowk, Pune 411018",Pune,Hindi
+P0817,Madhavi,Badal,Female,Mother,madhavi.badal@example.com,9497723743,,Contractor,"841, Shukla Nagar, Pune 411060",Pune,Hindi
+P0818,Nandini,Mammen,Female,Mother,nandini.mammen@example.com,6094171545,6830905754,Architect,"62/266, Gara Road, Pune 411061",Pune,English
+P0819,Tanmayi,Subramanian,Female,Mother,tanmayi.subramanian@example.com,6429902922,,Shopkeeper,"58/54, Manda, Pimpri-Chinchwad 411062",Pimpri-Chinchwad,English
+P0820,Chatresh,Sane,Male,Father,chatresh.sane@example.com,7596376386,,Bank Officer,"37/29, Minhas Nagar, Pimpri-Chinchwad 411057",Pimpri-Chinchwad,English
+P0821,Simon,Virk,Male,Father,simon.virk@example.com,8562943339,,Business Owner,"69, Bhalla, Pune 411017",Pune,English
+P0822,Maanas,Merchant,Male,Father,maanas.merchant@example.com,9752662246,6565336865,Farmer,"40/493, Kohli Zila, Pune 411052",Pune,English
+P0823,Vincent,Datta,Male,Father,vincent.datta@example.com,8251960143,,Farmer,"H.No. 50, Jani Road, Pune 411032",Pune,Hindi
+P0824,Balvan,Rattan,Male,Father,balvan.rattan@example.com,9438197290,,Pharmacist,"88/85, Khatri Zila, Pimpri-Chinchwad 411058",Pimpri-Chinchwad,English
+P0825,Abha,Borra,Female,Mother,abha.borra@example.com,9126510193,,Bank Officer,"23/59, Dhaliwal, Pune 411041",Pune,Hindi
+P0826,Charles,Dash,Male,Father,charles.dash@example.com,7560818579,,Driver,"75, Dora Path, Pune 411060",Pune,Hindi
+P0827,Bahadurjit,Patla,Male,Father,bahadurjit.patla@example.com,7151210860,,Farmer,"32, Kanda Chowk, Pune 411061",Pune,Marathi
+P0828,Tejas,Agarwal,Male,Father,tejas.agarwal@example.com,6818906356,,Pharmacist,"H.No. 03, Wagle Chowk, Pune 411047",Pune,English
