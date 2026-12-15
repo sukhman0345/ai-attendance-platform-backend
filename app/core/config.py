@@ -50,6 +50,13 @@ class Settings(BaseSettings):
     smtp_username: str = ""
     smtp_password: SecretStr = SecretStr("")
     smtp_security: Literal["none", "starttls", "ssl"] = "none"
+    # Second mail server, tried only when the one above fails. Off until host, username
+    # and password are set.
+    brevo_smtp_host: str = ""
+    brevo_smtp_port: int = 2525
+    brevo_smtp_username: str = ""
+    brevo_smtp_password: SecretStr = SecretStr("")
+    brevo_smtp_security: Literal["none", "starttls", "ssl"] = "starttls"
     # Recipient domains that may be emailed ("*" = any). A safety net for development.
     email_allowed_domains: str = "example.com,example.org"
 

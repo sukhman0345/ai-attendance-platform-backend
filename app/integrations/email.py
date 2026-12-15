@@ -2,7 +2,8 @@
 
 The backend never talks SMTP itself: it starts the Email MCP server over stdio
 for each send and calls its `send_email` tool. SMTP settings come from .env and
-are handed to that process as environment variables.
+are handed to that process as environment variables. That server tries the SMTP_*
+mail server first and the BREVO_SMTP_* one only if it fails.
 """
 
 from __future__ import annotations
@@ -18,6 +19,10 @@ from mcp.client.client import Client, StdioServerParameters
 from app.core.config import BACKEND_ROOT, Settings
 
 logger = logging.getLogger(__name__)
+
+# Long enough for both mail servers to be tried. Giving up earlier could report a failure
+# for an email that is then sent by the fallback.
+SEND_TIMEOUT_SECONDS = 150
 
 
 class EmailSender(Protocol):
@@ -35,6 +40,10 @@ class McpEmailSender:
         env = {**os.environ, "SMTP_HOST": s.smtp_host, "SMTP_PORT": str(s.smtp_port),
                "SMTP_USERNAME": s.smtp_username, "SMTP_PASSWORD": s.smtp_password.get_secret_value(),
                "SMTP_SECURITY": s.smtp_security, "EMAIL_FROM": s.email_from,
+               "BREVO_SMTP_HOST": s.brevo_smtp_host, "BREVO_SMTP_PORT": str(s.brevo_smtp_port),
+               "BREVO_SMTP_USERNAME": s.brevo_smtp_username,
+               "BREVO_SMTP_PASSWORD": s.brevo_smtp_password.get_secret_value(),
+               "BREVO_SMTP_SECURITY": s.brevo_smtp_security,
                "EMAIL_ALLOWED_DOMAINS": s.email_allowed_domains}
         return StdioServerParameters(command=sys.executable, args=["-m", "email_mcp"], env=env, cwd=str(BACKEND_ROOT))
 
@@ -43,7 +52,7 @@ class McpEmailSender:
         if reply_to:
             args["reply_to"] = reply_to
         try:
-            async with Client(self._server(), read_timeout_seconds=45) as client:
+            async with Client(self._server(), read_timeout_seconds=SEND_TIMEOUT_SECONDS) as client:
                 result = await client.call_tool("send_email", args)
         except Exception as exc:  # the email server could not be started or reached
             logger.exception("Email MCP server failed")
