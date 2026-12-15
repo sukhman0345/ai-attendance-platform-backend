@@ -247,6 +247,12 @@ it. The main ones:
   against a per-table change counter (kept by database triggers) on every
   read, so it is as fast as the CSV backend and still sees changes made by
   other processes or by hand.
+- **First start:** with `DATA_BACKEND=database` the app checks the database at startup.
+  If it is empty, it creates the tables and loads the CSV files from `CSV_DATA_DIR` once
+  (`app/db/setup.py`). If any school table has data it changes nothing, so restarts never
+  add duplicates or overwrite edits. After that, all records are read from and saved to
+  the database only. Turn it off with `DATABASE_AUTO_SETUP=false`.
+- Later schema changes are not applied automatically: run `alembic upgrade head`.
 - `python scripts/import_csv_to_db.py [--reset]` copies CSV data into the
   database. `app.db.importer.export_csv` writes the database back to CSV files.
 

@@ -22,12 +22,13 @@ def tracked_tables() -> list[str]:
     return [m.__table__.name for m in MODELS.values()]
 
 
-def install_statements() -> list[str]:
+def install_statements(tables: list[str] | None = None) -> list[str]:
+    """For all current tables, or only the given ones (migrations: the tables of that time)."""
     statements = [
         "CREATE TABLE IF NOT EXISTS table_versions (table_name text PRIMARY KEY, version bigint NOT NULL)",
         FUNCTION,
     ]
-    for table in tracked_tables():
+    for table in tables or tracked_tables():
         statements += [
             f"INSERT INTO table_versions (table_name, version) VALUES ('{table}', 1) ON CONFLICT DO NOTHING",
             f"DROP TRIGGER IF EXISTS trg_{table}_version ON {table}",
@@ -37,8 +38,8 @@ def install_statements() -> list[str]:
     return statements
 
 
-def uninstall_statements() -> list[str]:
-    return [f"DROP TRIGGER IF EXISTS trg_{t}_version ON {t}" for t in tracked_tables()] + [
+def uninstall_statements(tables: list[str] | None = None) -> list[str]:
+    return [f"DROP TRIGGER IF EXISTS trg_{t}_version ON {t}" for t in tables or tracked_tables()] + [
         "DROP FUNCTION IF EXISTS bump_table_version()",
         "DROP TABLE IF EXISTS table_versions",
     ]

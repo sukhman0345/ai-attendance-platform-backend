@@ -11,6 +11,7 @@ from app.api.v1 import api_router
 from app.core.config import settings
 from app.core.exceptions import AppError, AuthenticationError
 from app.core.tokens import signing_key
+from app.db.setup import prepare_database
 from app.mcp_server.http import MCPEndpoint
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -22,6 +23,8 @@ async def lifespan(app: FastAPI):
     signing_key()  # fail fast when AUTH_SECRET_KEY is missing outside development
     check_prompts()  # and when a file in prompts/ is missing or has a wrong placeholder
     services = app.dependency_overrides.get(get_services, get_services)()
+    if settings.data_backend == "database" and settings.database_auto_setup:
+        await prepare_database(settings.database_url, settings.csv_data_path)  # only if it is empty
     await services.repos.load_all()  # warm the in-memory cache
     logger.info("Data backend '%s' loaded", settings.data_backend)
     async with mcp_endpoint.running():
