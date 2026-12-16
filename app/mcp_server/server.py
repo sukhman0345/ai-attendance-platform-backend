@@ -135,7 +135,7 @@ class SchoolMCP:
         tool, model_args = parsed
         if tool.write:
             conv = self._conversation(actor)
-            outcome, action = await propose(self.registry, self.store, conv, tool, model_args, services, actor)
+            outcome, action = await propose(self.registry, conv, tool, model_args, services, actor)
             if not action:
                 return _result({"error": outcome.error}, ok=False)
             return _result(awaiting_confirmation(action, load_prompt("mcp_write_pending_note")))

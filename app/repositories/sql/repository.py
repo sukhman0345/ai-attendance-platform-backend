@@ -12,6 +12,8 @@ analytics over 60,000 attendance rows stay fast). Before each read the copy is
 checked against the table's change counter (app/db/change_tracking.py, one tiny
 query); if anything changed it is reloaded in a consistent snapshot. Changes
 made by other processes or by hand are therefore always seen.
+
+With cached=False (tables that change all the time), reads query the database directly.
 """
 
 from __future__ import annotations
@@ -41,7 +43,7 @@ def _matches(row: Any, filters: dict[str, Any]) -> bool:
 
 class SqlRepository(Repository[T]):
     def __init__(self, sessions: async_sessionmaker[AsyncSession], model: type[Base], entity: type[T], pk: str,
-                 id_prefix: str, id_width: int) -> None:
+                 id_prefix: str, id_width: int, cached: bool = True) -> None:
         self.sessions = sessions
         self.model = model
         self.table = model.__table__
@@ -49,6 +51,7 @@ class SqlRepository(Repository[T]):
         self.pk = pk
         self.id_prefix = id_prefix
         self.id_width = id_width
+        self.cached = cached
         self._pk_col = self.table.c[pk]
         self._columns = [c.name for c in self.table.columns]
         self._lock_key = zlib.crc32(self.table.name.encode())  # advisory lock id for this table
@@ -95,7 +98,10 @@ class SqlRepository(Repository[T]):
 
     async def load(self) -> None:
         """Fail fast at startup if the database is unreachable, and warm the cache."""
-        await self._rows()
+        if self.cached:
+            await self._rows()
+        else:
+            await self._select(self._pk_col.is_(None))  # no rows, but fails if the table is missing
 
     _VERSION = text("SELECT version FROM table_versions WHERE table_name = :t")
 
@@ -119,11 +125,20 @@ class SqlRepository(Repository[T]):
             self._cache = (current, data)
             return data
 
+    async def _select(self, *clauses: Any) -> list[T]:
+        async with self.sessions() as session:
+            rows = await session.execute(select(self.table).where(*clauses).order_by(self._pk_col))
+            return [self._to_entity(r) for r in rows.mappings()]
+
     # ------------------------------------------------------------ reads
     async def get(self, entity_id: str) -> T | None:
+        if not self.cached:
+            return next(iter(await self._select(self._pk_col == entity_id)), None)
         return (await self._rows()).get(entity_id)
 
     async def list(self, **filters: Any) -> list[T]:
+        if not self.cached:
+            return await self._select(*self._where(filters))
         rows = (await self._rows()).values()
         filters = {k: (frozenset(v) if isinstance(v, (list, set, tuple, frozenset)) else v)
                    for k, v in filters.items() if v is not None}
@@ -141,7 +156,8 @@ class SqlRepository(Repository[T]):
             return []
         async with self.sessions() as session, session.begin():
             await session.execute(text("SELECT pg_advisory_xact_lock(:k)"), {"k": self._lock_key})
-            next_no = await self._next_number(session) + 1
+            needs_id = any(not data.get(self.pk) for data in items)
+            next_no = await self._next_number(session) + 1 if needs_id else 0
             created: list[T] = []
             for data in items:
                 if not data.get(self.pk):

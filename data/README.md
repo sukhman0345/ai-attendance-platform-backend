@@ -49,6 +49,9 @@ Every table has a single-column primary key (first column). Dates are ISO
 | `warning_skips.csv` | 0 | `skip_id` | student_id, created_at, skipped_until, reason, skipped_by, source. A teacher chose not to warn a student's parent for now (e.g. medical leave); the student is left off the daily review list until `skipped_until`. |
 | `users.csv` | 64 | `user_id` | username, full_name, email, role (admin/teacher), teacher_id (teacher accounts only, one per teacher), password_hash (scrypt, never the password), status, created_at, last_login_at. Sign-in accounts: `admin`, `principal` and one per active teacher, all with the demo password `School@2026`. |
 
+`chat_sessions.csv` and `chat_messages.csv` (saved assistant chats) appear here when the app runs with
+`DATA_BACKEND=csv`. They are private, so git ignores them.
+
 ## Business rules (the backend computes these; they are not stored)
 
 - **Attendance %** = (present + late) / total marked days × 100. `excused` counts as absent but is shown separately.

@@ -33,12 +33,21 @@ def write_pending_note() -> str:
     return load_prompt("chat_write_pending_note")
 
 
+def history_summary_request() -> str:
+    return load_prompt("chat_history_summary")
+
+
+def earlier_conversation(summary: str) -> str:
+    return load_prompt("chat_earlier_conversation", summary=summary)
+
+
 def check_prompts() -> None:
     """Render every prompt once at startup, so a missing file or placeholder fails fast."""
     from app.core.security import Role
 
     for role in (Role.ADMIN, Role.TEACHER):
         chat_system_prompt(Actor(user_id="startup-check", role=role))
-    for name in ("chat_tool_limit_reached", "chat_write_pending_note", "mcp_server_instructions",
-                 "mcp_write_tool_note", "mcp_write_pending_note", "email_mcp_server_instructions"):
+    earlier_conversation("startup check")
+    for name in ("chat_history_summary", "chat_tool_limit_reached", "chat_write_pending_note",
+                 "mcp_server_instructions", "mcp_write_tool_note", "mcp_write_pending_note", "email_mcp_server_instructions"):
         load_prompt(name)

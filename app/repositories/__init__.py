@@ -11,6 +11,7 @@ from app.repositories.base import Repository
 from app.schemas.academics import ClassSubject, Exam, Result, SchoolClass, Subject, TimetableEntry
 from app.schemas.attendance import AttendanceRecord
 from app.schemas.audit import AuditLog
+from app.schemas.chat import ChatMessage, ChatSession
 from app.schemas.fee import Fee, FeeStructure, Payment
 from app.schemas.feedback import Feedback
 from app.schemas.notification import EmailNotification, WarningSkip
@@ -38,6 +39,8 @@ class Repositories:
     fee_structures: Repository[FeeStructure]
     payments: Repository[Payment]
     feedback: Repository[Feedback]
+    chat_sessions: Repository[ChatSession]
+    chat_messages: Repository[ChatMessage]
 
     async def load_all(self) -> None:
         for f in fields(self):
@@ -66,7 +69,12 @@ TABLES = {
     "fee_structures": ("fee_structures", FeeStructure, "structure_id", "FS", 3),
     "payments": ("payments", Payment, "payment_id", "PAY", 6),
     "feedback": ("feedback", Feedback, "feedback_id", "FB", 4),
+    "chat_sessions": ("chat_sessions", ChatSession, "session_id", "", 0),  # IDs made by app/ai/history.py
+    "chat_messages": ("chat_messages", ChatMessage, "message_id", "", 0),
 }
+# Read from the database each time instead of from a copy in memory: they change with every message,
+# and a request needs only one user's or one chat's rows.
+NOT_CACHED = {"chat_sessions", "chat_messages"}
 
 
 def build_repositories(settings: Settings) -> Repositories:
@@ -85,7 +93,7 @@ def build_repositories(settings: Settings) -> Repositories:
 
         sessions = session_factory(settings.database_url, settings.database_pool_size)
         return Repositories(**{
-            name: SqlRepository(sessions, MODELS[name], entity, pk, prefix, width)
+            name: SqlRepository(sessions, MODELS[name], entity, pk, prefix, width, cached=name not in NOT_CACHED)
             for name, (stem, entity, pk, prefix, width) in TABLES.items()
         })
     raise ValueError(f"Unknown DATA_BACKEND {settings.data_backend!r}: use csv or database")

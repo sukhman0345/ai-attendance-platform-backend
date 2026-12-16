@@ -310,6 +310,29 @@ class WarningSkip(Base):
     source: Mapped[str] = mapped_column(String(10))
 
 
+class ChatSession(Base):
+    __tablename__ = "chat_sessions"
+    __table_args__ = (Index("ix_chat_sessions_user", "user_id", "role"),)
+    session_id: Mapped[str] = mapped_column(String(32), primary_key=True)
+    user_id: Mapped[str] = mapped_column(String(40))
+    role: Mapped[str] = mapped_column(String(10))
+    title: Mapped[str] = mapped_column(String(120))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    summary: Mapped[str | None] = mapped_column(Text)
+    summarized: Mapped[int] = mapped_column(Integer)
+    actions: Mapped[str] = mapped_column(Text)
+
+
+class ChatMessage(Base):
+    __tablename__ = "chat_messages"
+    message_id: Mapped[str] = mapped_column(String(40), primary_key=True)
+    session_id: Mapped[str] = mapped_column(ForeignKey("chat_sessions.session_id"), index=True)
+    position: Mapped[int] = mapped_column(Integer)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    content: Mapped[str] = mapped_column(Text)
+
+
 # Repository name (see app/repositories/TABLES) -> table. Also the order for imports (parents before children).
 MODELS = {
     "subjects": Subject, "teachers": Teacher, "classes": SchoolClass, "class_subjects": ClassSubject,
@@ -318,4 +341,5 @@ MODELS = {
     "users": User,
     "warning_skips": WarningSkip,
     "fee_structures": FeeStructure, "payments": Payment, "feedback": Feedback,
+    "chat_sessions": ChatSession, "chat_messages": ChatMessage,
 }

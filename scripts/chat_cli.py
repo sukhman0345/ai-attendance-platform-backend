@@ -18,7 +18,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.ai.agent import ChatAgent  # noqa: E402
 from app.ai.llm import build_llm  # noqa: E402
-from app.ai.memory import ConversationStore  # noqa: E402
 from app.ai.schemas import ChatRequest, ConfirmRequest  # noqa: E402
 from app.ai.tools.definitions import build_registry  # noqa: E402
 from app.core.config import settings  # noqa: E402
@@ -45,7 +44,7 @@ async def main() -> None:
     services = build_services(settings)
     await services.repos.load_all()
     llm = build_llm(settings)
-    agent = ChatAgent(lambda: llm, services, build_registry(), ConversationStore(), settings.ai_max_tool_iterations)
+    agent = ChatAgent(lambda: llm, services, build_registry(), settings.ai_max_tool_iterations)
     actor = Actor(user_id=opts.user.upper() if opts.role == "teacher" else opts.user, role=Role(opts.role))
     print(f"Model: {settings.ai_provider}/{settings.ai_model} | you are {actor.user_id} ({actor.role.value})\n")
 

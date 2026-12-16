@@ -28,7 +28,6 @@ sys.path.insert(0, str(ROOT))
 
 from app.ai.agent import ChatAgent  # noqa: E402
 from app.ai.llm import AIProviderError, build_llm  # noqa: E402
-from app.ai.memory import ConversationStore  # noqa: E402
 from app.ai.schemas import ChatRequest, ChatResponse, ConfirmRequest  # noqa: E402
 from app.ai.tools.definitions import build_registry  # noqa: E402
 from app.core.config import settings  # noqa: E402
@@ -346,7 +345,7 @@ async def main() -> None:
     svc = build_services(settings)
     await svc.repos.load_all()
     llm = build_llm(settings)
-    ctx = Ctx(svc, ChatAgent(lambda: llm, svc, build_registry(), ConversationStore(), settings.ai_max_tool_iterations))
+    ctx = Ctx(svc, ChatAgent(lambda: llm, svc, build_registry(), settings.ai_max_tool_iterations))
     print(f"Model {settings.ai_provider}/{settings.ai_model} | sandbox {sandbox}\n")
 
     results: list[Result] = []

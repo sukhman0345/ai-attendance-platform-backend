@@ -39,7 +39,7 @@ class Tool:
     roles: tuple[Role, ...] = (Role.ADMIN, Role.TEACHER)
     # Write tools: validate and describe the change without making it.
     # Must return a dict with a human-readable "summary" key. Optional keys: "details" (label -> text,
-    # shown on the confirmation card) and "replaces" (see ConversationStore.add_action).
+    # shown on the confirmation card) and "replaces" (see Conversation.add_action).
     preview: Handler | None = None
 
     def schema(self) -> dict[str, Any]:

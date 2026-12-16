@@ -95,6 +95,8 @@ writes to the data directly and has no free-form query tool.
 ```
 POST /api/v1/chat            {"message": "...", "conversation_id": null}
 POST /api/v1/chat/confirm    {"conversation_id", "action_id", "approve": true}
+GET  /api/v1/chat/conversations        chat history (own chats, newest first)
+GET  /api/v1/chat/conversations/{id}   one chat; PATCH renames it, DELETE removes it
 GET  /api/v1/chat/status     provider/model configured?
 GET  /api/v1/chat/tools      tools available to the caller's role
 ```
@@ -107,6 +109,12 @@ GET  /api/v1/chat/tools      tools available to the caller's role
   enforce permissions (e.g. own classes only).
 - The provider is any OpenAI-compatible API, set by `AI_PROVIDER`,
   `AI_MODEL`, `AI_API_KEY` and `AI_BASE_URL` in `.env`.
+- **Chat history:** every conversation is a session with its own ID, stored in `chat_sessions` and
+  `chat_messages` and private to its user. Send its `conversation_id` to continue it at any time,
+  also after a restart. Chats are kept until the user deletes them.
+- **Long chats:** the model gets the recent messages plus a summary of the older ones
+  (`prompts/chat_history_summary.md`), so nothing important is forgotten. Proposed changes still
+  expire after 15 minutes.
 
 Try it in the terminal: `python scripts/chat_cli.py --sandbox`
 
@@ -247,6 +255,7 @@ it. The main ones:
 | `platform_overview.md` | What the app's pages do, for "how do I ..." questions. Update it when pages change |
 | `chat_role_admin.md` / `chat_role_teacher.md` | What each role may do, added to the main prompt |
 | `parent_email_writing.md` | How to write a custom parent email (admins) |
+| `chat_history_summary.md`, `chat_earlier_conversation.md` | Memory of long chats |
 | `chat_tool_limit_reached.md`, `chat_write_pending_note.md` | Short notes the chat loop adds |
 | `mcp_server_instructions.md`, `mcp_write_*.md` | Instructions for MCP clients |
 | `email_mcp_server_instructions.md` | Instructions of the Email MCP server |

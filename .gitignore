@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Saved chats (DATA_BACKEND=csv): private, never commit them
+data/csv/chat_*.csv

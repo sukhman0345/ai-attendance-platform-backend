@@ -1,7 +1,7 @@
-"""In-memory conversations and pending (unconfirmed) actions.
+"""A conversation: its messages, its pending (unconfirmed) actions and what the model gets to see of it.
 
-Kept in process memory for now: fine for development and a single server.
-Phase 6 can move both to the database without changing the agent.
+The chatbot's conversations are stored and reloaded by app/ai/history.py. The MCP server only needs
+somewhere to keep pending actions for a while, so it uses the in-memory ConversationStore below.
 """
 
 import asyncio
@@ -36,7 +36,8 @@ class PendingAction:
     summary: str
     preview: dict[str, Any]
     created_at: datetime = field(default_factory=_now)
-    status: str = "pending"  # pending | executed | rejected | failed | replaced
+    status: str = "pending"  # pending | started | executed | rejected | failed | replaced | expired
+    message: str | None = None  # the outcome, once there is one
     replaces: str | None = None
     turn: int = 0
 
@@ -51,6 +52,8 @@ class PendingAction:
 
 def _shorten(message: dict[str, Any], limit: int) -> dict[str, Any]:
     content = message.get("content") or ""
+    if "meta" in message:  # for the app's own use (see agent.py), never sent to the model
+        message = {k: v for k, v in message.items() if k != "meta"}
     if message["role"] != "tool" or len(content) <= limit:
         return message
     return {**message, "content": content[:limit] + " ...[shortened: call the tool again for the rest]"}
@@ -63,13 +66,19 @@ class Conversation:
     role: str
     messages: list[dict[str, Any]] = field(default_factory=list)
     actions: dict[str, PendingAction] = field(default_factory=dict)
+    title: str = ""
+    summary: str | None = None  # what was said in messages[:summarized], which no longer fit
+    summarized: int = 0
     created_at: datetime = field(default_factory=_now)
     updated_at: datetime = field(default_factory=_now)
+    stored: bool = False  # kept by history.py: already saved once, and how many of its messages are
+    saved_messages: int = 0
     lock: asyncio.Lock = field(default_factory=asyncio.Lock, repr=False)
 
-    def history(self) -> list[dict[str, Any]]:
-        """Recent whole turns within the size limits, never starting in the middle of a tool exchange."""
-        msgs = [_shorten(m, MAX_OLD_RESULT_CHARS) for m in self.messages[-MAX_MESSAGES:]]
+    def history(self, share: float = 1) -> list[dict[str, Any]]:
+        """Recent whole turns within the size limits, never starting in the middle of a tool exchange.
+        Turns already in the summary are left out. `share` uses only part of the size limit."""
+        msgs = [_shorten(m, MAX_OLD_RESULT_CHARS) for m in self.messages[self.summarized:][-MAX_MESSAGES:]]
         starts = [i for i, m in enumerate(msgs) if m["role"] == "user"]
         if not starts:
             return []
@@ -78,13 +87,40 @@ class Conversation:
             turn = msgs[i:end]
             if age > RECENT_TURNS:
                 turn = [_shorten(m, MIN_OLD_RESULT_CHARS) for m in turn]
-            if len(json.dumps(turn + kept, ensure_ascii=False)) > MAX_HISTORY_CHARS:
+            if len(json.dumps(turn + kept, ensure_ascii=False)) > MAX_HISTORY_CHARS * share:
                 break
             kept = turn + kept
         return kept
 
+    def summary_due(self) -> int | None:
+        """When turns no longer fit: the index up to which messages should move into the summary. It frees
+        half the space at once, so this happens now and then instead of on every message."""
+        if len(self.history()) == len(self.messages) - self.summarized:
+            return None
+        return len(self.messages) - len(self.history(share=0.5))
+
+    def transcript(self, end: int) -> str:
+        """messages[summarized:end] as plain text, to be summarised."""
+        lines = [f"[{m['role']}] {_shorten(m, MIN_OLD_RESULT_CHARS)['content']}"
+                 for m in self.messages[self.summarized:end] if m.get("content")]
+        return "\n".join(lines)
+
     def open_actions(self) -> list[PendingAction]:
         return [a for a in self.actions.values() if a.status == "pending" and not a.expired]
+
+    def add_action(self, tool: str, args: dict[str, Any], preview: dict[str, Any]) -> PendingAction:
+        """A corrected proposal takes the place of the one it corrects (same tool and "replaces" key, from an
+        earlier message), so confirming both cannot admit a student or record a payment twice."""
+        replaces = preview.pop("replaces", None)
+        turn = sum(m["role"] == "user" for m in self.messages)
+        for old in self.open_actions():
+            if replaces and (old.tool, old.replaces) == (tool, replaces) and old.turn < turn:
+                old.status = "replaced"
+        action = PendingAction(action_id=f"act_{uuid.uuid4().hex[:10]}", conversation_id=self.conversation_id,
+                               tool=tool, args=args, summary=str(preview.get("summary", tool)), preview=preview,
+                               replaces=replaces, turn=turn)
+        self.actions[action.action_id] = action
+        return action
 
 
 class ConversationStore:
@@ -114,18 +150,3 @@ class ConversationStore:
     def delete(self, conversation_id: str, actor: Actor) -> None:
         self.get(conversation_id, actor)
         del self._items[conversation_id]
-
-    @staticmethod
-    def add_action(conv: Conversation, tool: str, args: dict[str, Any], preview: dict[str, Any]) -> PendingAction:
-        """A corrected proposal takes the place of the one it corrects (same tool and "replaces" key, from an
-        earlier message), so confirming both cannot admit a student or record a payment twice."""
-        replaces = preview.pop("replaces", None)
-        turn = sum(m["role"] == "user" for m in conv.messages)
-        for old in conv.open_actions():
-            if replaces and (old.tool, old.replaces) == (tool, replaces) and old.turn < turn:
-                old.status = "replaced"
-        action = PendingAction(action_id=f"act_{uuid.uuid4().hex[:10]}", conversation_id=conv.conversation_id,
-                               tool=tool, args=args, summary=str(preview.get("summary", tool)), preview=preview,
-                               replaces=replaces, turn=turn)
-        conv.actions[action.action_id] = action
-        return action

@@ -25,6 +25,8 @@ next message; you don't need to restart the server.
 | `chat_role_admin.md` | Extra rules for administrators (inserted into the main prompt) |
 | `chat_role_teacher.md` | Extra rules for teachers (inserted into the main prompt) |
 | `parent_email_writing.md` | How to write custom emails to parents (admins only) |
+| `chat_history_summary.md` | Summarises the older part of a long chat, so it is not forgotten |
+| `chat_earlier_conversation.md` | Gives that summary back to the model with the next messages |
 | `chat_tool_limit_reached.md` | Sent when the model has used all its tool rounds for one reply |
 | `chat_write_pending_note.md` | Added to a write tool's result: nothing changes until Confirm |
 | `mcp_server_instructions.md` | Instructions the School MCP server gives connecting AI clients |
