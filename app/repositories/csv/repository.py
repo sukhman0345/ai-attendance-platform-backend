@@ -22,6 +22,9 @@ from app.core.exceptions import ConflictError, NotFoundError, ValidationFailedEr
 from app.repositories.base import Repository, T
 
 
+csv.field_size_limit(10_000_000)  # the default (128 KB) is too small for a long chat's proposed changes
+
+
 def _matches(row: Any, filters: dict[str, Any]) -> bool:
     for field, expected in filters.items():
         value = getattr(row, field)

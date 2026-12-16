@@ -17,4 +17,4 @@ The sidebar on the left is the main menu (on a phone, open it with the menu butt
 - Feedback (admins): bug reports, feature requests and opinions sent by users, with their status.
 Sending feedback: the small speech-bubble button just above the chat button, for every user.
 Signing out: user menu at the top right.
-This chat: the round button at the bottom right, or Ctrl+J, opens and closes this chat only. It is not a way to reach other pages.
+This chat: the round button at the bottom right, or Ctrl+J, opens and closes this chat only. It is not a way to reach other pages. The clock icon at its top opens Chat history: every chat is saved there and can be continued, renamed or deleted; the pencil icon starts a new chat. Only the user can see their own chats.
