@@ -13,6 +13,7 @@ from app.services.auth_service import AuthService, UserService
 from app.services.class_service import ClassService
 from app.services.exam_service import ExamService
 from app.services.fee_service import FeeService
+from app.services.feedback_service import FeedbackService
 from app.services.notification_service import NotificationService
 from app.services.student_service import ParentService, StudentService
 from app.services.teacher_service import TeacherService
@@ -33,6 +34,7 @@ class Services:
     notifications: NotificationService
     auth: AuthService
     users: UserService
+    feedback: FeedbackService
 
 
 def build_services(settings: Settings, email_sender: EmailSender | None = None) -> Services:
@@ -53,4 +55,5 @@ def build_services(settings: Settings, email_sender: EmailSender | None = None) 
                                           settings.email_allowed_domains),
         auth=AuthService(repos, audit),
         users=UserService(repos, audit),
+        feedback=FeedbackService(repos, audit),
     )

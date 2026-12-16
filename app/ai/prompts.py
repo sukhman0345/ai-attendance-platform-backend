@@ -11,7 +11,7 @@ def chat_system_prompt(actor: Actor) -> str:
     threshold = f"{rules.LOW_ATTENDANCE_THRESHOLD:.0f}"
     if actor.is_admin:
         role_rules = load_prompt(
-            "chat_role_admin", threshold=threshold,
+            "chat_role_admin", threshold=threshold, fees_and_payments=load_prompt("chat_fees_and_payments"),
             parent_email_guide=load_prompt("parent_email_writing", school_name=settings.school_name))
     else:
         role_rules = load_prompt("chat_role_teacher", threshold=threshold)
@@ -20,6 +20,7 @@ def chat_system_prompt(actor: Actor) -> str:
         role_desc="school administrators" if actor.is_admin else "teachers",
         today=f"{rules.today():%A, %d %B %Y}", year=rules.ACADEMIC_YEAR, user_id=actor.user_id,
         role=actor.role.value, threshold=threshold, school_name=settings.school_name, role_rules=role_rules,
+        conversation_style=load_prompt("chat_conversation_style"),
         platform_scope=load_prompt("chat_platform_scope", platform_overview=load_prompt("platform_overview")),
     )
 

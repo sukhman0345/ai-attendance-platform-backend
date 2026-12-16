@@ -555,6 +555,25 @@ def build_fees(students, classes, profiles) -> list[dict]:
     return rows
 
 
+def build_fee_structures() -> list[dict]:
+    """The configured amounts. No monthly amount: this school bills quarterly until an admin sets one."""
+    rows = []
+    for grade in range(1, 13):
+        for fee_type, amount in (("Tuition", QUARTER_FEE_BY_BAND[fee_band(grade)]), ("Transport", TRANSPORT_FEE)):
+            rows.append({"structure_id": f"FS{len(rows) + 1:03d}", "academic_year": ACADEMIC_YEAR, "grade": grade,
+                         "fee_type": fee_type, "quarterly_amount": amount, "monthly_amount": ""})
+    return rows
+
+
+def build_payments(fees: list[dict]) -> list[dict]:
+    """One payment per instalment that has money against it, oldest first."""
+    paid = sorted((f for f in fees if int(f["amount_paid"])), key=lambda f: (f["paid_date"], f["fee_id"]))
+    return [{"payment_id": f"PAY{i:06d}", "receipt_no": f["receipt_no"], "student_id": f["student_id"],
+             "fee_id": f["fee_id"], "amount": f["amount_paid"], "payment_mode": f["payment_mode"],
+             "paid_date": f["paid_date"], "plan": "quarterly", "recorded_by": "system", "source": "system",
+             "created_at": f"{f['paid_date']}T00:00:00+00:00"} for i, f in enumerate(paid, start=1)]
+
+
 def build_results(students, class_subjects, profiles) -> list[dict]:
     code_of = {sid: code for sid, code, _, _ in SUBJECTS}
     subjects_of = defaultdict(list)
@@ -629,6 +648,10 @@ def main() -> None:
     write_csv(out, "students", students, list(students[0]))
     write_csv(out, "attendance", attendance, list(attendance[0]))
     write_csv(out, "fees", fees, list(fees[0]))
+    write_csv(out, "fee_structures", structures := build_fee_structures(), list(structures[0]))
+    write_csv(out, "payments", payments := build_payments(fees), list(payments[0]))
+    write_csv(out, "feedback", [], ["feedback_id", "created_at", "category", "title", "description", "page", "status",
+                                    "submitted_by", "submitter_name", "submitter_role", "updated_at", "updated_by"])
     exam_fields = ["exam_id", "name", "exam_type", "start_date", "end_date", "max_marks", "applicable_grades", "status"]
     write_csv(out, "exams", [dict(zip(exam_fields, [*e[:3], e[3].isoformat(), e[4].isoformat(), *e[5:]]))
                              | {"academic_year": ACADEMIC_YEAR} for e in EXAMS],

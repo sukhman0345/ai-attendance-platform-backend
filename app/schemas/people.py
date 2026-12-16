@@ -2,6 +2,7 @@ from datetime import date
 
 from pydantic import Field, model_validator
 
+from app.schemas.fee import FeePlan
 from app.schemas.common import Email, Entity, Gender, InputModel, Name, Phone, Status
 from typing import Literal
 
@@ -87,6 +88,7 @@ class StudentCreate(InputModel):
     address: str | None = Field(default=None, description="Defaults to the parent's address.")
     admission_date: date | None = None
     uses_transport: bool = False
+    fee_plan: FeePlan = Field(default="quarterly", description="How the fees will be paid")
 
     @model_validator(mode="after")
     def _one_parent(self):

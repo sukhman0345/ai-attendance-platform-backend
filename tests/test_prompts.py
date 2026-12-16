@@ -29,8 +29,10 @@ def test_prompts_render_per_role():
     for text in (admin, teacher):
         assert "{{" not in text and "<!--" not in text and "Purpose:" not in text
         assert "Golden rules" in text and "below 75%" in text
+        assert "exactly ONE missing thing per message" in text
         assert "Scope: this platform only" in text and "Platform overview" in text
     assert "send_custom_parent_email" in admin and "Writing a custom email" in admin
+    assert "## Fees and payments" in admin and "## Fees and payments" not in teacher
     assert "send_custom_parent_email" not in teacher and "cannot send other kinds of emails" in teacher
 
 

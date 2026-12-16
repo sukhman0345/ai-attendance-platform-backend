@@ -196,12 +196,13 @@ def test_tool_schemas_are_compact_but_still_accept_null():
 
 def test_history_sent_to_the_model_is_limited():
     conv = Conversation("c", "admin", "admin")
-    for i in range(10):
+    for i in range(60):
         conv.messages += [{"role": "user", "content": f"question {i}"},
                           {"role": "assistant", "content": "", "tool_calls": []},
                           {"role": "tool", "tool_call_id": "x", "content": "r" * 5000},
                           {"role": "assistant", "content": f"answer {i}"}]
     sent = conv.history()
-    assert sent[0]["role"] == "user" and sent[-1]["content"] == "answer 9"
-    assert sum(len(m["content"]) for m in sent) <= 8_000
+    assert sent[0]["role"] == "user" and sent[-1]["content"] == "answer 59"
+    assert "answer 50" in [m["content"] for m in sent]  # early answers outlive old tool results
+    assert sum(len(m["content"]) for m in sent) <= 12_000
     assert len(conv.messages[2]["content"]) == 5000  # the stored conversation is untouched

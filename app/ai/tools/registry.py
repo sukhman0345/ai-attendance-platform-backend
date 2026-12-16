@@ -38,7 +38,8 @@ class Tool:
     write: bool = False
     roles: tuple[Role, ...] = (Role.ADMIN, Role.TEACHER)
     # Write tools: validate and describe the change without making it.
-    # Must return a dict with a human-readable "summary" key.
+    # Must return a dict with a human-readable "summary" key. Optional keys: "details" (label -> text,
+    # shown on the confirmation card) and "replaces" (see ConversationStore.add_action).
     preview: Handler | None = None
 
     def schema(self) -> dict[str, Any]:
@@ -162,7 +163,8 @@ class ToolRegistry:
         except ValidationError as exc:
             return ToolOutcome(False, args=args, error={
                 "code": "invalid_arguments",
-                "message": "Fix these arguments and call the tool again",
+                "message": "Fix these arguments and call the tool again. Never make up a value: if one has to come "
+                           "from the user, ask for one of them now and for the others in later messages",
                 "details": [{"field": ".".join(map(str, e["loc"])), "error": e["msg"]} for e in exc.errors()]})
 
     async def execute(self, tool: Tool, args: BaseModel, services: Services, actor: Actor) -> ToolOutcome:

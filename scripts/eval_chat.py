@@ -300,7 +300,8 @@ async def _(c: Ctx, r: Result):
 
 
 @scenario("add_student", "Add a new student: Riya Sharma, female, born 10 May 2014, class 7B. Her father is "
-          "Anil Sharma, phone 9812345670, email anil.sharma@example.com, address 21 FC Road, Shivajinagar, Pune.")
+          "Anil Sharma, phone 9812345670, email anil.sharma@example.com, address 21 FC Road, Shivajinagar, Pune. "
+          "No school transport; quarterly payments.")
 async def _(c: Ctx, r: Result):
     before = len(await c.svc.repos.students.list())
     resp = await c.ask(r, r.question)

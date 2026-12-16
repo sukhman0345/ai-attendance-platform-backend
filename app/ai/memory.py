@@ -14,9 +14,11 @@ from typing import Any
 from app.core.exceptions import NotFoundError
 from app.core.security import Actor
 
-MAX_MESSAGES = 40  # history sent to the model (system prompt excluded)
-MAX_HISTORY_CHARS = 8_000  # older turns beyond this are left out (the latest turn is always sent)
-MAX_OLD_RESULT_CHARS = 1_500  # tool results of earlier turns are shortened to this
+MAX_MESSAGES = 80  # history sent to the model (system prompt excluded)
+MAX_HISTORY_CHARS = 12_000  # older turns beyond this are left out (the latest turn is always sent)
+MAX_OLD_RESULT_CHARS = 1_500  # tool results are shortened to this
+RECENT_TURNS = 3  # and in turns before these to MIN_OLD_RESULT_CHARS, so the user's answers are kept longest
+MIN_OLD_RESULT_CHARS = 300
 ACTION_TTL = timedelta(minutes=15)
 CONVERSATION_TTL = timedelta(hours=12)
 
@@ -34,7 +36,9 @@ class PendingAction:
     summary: str
     preview: dict[str, Any]
     created_at: datetime = field(default_factory=_now)
-    status: str = "pending"  # pending | executed | rejected | failed
+    status: str = "pending"  # pending | executed | rejected | failed | replaced
+    replaces: str | None = None
+    turn: int = 0
 
     @property
     def expires_at(self) -> datetime:
@@ -45,11 +49,11 @@ class PendingAction:
         return _now() > self.expires_at
 
 
-def _shorten(message: dict[str, Any]) -> dict[str, Any]:
+def _shorten(message: dict[str, Any], limit: int) -> dict[str, Any]:
     content = message.get("content") or ""
-    if message["role"] != "tool" or len(content) <= MAX_OLD_RESULT_CHARS:
+    if message["role"] != "tool" or len(content) <= limit:
         return message
-    return {**message, "content": content[:MAX_OLD_RESULT_CHARS] + " ...[shortened: call the tool again for the rest]"}
+    return {**message, "content": content[:limit] + " ...[shortened: call the tool again for the rest]"}
 
 
 @dataclass
@@ -65,16 +69,19 @@ class Conversation:
 
     def history(self) -> list[dict[str, Any]]:
         """Recent whole turns within the size limits, never starting in the middle of a tool exchange."""
-        msgs = [_shorten(m) for m in self.messages[-MAX_MESSAGES:]]
+        msgs = [_shorten(m, MAX_OLD_RESULT_CHARS) for m in self.messages[-MAX_MESSAGES:]]
         starts = [i for i, m in enumerate(msgs) if m["role"] == "user"]
         if not starts:
             return []
-        start = starts[-1]
-        for i in reversed(starts[:-1]):
-            if len(json.dumps(msgs[i:], ensure_ascii=False)) > MAX_HISTORY_CHARS:
+        kept = msgs[starts[-1]:]
+        for age, (i, end) in enumerate(zip(reversed(starts[:-1]), reversed(starts[1:])), start=2):
+            turn = msgs[i:end]
+            if age > RECENT_TURNS:
+                turn = [_shorten(m, MIN_OLD_RESULT_CHARS) for m in turn]
+            if len(json.dumps(turn + kept, ensure_ascii=False)) > MAX_HISTORY_CHARS:
                 break
-            start = i
-        return msgs[start:]
+            kept = turn + kept
+        return kept
 
     def open_actions(self) -> list[PendingAction]:
         return [a for a in self.actions.values() if a.status == "pending" and not a.expired]
@@ -110,7 +117,15 @@ class ConversationStore:
 
     @staticmethod
     def add_action(conv: Conversation, tool: str, args: dict[str, Any], preview: dict[str, Any]) -> PendingAction:
+        """A corrected proposal takes the place of the one it corrects (same tool and "replaces" key, from an
+        earlier message), so confirming both cannot admit a student or record a payment twice."""
+        replaces = preview.pop("replaces", None)
+        turn = sum(m["role"] == "user" for m in conv.messages)
+        for old in conv.open_actions():
+            if replaces and (old.tool, old.replaces) == (tool, replaces) and old.turn < turn:
+                old.status = "replaced"
         action = PendingAction(action_id=f"act_{uuid.uuid4().hex[:10]}", conversation_id=conv.conversation_id,
-                               tool=tool, args=args, summary=str(preview.get("summary", tool)), preview=preview)
+                               tool=tool, args=args, summary=str(preview.get("summary", tool)), preview=preview,
+                               replaces=replaces, turn=turn)
         conv.actions[action.action_id] = action
         return action

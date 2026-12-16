@@ -18,6 +18,8 @@ next message; you don't need to restart the server.
 | File | Used for |
 |---|---|
 | `chat_assistant.md` | Main system prompt of the in-app chatbot: golden rules, school data, style |
+| `chat_conversation_style.md` | How it collects information in every task: one question at a time, corrections, summary |
+| `chat_fees_and_payments.md` | Fees, payment plans and recording payments (admins only) |
 | `chat_platform_scope.md` | Keeps the chatbot to this platform only: how it judges a request, when it declines |
 | `platform_overview.md` | Facts about the app's pages, for "how do I ..." questions. Update it when pages change |
 | `chat_role_admin.md` | Extra rules for administrators (inserted into the main prompt) |

@@ -168,6 +168,55 @@ class Fee(Base):
     status: Mapped[str] = mapped_column(String(10), index=True)
     payment_mode: Mapped[str | None] = mapped_column(String(20))
     receipt_no: Mapped[str | None] = mapped_column(String(30))
+    plan: Mapped[str] = mapped_column(String(10), server_default="quarterly")
+
+
+class FeeStructure(Base):
+    __tablename__ = "fee_structures"
+    __table_args__ = (UniqueConstraint("academic_year", "grade", "fee_type"), _one_of("fee_type", ("Tuition", "Transport")),
+                      CheckConstraint("grade BETWEEN 1 AND 12", name="grade_range"),
+                      CheckConstraint("quarterly_amount > 0 AND (monthly_amount IS NULL OR monthly_amount > 0)",
+                                      name="amounts_positive"))
+    structure_id: Mapped[str] = mapped_column(String(8), primary_key=True)
+    academic_year: Mapped[str] = mapped_column(String(9))
+    grade: Mapped[int] = mapped_column(Integer)
+    fee_type: Mapped[str] = mapped_column(String(20))
+    quarterly_amount: Mapped[int] = mapped_column(Integer)
+    monthly_amount: Mapped[int | None] = mapped_column(Integer)
+
+
+class Payment(Base):
+    __tablename__ = "payments"
+    __table_args__ = (CheckConstraint("amount > 0", name="amount_positive"),)
+    payment_id: Mapped[str] = mapped_column(String(12), primary_key=True)
+    receipt_no: Mapped[str] = mapped_column(String(30), index=True)
+    student_id: Mapped[str] = mapped_column(ForeignKey("students.student_id"), index=True)
+    fee_id: Mapped[str] = mapped_column(ForeignKey("fees.fee_id"), index=True)
+    amount: Mapped[int] = mapped_column(Integer)
+    payment_mode: Mapped[str] = mapped_column(String(20))
+    paid_date: Mapped[date] = mapped_column(Date)
+    plan: Mapped[str] = mapped_column(String(10))
+    recorded_by: Mapped[str] = mapped_column(String(40))
+    source: Mapped[str] = mapped_column(String(10))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class Feedback(Base):
+    __tablename__ = "feedback"
+    __table_args__ = (_one_of("category", ("bug", "feature", "general")),
+                      _one_of("status", ("new", "under_review", "in_progress", "resolved", "rejected")))
+    feedback_id: Mapped[str] = mapped_column(String(10), primary_key=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    category: Mapped[str] = mapped_column(String(10))
+    title: Mapped[str] = mapped_column(String(120))
+    description: Mapped[str] = mapped_column(Text)
+    page: Mapped[str | None] = mapped_column(String(200))
+    status: Mapped[str] = mapped_column(String(15), index=True)
+    submitted_by: Mapped[str] = mapped_column(String(40))
+    submitter_name: Mapped[str | None] = mapped_column(String(120))
+    submitter_role: Mapped[str] = mapped_column(String(10))
+    updated_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    updated_by: Mapped[str | None] = mapped_column(String(40))
 
 
 class Exam(Base):
@@ -268,4 +317,5 @@ MODELS = {
     "fees": Fee, "exams": Exam, "results": Result, "audit_logs": AuditLog, "notifications": EmailNotification,
     "users": User,
     "warning_skips": WarningSkip,
+    "fee_structures": FeeStructure, "payments": Payment, "feedback": Feedback,
 }

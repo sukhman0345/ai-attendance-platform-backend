@@ -18,7 +18,7 @@ parents 1──* students *──1 classes 1──* class_subjects *──1 subj
                 │              │ └─ class_teacher_id ─► teachers    │
                 │              └──* timetables ─► teachers, subjects │
                 ├──* attendance (marked_by ─► teachers)              teachers.subject_id
-                ├──* fees
+                ├──* fees 1──* payments
                 ├──* results *──1 exams, ─► subjects
                 └──* email_notifications ─► parents
 ```
@@ -38,7 +38,10 @@ Every table has a single-column primary key (first column). Dates are ISO
 | `class_subjects.csv` | 259 | `class_subject_id` | class_id, subject_id, teacher_id, periods_per_week. **Who teaches what to which class.** |
 | `timetables.csv` | 1,440 | `timetable_id` | class_id, day_of_week (Mon–Fri), period_no (1–8), start_time, end_time, subject_id, teacher_id, room_no. No teacher clashes. |
 | `attendance.csv` | 60,000 | `attendance_id` | student_id, class_id, date, status, marked_by, remarks. 60 school days, 14 Sep – 11 Dec 2026. |
-| `fees.csv` | 5,328 | `fee_id` | student_id, academic_year, term (Q1–Q4), fee_type (Tuition/Transport), amount_due, amount_paid, due_date, paid_date, status (paid/partial/pending), payment_mode, receipt_no |
+| `fees.csv` | 5,328 | `fee_id` | student_id, academic_year, term (Q1–Q4), fee_type (Tuition/Transport), amount_due, amount_paid, due_date, paid_date, status (paid/partial/pending), payment_mode, receipt_no (of the latest payment) |
+| `fee_structures.csv` | 24 | `structure_id` (FS001) | academic_year, grade, fee_type, quarterly_amount, monthly_amount (blank: no monthly payment). What each grade pays; used for new admissions. |
+| `payments.csv` | 4,010 | `payment_id` (PAY000001) | receipt_no, student_id, fee_id, amount, payment_mode, paid_date, plan, recorded_by, source, created_at. Adds up to `fees.amount_paid`. |
+| `feedback.csv` | 0 | `feedback_id` | created_at, category (bug/feature/general), title, description, page, status (new/under_review/in_progress/resolved/rejected), submitted_by, submitter_name, submitter_role, updated_at, updated_by. |
 | `exams.csv` | 6 | `exam_id` (EXM01) | name, exam_type, academic_year, start_date, end_date, max_marks, applicable_grades, status (completed/scheduled) |
 | `results.csv` | 17,334 | `result_id` | exam_id, student_id, class_id, subject_id, max_marks, marks_obtained (blank if absent), grade (A1…E, or AB), remarks. Only the 3 completed exams have results. PE and Art are not examined. |
 | `audit_log.csv` | 0 | `log_id` | timestamp, actor, actor_role, source (api/chatbot/mcp/system), entity, entity_id, action, changes. Filled by the backend whenever data is changed. |
