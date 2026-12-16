@@ -19,7 +19,8 @@ PRIMARY_KEYS = {
     "students": "student_id", "attendance": "attendance_id", "fees": "fee_id",
     "exams": "exam_id", "results": "result_id", "audit_log": "log_id",
     "email_notifications": "notification_id", "users": "user_id",
-    "warning_skips": "skip_id",
+    "warning_skips": "skip_id", "fee_structures": "structure_id", "payments": "payment_id",
+    "feedback": "feedback_id",
 }
 FOREIGN_KEYS = [  # (table, column, referenced table)
     ("teachers", "subject_id", "subjects"),
@@ -36,6 +37,7 @@ FOREIGN_KEYS = [  # (table, column, referenced table)
     ("results", "class_id", "classes"), ("results", "subject_id", "subjects"),
     ("email_notifications", "student_id", "students"), ("email_notifications", "parent_id", "parents"),
     ("warning_skips", "student_id", "students"),
+    ("payments", "student_id", "students"), ("payments", "fee_id", "fees"),
 ]
 
 failures: list[str] = []
@@ -118,6 +120,11 @@ def main() -> None:
           "fees: 0 <= amount_paid <= amount_due")
     check(all((f["status"] == "paid") == (f["amount_paid"] == f["amount_due"]) for f in data["fees"]),
           "fees: status 'paid' exactly when fully paid")
+    received = Counter()
+    for p in data["payments"]:
+        received[p["fee_id"]] += int(p["amount"])
+    check(all(received[f["fee_id"]] == int(f["amount_paid"]) for f in data["fees"]),
+          "payments add up to the amount paid on every instalment")
     check({p["parent_id"] for p in data["parents"]} == {s["parent_id"] for s in data["students"]},
           "every parent has at least one student")
     for table, col in [("students", "email"), ("parents", "email"), ("teachers", "email")]:

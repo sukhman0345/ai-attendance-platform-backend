@@ -1,4 +1,6 @@
-"""School business rules in one place (thresholds, fee structure, grading)."""
+"""School business rules in one place (thresholds, fee calendar, grading).
+
+Fee amounts are not here: they are configured per grade in the fee_structures table."""
 
 from collections.abc import Iterable
 from datetime import date
@@ -10,9 +12,7 @@ LOW_ATTENDANCE_THRESHOLD = 75.0
 PASS_PERCENTAGE = 33.0
 SCHOOL_DAYS = {0, 1, 2, 3, 4}  # Monday-Friday
 
-QUARTER_TUITION = {"primary": 9000, "middle": 11000, "secondary": 13500, "senior": 15500}
-QUARTER_TRANSPORT = 4500
-FEE_TERMS = [
+FEE_TERMS = [  # quarterly instalments and their due dates
     ("Q1", date(2026, 4, 10)),
     ("Q2", date(2026, 7, 10)),
     ("Q3", date(2026, 10, 10)),
@@ -24,12 +24,27 @@ def today() -> date:
     return settings.reference_date or date.today()
 
 
-def fee_band(grade: int) -> str:
-    if grade <= 5:
-        return "primary"
-    if grade <= 8:
-        return "middle"
-    return "secondary" if grade <= 10 else "senior"
+def months_of(quarter: str) -> list[tuple[str, date]]:
+    """The three monthly instalments of a quarter, due on the same day of the month as the quarter."""
+    due = dict(FEE_TERMS)[quarter]
+    months = [due.replace(month=due.month + i) for i in range(3)]
+    return [(f"{d:%b}", d) for d in months]
+
+
+def quarter_of(due_date: date) -> str:
+    """The quarter an instalment belongs to, whether it is billed quarterly or monthly."""
+    return max((t for t in FEE_TERMS if t[1] <= due_date), key=lambda t: t[1], default=FEE_TERMS[0])[0]
+
+
+def fee_calendar(plan: str) -> list[tuple[str, date]]:
+    """(term, due date) of every instalment of the year. A full-year payment covers the quarterly ones."""
+    if plan == "monthly":
+        return [month for quarter, _ in FEE_TERMS for month in months_of(quarter)]
+    return FEE_TERMS
+
+
+def payment_modes() -> list[str]:
+    return [m.strip() for m in settings.payment_modes.split(",") if m.strip()]
 
 
 def attendance_pct(present: int, late: int, total: int) -> float:

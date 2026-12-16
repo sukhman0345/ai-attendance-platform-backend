@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     csv_data_dir: str = "data/csv"
     database_url: str = "postgresql+asyncpg://postgres:password@localhost:5432/attendance_db"
     database_pool_size: int = 10  # 0 = no connection pooling (used by the tests)
-    # At startup, create the tables and load CSV_DATA_DIR if the database is empty (app/db/setup.py)
+    # At startup, apply new migrations, and load CSV_DATA_DIR if the database is empty (app/db/setup.py)
     database_auto_setup: bool = True
     # Pin "today" (YYYY-MM-DD) for reproducible tests/demos; empty = real date
     reference_date: date | None = None
@@ -43,6 +43,9 @@ class Settings(BaseSettings):
     ai_max_tokens: int = 1024
     ai_timeout_seconds: int = 60
     ai_max_tool_iterations: int = 6
+
+    # Payment methods an administrator can record, comma-separated
+    payment_modes: str = "UPI,Net Banking,Card,Cash,Cheque"
 
     # School identity and parent email (sent through the Email MCP server, email_mcp/)
     school_name: str = "Demo Public School"

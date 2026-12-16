@@ -11,7 +11,8 @@ from app.repositories.base import Repository
 from app.schemas.academics import ClassSubject, Exam, Result, SchoolClass, Subject, TimetableEntry
 from app.schemas.attendance import AttendanceRecord
 from app.schemas.audit import AuditLog
-from app.schemas.fee import Fee
+from app.schemas.fee import Fee, FeeStructure, Payment
+from app.schemas.feedback import Feedback
 from app.schemas.notification import EmailNotification, WarningSkip
 from app.schemas.user import User
 from app.schemas.people import Parent, Student, Teacher
@@ -34,6 +35,9 @@ class Repositories:
     notifications: Repository[EmailNotification]
     users: Repository[User]
     warning_skips: Repository[WarningSkip]
+    fee_structures: Repository[FeeStructure]
+    payments: Repository[Payment]
+    feedback: Repository[Feedback]
 
     async def load_all(self) -> None:
         for f in fields(self):
@@ -59,6 +63,9 @@ TABLES = {
     "notifications": ("email_notifications", EmailNotification, "notification_id", "N", 5),
     "users": ("users", User, "user_id", "U", 3),
     "warning_skips": ("warning_skips", WarningSkip, "skip_id", "K", 5),
+    "fee_structures": ("fee_structures", FeeStructure, "structure_id", "FS", 3),
+    "payments": ("payments", Payment, "payment_id", "PAY", 6),
+    "feedback": ("feedback", Feedback, "feedback_id", "FB", 4),
 }
 
 

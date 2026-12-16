@@ -1,8 +1,10 @@
-"""First start on an empty database: create the tables and load the CSV data.
+"""Gets the database ready at startup (DATA_BACKEND=database).
 
-Runs at every startup with DATA_BACKEND=database, and does nothing as soon as any
-school table has a row. So the CSV files are only the starting data; from then on the
-database is the one place where records are read, added, changed and deleted.
+1. Applies the migrations it does not have yet, in one transaction.
+2. If it has no school data at all, loads the CSV files once.
+
+The CSV files are only the starting data; from then on the database is the one place where
+records are read, added, changed and deleted.
 """
 
 from __future__ import annotations
@@ -31,15 +33,21 @@ def _has_data(conn: Connection) -> bool:
                for table in (m.__table__.name for m in MODELS.values()) if table in existing)
 
 
-def _create_tables(conn: Connection) -> None:
-    """`alembic upgrade head` on this connection."""
+def _managed_elsewhere(conn: Connection) -> bool:
+    """Tables that were not made by the migrations (the test suite's database): leave them alone."""
+    tables = set(inspect(conn).get_table_names())
+    return "alembic_version" not in tables and any(m.__table__.name in tables for m in MODELS.values())
+
+
+def _migrate(conn: Connection) -> None:
+    """`alembic upgrade head` on this connection. Does nothing when it is up to date."""
     config = Config(str(BACKEND_ROOT / "alembic.ini"))
     config.attributes["connection"] = conn  # see alembic/env.py
     command.upgrade(config, "head")
 
 
 async def prepare_database(database_url: str, csv_dir: Path) -> bool:
-    """Set up an empty database. Returns True if it did, False if there was data already."""
+    """Bring the tables up to date; fill an empty database. Returns True if it loaded the CSV data."""
     engine = get_engine(database_url, 0)
     try:
         lock = await engine.connect()
@@ -51,10 +59,13 @@ async def prepare_database(database_url: str, csv_dir: Path) -> bool:
         # Held until the connection closes. A second process waits here, then finds the data.
         await lock.execute(text("SELECT pg_advisory_xact_lock(:id)"), {"id": SETUP_LOCK})
         async with engine.begin() as conn:
-            if await conn.run_sync(_has_data):
+            if await conn.run_sync(_managed_elsewhere):
                 return False
-            logger.info("The database is empty: creating the tables and loading %s", csv_dir)
-            await conn.run_sync(_create_tables)
+            empty = not await conn.run_sync(_has_data)
+            await conn.run_sync(_migrate)
+        if not empty:
+            return False
+        logger.info("The database is empty: loading %s", csv_dir)
         counts = await import_csv(database_url, csv_dir)
     finally:
         await lock.close()

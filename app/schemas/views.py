@@ -7,7 +7,7 @@ from pydantic import BaseModel
 
 from app.schemas.academics import Exam
 from app.schemas.attendance import AttendanceRecord, AttendanceSummary
-from app.schemas.fee import Fee
+from app.schemas.fee import Fee, FeePlan, FeeStructure, Payment
 from app.schemas.people import Parent, Student, Teacher
 
 
@@ -118,6 +118,50 @@ class StudentFees(BaseModel):
     class_id: str
     overview: FeeOverview
     fees: list[Fee]
+    payments: list[Payment]
+
+
+class FeeInstalment(BaseModel):
+    term: str
+    due_date: date
+    amount: int
+
+
+class FeePlanOption(BaseModel):
+    plan: FeePlan
+    label: str
+    available: bool
+    note: str | None = None
+    instalments: list[FeeInstalment] = []
+    total: int = 0
+
+
+class FeeQuote(BaseModel):
+    """What a student of this grade pays, from the configured fee structure."""
+
+    grade: int
+    academic_year: str
+    configured: bool
+    missing: list[str]  # fee types without an amount for this grade
+    charges: list[FeeStructure]
+    annual_total: int  # all four quarters
+    billed_from: date  # instalments due before this date are not charged
+    plans: list[FeePlanOption]
+    payment_methods: list[str]
+
+
+class PaymentRow(Payment):
+    student_name: str
+    class_id: str
+    term: str
+    fee_type: str
+
+
+class PaymentReceipt(BaseModel):
+    receipt_no: str
+    amount: int
+    payments: list[Payment]
+    overview: FeeOverview
 
 
 class PendingFeeItem(BaseModel):

@@ -1,11 +1,14 @@
+from datetime import date
+
 from app.core.exceptions import ConflictError, NotFoundError, PermissionDeniedError, ValidationFailedError
 from app.core.security import Actor, Role
 from app.repositories import Repositories
+from app.schemas.academics import SchoolClass
 from app.schemas.common import Page
 from app.schemas.people import (
     STUDENT_CONTACT_FIELDS, Parent, ParentCreate, ParentUpdate, Student, StudentCreate, StudentUpdate,
 )
-from app.schemas.views import StudentProfile
+from app.schemas.views import FeePlanOption, StudentProfile
 from app.services import rules
 from app.services.attendance_service import AttendanceService
 from app.services.audit_service import AuditService, diff
@@ -28,10 +31,14 @@ class ParentService:
     async def children(self, parent_id: str) -> list[Student]:
         return await self.r.students.list(parent_id=(await self.get(parent_id)).parent_id)
 
+    async def check_email_free(self, email: str | None) -> None:
+        if email and (p := await self.r.parents.first(email=email.lower())):
+            raise ConflictError(f"A parent with e-mail {email} already exists: {p.first_name} {p.last_name} "
+                                f"({p.parent_id})")
+
     async def create(self, data: ParentCreate, actor: Actor) -> Parent:
         actor.require(Role.ADMIN, action="add parents")
-        if data.email and await self.r.parents.first(email=data.email.lower()):
-            raise ConflictError(f"A parent with e-mail {data.email} already exists")
+        await self.check_email_free(data.email)
         payload = data.model_dump()
         payload["email"] = data.email.lower() if data.email else None
         parent = await self.r.parents.create(payload)
@@ -113,8 +120,8 @@ class StudentService:
     async def _next_roll(self, class_id: str) -> int:
         return max((s.roll_no for s in await self.r.students.list(class_id=class_id)), default=0) + 1
 
-    async def create(self, data: StudentCreate, actor: Actor) -> dict:
-        """Admit a student: optional new parent, roll number, fee schedule, audit."""
+    async def check_admission(self, data: StudentCreate, actor: Actor) -> tuple[SchoolClass, date, FeePlanOption]:
+        """Everything that can refuse an admission, checked before anything is saved."""
         actor.require(Role.ADMIN, action="admit students")
         c = await self.classes.get_class(data.class_id)
         await self._check_seat(c.class_id)
@@ -124,6 +131,15 @@ class StudentService:
         age = (admitted - data.date_of_birth).days // 365
         if not (c.grade + 3 <= age <= c.grade + 8):
             raise ValidationFailedError(f"Age {age} is unusual for grade {c.grade}; check date_of_birth or class")
+        if data.parent_id:
+            await self.parents.get(data.parent_id)
+        else:
+            await self.parents.check_email_free(data.parent.email)
+        return c, admitted, await self.fees.plan_option(c.grade, data.uses_transport, data.fee_plan, admitted)
+
+    async def create(self, data: StudentCreate, actor: Actor) -> dict:
+        """Admit a student: optional new parent, roll number, fee schedule, audit."""
+        c, admitted, _ = await self.check_admission(data, actor)
         parent = (await self.parents.get(data.parent_id) if data.parent_id
                   else await self.parents.create(data.parent, actor))
         seq = len(await self.r.students.list()) + 1
@@ -136,7 +152,7 @@ class StudentService:
             "uses_transport": data.uses_transport, "status": "active",
         })
         await self.audit.record(actor, "student", student.student_id, "create", student.model_dump(mode="json"))
-        fees = await self.fees.create_schedule(student, c.grade, actor)
+        fees = await self.fees.create_schedule(student, c.grade, actor, data.fee_plan)
         return {"student": student, "parent": parent, "fees_created": [f.fee_id for f in fees]}
 
     async def update(self, student_id: str, data: StudentUpdate, actor: Actor) -> Student:
@@ -171,6 +187,7 @@ class StudentService:
             return {"student_id": s.student_id, "action": "deactivated"}
         removed = {
             "results": await self.r.results.delete_where(student_id=s.student_id),
+            "payments": await self.r.payments.delete_where(student_id=s.student_id),
             "fees": await self.r.fees.delete_where(student_id=s.student_id),
             "attendance": await self.r.attendance.delete_where(student_id=s.student_id),
         }

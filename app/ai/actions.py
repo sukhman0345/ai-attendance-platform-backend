@@ -45,6 +45,8 @@ async def resolve(registry: ToolRegistry, conv: Conversation, action_id: str, ap
         action = conv.actions.get(action_id)
         if not action:
             raise NotFoundError(f"Action {action_id} not found in this conversation")
+        if action.status == "replaced":
+            raise ConflictError("This was replaced by a newer version below. Confirm that one instead.")
         if action.status != "pending":
             raise ConflictError(f"This action was already {action.status}")
         if action.expired:

@@ -1,6 +1,7 @@
 from app.core.exceptions import ConflictError, NotFoundError
 from app.core.security import Actor, Role
 from app.repositories import Repositories
+from app.schemas.academics import Subject
 from app.schemas.common import Page
 from app.schemas.people import Teacher, TeacherCreate, TeacherUpdate
 from app.schemas.views import TeacherAssignment, TeacherDetail
@@ -44,11 +45,17 @@ class TeacherService:
         if other and other.teacher_id != exclude:
             raise ConflictError(f"E-mail {email} is already used by teacher {other.teacher_id}")
 
-    async def create(self, data: TeacherCreate, actor: Actor) -> Teacher:
+    async def check_new(self, data: TeacherCreate, actor: Actor) -> Subject:
+        """Everything that can refuse a new teacher, checked before anything is saved."""
         actor.require(Role.ADMIN, action="add teachers")
-        if not await self.r.subjects.get(data.subject_id):
+        subject = await self.r.subjects.get(data.subject_id)
+        if not subject:
             raise NotFoundError(f"Subject {data.subject_id} not found")
         await self._check_unique_email(data.email)
+        return subject
+
+    async def create(self, data: TeacherCreate, actor: Actor) -> Teacher:
+        await self.check_new(data, actor)
         payload = data.model_dump()
         payload.update(email=data.email.lower(), date_of_joining=data.date_of_joining or rules.today(),
                        weekly_periods=0, status="active")

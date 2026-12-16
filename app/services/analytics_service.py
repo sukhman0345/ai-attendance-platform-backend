@@ -167,7 +167,7 @@ class AnalyticsService:
         fees = [f for f in await self.r.fees.list(academic_year=rules.ACADEMIC_YEAR) if f.student_id in active]
         terms = []
         for term, due in rules.FEE_TERMS:
-            rows = [f for f in fees if f.term == term]
+            rows = [f for f in fees if rules.quarter_of(f.due_date) == term]
             total, paid = sum(f.amount_due for f in rows), sum(f.amount_paid for f in rows)
             terms.append(TermCollection(
                 term=term, due_date=due, total_due=total, collected=paid, outstanding=total - paid,

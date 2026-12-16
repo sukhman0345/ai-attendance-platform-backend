@@ -22,8 +22,17 @@ class OpenAICompatibleClient(LLMClient):
         self._client = AsyncOpenAI(api_key=api_key or "not-needed", base_url=base_url, timeout=timeout, max_retries=2)
 
     async def chat(self, messages: list[dict[str, Any]], tools: list[dict[str, Any]] | None = None) -> LLMResponse:
+        resp = await self._request(messages, tools, self.max_tokens)
+        if not resp.content and not resp.tool_calls:
+            # Models that reason first can spend the whole token limit on it and return no answer.
+            logger.warning("Empty answer from %s (finish_reason=%s); trying once more", self.model, resp.finish_reason)
+            resp = await self._request(messages, tools, self.max_tokens * 3)
+        return resp
+
+    async def _request(self, messages: list[dict[str, Any]], tools: list[dict[str, Any]] | None,
+                       max_tokens: int) -> LLMResponse:
         kwargs: dict[str, Any] = {"model": self.model, "messages": messages, "temperature": self.temperature,
-                                  "max_tokens": self.max_tokens}
+                                  "max_tokens": max_tokens}
         if tools:
             kwargs.update(tools=tools, tool_choice="auto")
         try:

@@ -1,7 +1,7 @@
 """Attendance MCP server: the school's tools over the Model Context Protocol.
 
 Any MCP client (Claude Desktop, Claude Code, Cursor, another agent…) can use the
-same 32 tools as the web chatbot, with the same rules:
+same tools as the web chatbot, with the same rules:
 
 * Arguments are validated by the tools' Pydantic models; there is no raw query tool.
 * Each user only sees and can call the tools their role allows.

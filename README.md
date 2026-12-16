@@ -61,12 +61,35 @@ access token: `Authorization: Bearer <token>`. The web app handles this for you.
 | Read anything | ✓ | ✓ |
 | Mark/correct attendance, enter marks | own classes | ✓ |
 | Update student/parent contact details | ✓ | ✓ |
-| Admit/move/remove students, manage teachers, record fees | | ✓ |
+| Admit/move/remove students, manage teachers | | ✓ |
+| Set the fee structure and payment plans, record payments | | ✓ |
+| Send feedback | ✓ | ✓ |
+| Review feedback | | ✓ |
+
+## Fees and payments
+
+- **Fee structure** (`fee_structures`): what each grade pays for tuition and transport, per
+  quarter and, optionally, per month. Admins set it in Fees & Payments → Fee structure
+  (`PUT /api/v1/fees/structure`) or through the chatbot. The code contains no amounts: if a
+  grade has no fee configured, an admission is refused with a message saying so.
+- **Payment plans:** full year, quarterly or monthly. Monthly is offered only where a monthly
+  amount is set; it is never worked out from the yearly fee.
+- **Admission** bills only the instalments due on or after the admission date.
+- **Payments** (`payments`): one row per payment and instalment, never edited. A payment can be
+  partial or cover several instalments (oldest first, one receipt number). Methods come from
+  `PAYMENT_MODES` in `.env`.
+- The web form and the chatbot use the same `FeeService`, so both give the same result.
+
+## Feedback
+
+Any signed-in user can send a bug report, feature request or opinion (`POST /api/v1/feedback`).
+It is stored in the `feedback` table with the user, page and time. Admins list, filter and
+update the status (`GET` and `PATCH /api/v1/feedback`).
 
 ## AI chatbot
 
 The assistant answers questions and proposes changes using **only** the
-backend's tools (32 of them, each a thin wrapper around a service). It never
+backend's tools (40 of them, each a thin wrapper around a service). It never
 writes to the data directly and has no free-form query tool.
 
 ```
@@ -77,7 +100,7 @@ GET  /api/v1/chat/tools      tools available to the caller's role
 ```
 
 - **Reads** run immediately and the model answers from the real results.
-- **Writes** (admit/update/deactivate students, attendance, fees, marks)
+- **Writes** (admit/update/deactivate students, add teachers, attendance, fees, marks)
   return a preview in `pending_actions`. Nothing changes until the user
   calls `/chat/confirm`. Every executed change is audited with source `chatbot`.
 - Teachers are only offered tools for their role, and the services still
@@ -96,7 +119,7 @@ Claude Code, Claude Desktop, Cursor or another agent.
 It follows the same rules as the chatbot, because it uses the same tool
 registry and the same propose → confirm code:
 
-- Each user only sees the tools their role allows (39 for admins, 35 for teachers, including the three confirmation tools).
+- Each user only sees the tools their role allows (43 for admins, 36 for teachers, including the three confirmation tools).
 - Write tools return a **preview and an `action_id`**; nothing changes until
   `confirm_action` is called. `confirm_action` is marked destructive, so MCP
   clients ask the person before running it. `cancel_action` and
@@ -247,12 +270,12 @@ it. The main ones:
   against a per-table change counter (kept by database triggers) on every
   read, so it is as fast as the CSV backend and still sees changes made by
   other processes or by hand.
-- **First start:** with `DATA_BACKEND=database` the app checks the database at startup.
-  If it is empty, it creates the tables and loads the CSV files from `CSV_DATA_DIR` once
-  (`app/db/setup.py`). If any school table has data it changes nothing, so restarts never
-  add duplicates or overwrite edits. After that, all records are read from and saved to
-  the database only. Turn it off with `DATABASE_AUTO_SETUP=false`.
-- Later schema changes are not applied automatically: run `alembic upgrade head`.
+- **Startup:** with `DATA_BACKEND=database` the app applies any new migrations, then loads the
+  CSV files from `CSV_DATA_DIR` once if the database has no school data (`app/db/setup.py`).
+  If any school table has data nothing is loaded, so restarts never add duplicates or
+  overwrite edits. After that, all records are read from and saved to
+  the database only. Turn it off with `DATABASE_AUTO_SETUP=false`
+  (then run `alembic upgrade head` yourself after an update).
 - `python scripts/import_csv_to_db.py [--reset]` copies CSV data into the
   database. `app.db.importer.export_csv` writes the database back to CSV files.
 
